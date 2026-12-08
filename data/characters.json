@@ -1,0 +1,3637 @@
+{
+ "generated_at": "2026-11-25T02:17:36+08:00",
+ "source": "https://vcpedia.cn",
+ "characters": [
+  {
+   "title": "莲华",
+   "kind": "character",
+   "engines": [
+    "DeepVocal",
+    "Sharpkey",
+    "UTAU",
+    "袅袅虚拟歌手"
+   ],
+   "aliases": [
+    "小哪吒"
+   ],
+   "month": 1,
+   "day": 8,
+   "birthday": "1月8日"
+  },
+  {
+   "title": "欧阳夜语",
+   "kind": "character",
+   "engines": [
+    "UTAU"
+   ],
+   "aliases": [
+    "小夜语",
+    "蓝莓娘",
+    "蓝莓婆"
+   ],
+   "month": 1,
+   "day": 13,
+   "birthday": "1月13日"
+  },
+  {
+   "title": "诗岸",
+   "kind": "character",
+   "engines": [
+    "Synthesizer V"
+   ],
+   "aliases": [
+    "山山",
+    "土妹妹"
+   ],
+   "month": 1,
+   "day": 19,
+   "birthday": "1月19日"
+  },
+  {
+   "title": "寞羽",
+   "kind": "character",
+   "engines": [
+    "DeepVocal"
+   ],
+   "aliases": [
+    "墨鱼",
+    "魔芋",
+    "冷寞羽（曾用名）"
+   ],
+   "month": 1,
+   "day": 21,
+   "birthday": "1月21日"
+  },
+  {
+   "title": "依塔",
+   "kind": "character",
+   "engines": [
+    "VOCALOID"
+   ],
+   "aliases": [
+    "依塔",
+    "奇迹依塔"
+   ],
+   "month": 1,
+   "day": 22,
+   "birthday": "1月22日"
+  },
+  {
+   "title": "猫尾++",
+   "kind": "character",
+   "engines": [
+    "UTAU"
+   ],
+   "aliases": [
+    "猫尾 ++"
+   ],
+   "month": 1,
+   "day": 22,
+   "birthday": "1月22日"
+  },
+  {
+   "title": "徵羽莫落",
+   "kind": "character",
+   "engines": [
+    "VOCALOID"
+   ],
+   "aliases": [
+    "Zhiyu Morrow"
+   ],
+   "month": 1,
+   "day": 29,
+   "birthday": "1月29日"
+  },
+  {
+   "title": "星浅",
+   "kind": "character",
+   "engines": [
+    "ACE Studio"
+   ],
+   "aliases": [],
+   "month": 1,
+   "day": 30,
+   "birthday": "1月30日"
+  },
+  {
+   "title": "雨令·令雨",
+   "kind": "character",
+   "engines": [
+    "AISingers",
+    "DeepVocal",
+    "DiffSinger",
+    "UTAU",
+    "X Studio"
+   ],
+   "aliases": [
+    "雨令、令雨"
+   ],
+   "month": 2,
+   "day": 2,
+   "birthday": "2月2日"
+  },
+  {
+   "title": "空桐落",
+   "kind": "character",
+   "engines": [
+    "UTAU"
+   ],
+   "aliases": [
+    "阿落",
+    "馥寰",
+    "云生子"
+   ],
+   "month": 2,
+   "day": 4,
+   "birthday": "2月4日"
+  },
+  {
+   "title": "浮亦",
+   "kind": "character",
+   "engines": [
+    "DiffSinger"
+   ],
+   "aliases": [
+    "铁子哥",
+    "浮亦 Fe才不是沨漪！"
+   ],
+   "month": 2,
+   "day": 6,
+   "birthday": "2月6日"
+  },
+  {
+   "title": "心华",
+   "kind": "character",
+   "engines": [
+    "ACE Studio",
+    "VOCALOID"
+   ],
+   "aliases": [
+    "字典娘",
+    "心華"
+   ],
+   "month": 2,
+   "day": 10,
+   "birthday": "2月10日"
+  },
+  {
+   "title": "乐正泷凛",
+   "kind": "character",
+   "engines": [
+    "VOCALOID"
+   ],
+   "aliases": [],
+   "month": 2,
+   "day": 11,
+   "birthday": "2月11日"
+  },
+  {
+   "title": "月柬依",
+   "kind": "character",
+   "engines": [
+    "DeepVocal",
+    "VocalSharp",
+    "X Studio"
+   ],
+   "aliases": [],
+   "month": 2,
+   "day": 11,
+   "birthday": "2月11日"
+  },
+  {
+   "title": "索韵rila",
+   "kind": "character",
+   "engines": [
+    "DeepVocal",
+    "Sharpkey",
+    "UTAU"
+   ],
+   "aliases": [
+    "rila酱",
+    "小垂耳兔",
+    "发胶精"
+   ],
+   "month": 2,
+   "day": 11,
+   "birthday": "2月11日"
+  },
+  {
+   "title": "徵谣",
+   "kind": "character",
+   "engines": [
+    "VOCALOID"
+   ],
+   "aliases": [
+    "-{徵}-谣"
+   ],
+   "month": 2,
+   "day": 14,
+   "birthday": "2月14日"
+  },
+  {
+   "title": "未央",
+   "kind": "character",
+   "engines": [
+    "MUTA"
+   ],
+   "aliases": [
+    "少主"
+   ],
+   "month": 2,
+   "day": 14,
+   "birthday": "2月14日"
+  },
+  {
+   "title": "重音Neki",
+   "kind": "character",
+   "engines": [
+    "VOCALOID"
+   ],
+   "aliases": [
+    "重音奈琪",
+    "烤肠",
+    "（Omone Neki）"
+   ],
+   "month": 2,
+   "day": 16,
+   "birthday": "2月16日"
+  },
+  {
+   "title": "水絮",
+   "kind": "character",
+   "engines": [
+    "DeepVocal",
+    "UTAU"
+   ],
+   "aliases": [],
+   "month": 2,
+   "day": 19,
+   "birthday": "2月19日"
+  },
+  {
+   "title": "乐正珑音",
+   "kind": "character",
+   "engines": [
+    "VOCALOID",
+    "阿杰配音"
+   ],
+   "aliases": [
+    "乐正 珑音"
+   ],
+   "month": 2,
+   "day": 20,
+   "birthday": "2月20日"
+  },
+  {
+   "title": "灰雨千",
+   "kind": "character",
+   "engines": [
+    "DeepVocal",
+    "UTAU",
+    "VocalSharp"
+   ],
+   "aliases": [
+    "灰雨千",
+    "灰雨セン"
+   ],
+   "month": 2,
+   "day": 22,
+   "birthday": "2月22日"
+  },
+  {
+   "title": "神御玥",
+   "kind": "character",
+   "engines": [
+    "ACE Studio",
+    "DiffSinger",
+    "UTAU"
+   ],
+   "aliases": [],
+   "month": 2,
+   "day": 24,
+   "birthday": "2月24日"
+  },
+  {
+   "title": "艾伊莎·H·艾斯菲尔",
+   "kind": "character",
+   "engines": [
+    "DeepVocal",
+    "UTAU",
+    "袅袅虚拟歌手"
+   ],
+   "aliases": [],
+   "month": 2,
+   "day": 24,
+   "birthday": "2月24日"
+  },
+  {
+   "title": "Vaiwe",
+   "kind": "character",
+   "engines": [
+    "DeepVocal",
+    "UTAU"
+   ],
+   "aliases": [
+    "VW",
+    "歪歪"
+   ],
+   "month": 2,
+   "day": 25,
+   "birthday": "2月25日"
+  },
+  {
+   "title": "普路同",
+   "kind": "character",
+   "engines": [
+    "VOCALOID"
+   ],
+   "aliases": [
+    "黑洛",
+    "黑天依",
+    "普路同",
+    "小黑"
+   ],
+   "month": 2,
+   "day": 29,
+   "birthday": "2月29日"
+  },
+  {
+   "title": "星砂",
+   "kind": "character",
+   "engines": [
+    "VOCALOID"
+   ],
+   "aliases": [
+    "砂弟弟",
+    "正太砂",
+    "日生石少"
+   ],
+   "month": 3,
+   "day": 2,
+   "birthday": "3月2日"
+  },
+  {
+   "title": "竹曦",
+   "kind": "character",
+   "engines": [
+    "DeepVocal",
+    "DiffSinger",
+    "UTAU"
+   ],
+   "aliases": [
+    "竹曦 Thea"
+   ],
+   "month": 3,
+   "day": 5,
+   "birthday": "3月5日"
+  },
+  {
+   "title": "风邪imo",
+   "kind": "character",
+   "engines": [
+    "UTAU"
+   ],
+   "aliases": [
+    "松尾イモ",
+    "林以默"
+   ],
+   "month": 3,
+   "day": 6,
+   "birthday": "3月6日"
+  },
+  {
+   "title": "花絮",
+   "kind": "character",
+   "engines": [
+    "ACE Studio"
+   ],
+   "aliases": [
+    "花絮子",
+    "花絮絮"
+   ],
+   "month": 3,
+   "day": 8,
+   "birthday": "3月8日"
+  },
+  {
+   "title": "余袅袅",
+   "kind": "character",
+   "engines": [
+    "AISingers",
+    "袅袅虚拟歌手"
+   ],
+   "aliases": [
+    "袅姐",
+    "袅家大姐"
+   ],
+   "month": 3,
+   "day": 19,
+   "birthday": "3月19日"
+  },
+  {
+   "title": "溟尘",
+   "kind": "character",
+   "engines": [
+    "VOCALOID"
+   ],
+   "aliases": [
+    "水母娘"
+   ],
+   "month": 3,
+   "day": 20,
+   "birthday": "3月20日"
+  },
+  {
+   "title": "麦笛奈",
+   "kind": "character",
+   "engines": [
+    "X Studio"
+   ],
+   "aliases": [
+    "奈奈",
+    "蒂娜天哪！"
+   ],
+   "month": 3,
+   "day": 20,
+   "birthday": "3月20日"
+  },
+  {
+   "title": "瓦柯斯·艾珀",
+   "kind": "character",
+   "engines": [
+    "DeepVocal"
+   ],
+   "aliases": [
+    "莲雾"
+   ],
+   "month": 3,
+   "day": 22,
+   "birthday": "3月22日"
+  },
+  {
+   "title": "荼鸢",
+   "kind": "character",
+   "engines": [
+    "ACE Studio",
+    "X Studio"
+   ],
+   "aliases": [
+    "茶鸟",
+    "Glow（曾用名）"
+   ],
+   "month": 3,
+   "day": 24,
+   "birthday": "3月24日"
+  },
+  {
+   "title": "宙暮",
+   "kind": "character",
+   "engines": [
+    "DeepVocal",
+    "DiffSinger",
+    "UTAU",
+    "VocalSharp"
+   ],
+   "aliases": [
+    "宙宝儿",
+    "宙龙虾",
+    "巨门星",
+    "宙海王"
+   ],
+   "month": 3,
+   "day": 27,
+   "birthday": "3月27日"
+  },
+  {
+   "title": "南宗云",
+   "kind": "character",
+   "engines": [
+    "DeepVocal",
+    "UTAU",
+    "袅袅虚拟歌手"
+   ],
+   "aliases": [
+    "查分系统毁灭者",
+    "鸽神",
+    "南 宗云"
+   ],
+   "month": 3,
+   "day": 31,
+   "birthday": "3月31日"
+  },
+  {
+   "title": "重音Teto",
+   "kind": "character",
+   "engines": [
+    "Synthesizer V",
+    "UTAU"
+   ],
+   "aliases": [
+    "重音",
+    "双钻头",
+    "重音 (Kasane Teto)"
+   ],
+   "month": 4,
+   "day": 1,
+   "birthday": "4月1日"
+  },
+  {
+   "title": "艾可",
+   "kind": "character",
+   "engines": [
+    "Synthesizer V"
+   ],
+   "aliases": [
+    "AiKO"
+   ],
+   "month": 4,
+   "day": 3,
+   "birthday": "4月3日"
+  },
+  {
+   "title": "珊洛兰",
+   "kind": "character",
+   "engines": [
+    "DeepVocal"
+   ],
+   "aliases": [
+    "奶特呆鹅"
+   ],
+   "month": 4,
+   "day": 5,
+   "birthday": "4月5日"
+  },
+  {
+   "title": "伊灵",
+   "kind": "character",
+   "engines": [
+    "DeepVocal"
+   ],
+   "aliases": [
+    "10"
+   ],
+   "month": 4,
+   "day": 7,
+   "birthday": "4月7日"
+  },
+  {
+   "title": "谭青花",
+   "kind": "character",
+   "engines": [
+    "UTAU"
+   ],
+   "aliases": [
+    "青花",
+    "谭 青花"
+   ],
+   "month": 4,
+   "day": 10,
+   "birthday": "4月10日"
+  },
+  {
+   "title": "鞭炮娘",
+   "kind": "character",
+   "engines": [
+    "UTAU"
+   ],
+   "aliases": [
+    "Boomco"
+   ],
+   "month": 4,
+   "day": 10,
+   "birthday": "4月10日"
+  },
+  {
+   "title": "乐正绫",
+   "kind": "character",
+   "engines": [
+    "ACE Studio",
+    "VOCALOID"
+   ],
+   "aliases": [
+    "阿绫",
+    "绫妹",
+    "绫绫",
+    "乐正零月挣零"
+   ],
+   "month": 4,
+   "day": 12,
+   "birthday": "4月12日"
+  },
+  {
+   "title": "乐正零",
+   "kind": "character",
+   "engines": [
+    "VOCALOID"
+   ],
+   "aliases": [
+    "阿零",
+    "ZERO"
+   ],
+   "month": 4,
+   "day": 12,
+   "birthday": "4月12日"
+  },
+  {
+   "title": "京羽伶",
+   "kind": "character",
+   "engines": [
+    "DeepVocal"
+   ],
+   "aliases": [
+    "鲸鱼",
+    "小百灵"
+   ],
+   "month": 4,
+   "day": 13,
+   "birthday": "4月13日"
+  },
+  {
+   "title": "星渺",
+   "kind": "character",
+   "engines": [
+    "DiffSinger"
+   ],
+   "aliases": [
+    "渺渺"
+   ],
+   "month": 4,
+   "day": 13,
+   "birthday": "4月13日"
+  },
+  {
+   "title": "夏叶子",
+   "kind": "character",
+   "engines": [
+    "DeepVocal"
+   ],
+   "aliases": [
+    "叶子"
+   ],
+   "month": 4,
+   "day": 18,
+   "birthday": "4月18日"
+  },
+  {
+   "title": "夏祁铭",
+   "kind": "character",
+   "engines": [
+    "DeepVocal",
+    "UTAU",
+    "VocalSharp"
+   ],
+   "aliases": [
+    "瞎起名",
+    "夏 祁铭"
+   ],
+   "month": 4,
+   "day": 21,
+   "birthday": "4月21日"
+  },
+  {
+   "title": "宙尘",
+   "kind": "character",
+   "engines": [
+    "VOCALOID"
+   ],
+   "aliases": [
+    "Cosmic dust"
+   ],
+   "month": 4,
+   "day": 21,
+   "birthday": "4月21日"
+  },
+  {
+   "title": "翊风",
+   "kind": "character",
+   "engines": [
+    "DeepVocal",
+    "UTAU",
+    "VocalSharp"
+   ],
+   "aliases": [
+    "飒",
+    "飒哥",
+    "夏祁铭·飒"
+   ],
+   "month": 4,
+   "day": 21,
+   "birthday": "4月21日"
+  },
+  {
+   "title": "罗思贤Ronnie",
+   "kind": "character",
+   "engines": [
+    "DiffSinger",
+    "UTAU"
+   ],
+   "aliases": [
+    "罗思贤",
+    "罗尼"
+   ],
+   "month": 4,
+   "day": 27,
+   "birthday": "4月27日"
+  },
+  {
+   "title": "海楼",
+   "kind": "character",
+   "engines": [
+    "UTAU"
+   ],
+   "aliases": [
+    "楼楼",
+    "楼哥",
+    "楼女士",
+    "海雷",
+    "英文名字是Hello"
+   ],
+   "month": 5,
+   "day": 5,
+   "birthday": "5月5日"
+  },
+  {
+   "title": "克西",
+   "kind": "character",
+   "engines": [
+    "VOCALOID"
+   ],
+   "aliases": [
+    "克西",
+    "克总"
+   ],
+   "month": 5,
+   "day": 7,
+   "birthday": "5月7日"
+  },
+  {
+   "title": "试作音Demo",
+   "kind": "character",
+   "engines": [
+    "UTAU"
+   ],
+   "aliases": [
+    "呆毛桑",
+    "試作音デモ/试作音Demo/Shisakune Demo"
+   ],
+   "month": 5,
+   "day": 9,
+   "birthday": "5月9日"
+  },
+  {
+   "title": "江上曜",
+   "kind": "character",
+   "engines": [
+    "DeepVocal",
+    "DiffSinger",
+    "NNSVS",
+    "UTAU",
+    "VocalSharp"
+   ],
+   "aliases": [
+    "曜哥",
+    "曜曜",
+    "江上 曜 （Egami You）"
+   ],
+   "month": 5,
+   "day": 16,
+   "birthday": "5月16日"
+  },
+  {
+   "title": "江上皓",
+   "kind": "character",
+   "engines": [
+    "DeepVocal",
+    "UTAU"
+   ],
+   "aliases": [
+    "皓弟弟",
+    "江上 皓 （Egami Kou）"
+   ],
+   "month": 5,
+   "day": 16,
+   "birthday": "5月16日"
+  },
+  {
+   "title": "墨清弦",
+   "kind": "character",
+   "engines": [
+    "ACE Studio",
+    "VOCALOID"
+   ],
+   "aliases": [
+    "清弦姐姐",
+    "墨姐",
+    "阿弦"
+   ],
+   "month": 5,
+   "day": 20,
+   "birthday": "5月20日"
+  },
+  {
+   "title": "苍穹",
+   "kind": "character",
+   "engines": [
+    "Synthesizer V",
+    "UTAU"
+   ],
+   "aliases": [
+    "穹姐"
+   ],
+   "month": 5,
+   "day": 20,
+   "birthday": "5月20日"
+  },
+  {
+   "title": "云宇光",
+   "kind": "character",
+   "engines": [
+    "DeepVocal",
+    "DiffSinger",
+    "UTAU",
+    "X Studio"
+   ],
+   "aliases": [
+    "-{雲}- 宇光 Radiance·Cloud"
+   ],
+   "month": 5,
+   "day": 24,
+   "birthday": "5月24日"
+  },
+  {
+   "title": "孙枫",
+   "kind": "character",
+   "engines": [
+    "DiffSinger",
+    "Vogen",
+    "X Studio"
+   ],
+   "aliases": [
+    "小疯子"
+   ],
+   "month": 5,
+   "day": 26,
+   "birthday": "5月26日"
+  },
+  {
+   "title": "笔墨Kumi",
+   "kind": "character",
+   "engines": [
+    "DeepVocal",
+    "UTAU",
+    "VocalSharp"
+   ],
+   "aliases": [
+    "笔墨Kumi",
+    "墨色库米"
+   ],
+   "month": 5,
+   "day": 27,
+   "birthday": "5月27日"
+  },
+  {
+   "title": "云灏",
+   "kind": "character",
+   "engines": [
+    "ACE Studio",
+    "DeepVocal",
+    "UTAU",
+    "VocalSharp",
+    "X Studio"
+   ],
+   "aliases": [
+    "云 灏"
+   ],
+   "month": 5,
+   "day": 28,
+   "birthday": "5月28日"
+  },
+  {
+   "title": "符灵",
+   "kind": "character",
+   "engines": [
+    "DeepVocal",
+    "UTAU"
+   ],
+   "aliases": [
+    "神代 一重"
+   ],
+   "month": 5,
+   "day": 29,
+   "birthday": "5月29日"
+  },
+  {
+   "title": "绮萱",
+   "kind": "character",
+   "engines": [
+    "ACE Studio",
+    "DiffSinger",
+    "X Studio"
+   ],
+   "aliases": [],
+   "month": 6,
+   "day": 1,
+   "birthday": "6月1日"
+  },
+  {
+   "title": "徵羽沐可",
+   "kind": "character",
+   "engines": [
+    "VOCALOID"
+   ],
+   "aliases": [
+    "muke",
+    "徵羽 沐可"
+   ],
+   "month": 6,
+   "day": 2,
+   "birthday": "6月2日"
+  },
+  {
+   "title": "小梅花",
+   "kind": "character",
+   "engines": [
+    "DeepVocal",
+    "DiffSinger",
+    "UTAU"
+   ],
+   "aliases": [
+    "JAE-01"
+   ],
+   "month": 6,
+   "day": 3,
+   "birthday": "6月3日"
+  },
+  {
+   "title": "星芒(VOCALOID亚种)",
+   "kind": "character",
+   "engines": [
+    "VOCALOID"
+   ],
+   "aliases": [
+    "芒芒",
+    "芒宝",
+    "星芒"
+   ],
+   "month": 6,
+   "day": 4,
+   "birthday": "6月4日"
+  },
+  {
+   "title": "谢尔莉Shirley",
+   "kind": "character",
+   "engines": [
+    "DiffSinger"
+   ],
+   "aliases": [
+    "小谢",
+    "谢 尔莉"
+   ],
+   "month": 6,
+   "day": 5,
+   "birthday": "6月5日"
+  },
+  {
+   "title": "藜雪",
+   "kind": "character",
+   "engines": [
+    "DeepVocal",
+    "UTAU",
+    "VocalSharp"
+   ],
+   "aliases": [
+    "雪雪",
+    "猫妹妹",
+    "老妹"
+   ],
+   "month": 6,
+   "day": 6,
+   "birthday": "6月6日"
+  },
+  {
+   "title": "鸾明",
+   "kind": "character",
+   "engines": [
+    "ACE Studio"
+   ],
+   "aliases": [],
+   "month": 6,
+   "day": 9,
+   "birthday": "6月9日"
+  },
+  {
+   "title": "婕妲",
+   "kind": "character",
+   "engines": [
+    "ACE Studio",
+    "DeepVocal"
+   ],
+   "aliases": [
+    "VB06",
+    "婕妲 ZETA"
+   ],
+   "month": 6,
+   "day": 11,
+   "birthday": "6月11日"
+  },
+  {
+   "title": "乐正虎牙",
+   "kind": "character",
+   "engines": [
+    "VOCALOID"
+   ],
+   "aliases": [
+    "虎牙"
+   ],
+   "month": 6,
+   "day": 24,
+   "birthday": "6月24日"
+  },
+  {
+   "title": "天碎瓷",
+   "kind": "character",
+   "engines": [
+    "DeepVocal",
+    "UTAU",
+    "VocalSharp"
+   ],
+   "aliases": [
+    "天 碎瓷"
+   ],
+   "month": 6,
+   "day": 24,
+   "birthday": "6月24日"
+  },
+  {
+   "title": "乐正凤翎",
+   "kind": "character",
+   "engines": [
+    "VOCALOID"
+   ],
+   "aliases": [
+    "大姐",
+    "乐正凤爪"
+   ],
+   "month": 6,
+   "day": 28,
+   "birthday": "6月28日"
+  },
+  {
+   "title": "萤生",
+   "kind": "character",
+   "engines": [
+    "UTAU"
+   ],
+   "aliases": [],
+   "month": 7,
+   "day": 2,
+   "birthday": "7月2日"
+  },
+  {
+   "title": "语飞",
+   "kind": "character",
+   "engines": [
+    "DeepVocal",
+    "DiffSinger",
+    "UTAU"
+   ],
+   "aliases": [
+    "语飞 YUFEY"
+   ],
+   "month": 7,
+   "day": 2,
+   "birthday": "7月2日"
+  },
+  {
+   "title": "星屑秋月",
+   "kind": "character",
+   "engines": [
+    "DeepVocal",
+    "UTAU"
+   ],
+   "aliases": [
+    "星屑ゆずこ"
+   ],
+   "month": 7,
+   "day": 7,
+   "birthday": "7月7日"
+  },
+  {
+   "title": "惜华",
+   "kind": "character",
+   "engines": [
+    "UTAU",
+    "VocalSharp",
+    "袅袅虚拟歌手"
+   ],
+   "aliases": [
+    "惜华Karma/カルマ/Karuma"
+   ],
+   "month": 7,
+   "day": 8,
+   "birthday": "7月8日"
+  },
+  {
+   "title": "殷子之瀛",
+   "kind": "character",
+   "engines": [
+    "DeepVocal",
+    "X Studio"
+   ],
+   "aliases": [
+    "殷正义"
+   ],
+   "month": 7,
+   "day": 8,
+   "birthday": "7月8日"
+  },
+  {
+   "title": "眠歌梦",
+   "kind": "character",
+   "engines": [
+    "UTAU"
+   ],
+   "aliases": [],
+   "month": 7,
+   "day": 9,
+   "birthday": "7月9日"
+  },
+  {
+   "title": "言和",
+   "kind": "character",
+   "engines": [
+    "ACE Studio",
+    "VOCALOID"
+   ],
+   "aliases": [
+    "小天使",
+    "言和和",
+    "阿和"
+   ],
+   "month": 7,
+   "day": 11,
+   "birthday": "7月11日"
+  },
+  {
+   "title": "洛天依",
+   "kind": "character",
+   "engines": [
+    "ACE Studio",
+    "VOCALOID",
+    "X Studio"
+   ],
+   "aliases": [
+    "洛神",
+    "洛殿",
+    "世界第一的吃货殿下",
+    "洛佬",
+    "阿8",
+    "洛 天依"
+   ],
+   "month": 7,
+   "day": 12,
+   "birthday": "7月12日"
+  },
+  {
+   "title": "起复",
+   "kind": "character",
+   "engines": [
+    "ACE Studio",
+    "DeepVocal",
+    "UTAU"
+   ],
+   "aliases": [
+    "阿复"
+   ],
+   "month": 7,
+   "day": 13,
+   "birthday": "7月13日"
+  },
+  {
+   "title": "起礼",
+   "kind": "character",
+   "engines": [
+    "ACE Studio",
+    "DeepVocal",
+    "UTAU"
+   ],
+   "aliases": [
+    "礼酱"
+   ],
+   "month": 7,
+   "day": 13,
+   "birthday": "7月13日"
+  },
+  {
+   "title": "霖漓",
+   "kind": "character",
+   "engines": [
+    "Vogen",
+    "X Studio"
+   ],
+   "aliases": [],
+   "month": 7,
+   "day": 17,
+   "birthday": "7月17日"
+  },
+  {
+   "title": "小鸟吟",
+   "kind": "character",
+   "engines": [
+    "UTAU"
+   ],
+   "aliases": [
+    "阿吟",
+    "Ring（英文名）"
+   ],
+   "month": 7,
+   "day": 21,
+   "birthday": "7月21日"
+  },
+  {
+   "title": "幻晓伊",
+   "kind": "character",
+   "engines": [
+    "Sharpkey"
+   ],
+   "aliases": [
+    "晓伊",
+    "晴音"
+   ],
+   "month": 7,
+   "day": 21,
+   "birthday": "7月21日"
+  },
+  {
+   "title": "海伊",
+   "kind": "character",
+   "engines": [
+    "Synthesizer V",
+    "UTAU"
+   ],
+   "aliases": [
+    "海伊妹妹",
+    "皮皮伊",
+    "水母",
+    "海蜇皮"
+   ],
+   "month": 7,
+   "day": 22,
+   "birthday": "7月22日"
+  },
+  {
+   "title": "琥珀虚颜",
+   "kind": "character",
+   "engines": [
+    "MUTA"
+   ],
+   "aliases": [
+    "来自异次元的美少女",
+    "琥珀"
+   ],
+   "month": 7,
+   "day": 23,
+   "birthday": "7月23日"
+  },
+  {
+   "title": "西方苦瓜",
+   "kind": "character",
+   "engines": [
+    "UTAU"
+   ],
+   "aliases": [
+    "苦瓜",
+    "我苦",
+    "苦瓜酱"
+   ],
+   "month": 7,
+   "day": 24,
+   "birthday": "7月24日"
+  },
+  {
+   "title": "悦成",
+   "kind": "character",
+   "engines": [
+    "VOCALOID"
+   ],
+   "aliases": [
+    "悅成",
+    "悅成"
+   ],
+   "month": 7,
+   "day": 28,
+   "birthday": "7月28日"
+  },
+  {
+   "title": "晴霖",
+   "kind": "character",
+   "engines": [
+    "DeepVocal",
+    "Espoir Songster",
+    "UTAU"
+   ],
+   "aliases": [
+    "霖子",
+    "霖妹妹",
+    "晴霖 Qing Lynne 晴れ音レイン"
+   ],
+   "month": 7,
+   "day": 28,
+   "birthday": "7月28日"
+  },
+  {
+   "title": "枸杞子",
+   "kind": "character",
+   "engines": [
+    "UTAU",
+    "袅袅虚拟歌手"
+   ],
+   "aliases": [
+    "kuroro"
+   ],
+   "month": 7,
+   "day": 28,
+   "birthday": "7月28日"
+  },
+  {
+   "title": "晴霁",
+   "kind": "character",
+   "engines": [
+    "DeepVocal",
+    "Espoir Songster",
+    "UTAU"
+   ],
+   "aliases": [
+    "阿霁"
+   ],
+   "month": 7,
+   "day": 29,
+   "birthday": "7月29日"
+  },
+  {
+   "title": "零瑶",
+   "kind": "character",
+   "engines": [
+    "UTAU"
+   ],
+   "aliases": [
+    "瑶",
+    "瑶瑶",
+    "reiyou",
+    "森林精灵",
+    "小许愿神",
+    "零瑶 （Reiyou)"
+   ],
+   "month": 7,
+   "day": 29,
+   "birthday": "7月29日"
+  },
+  {
+   "title": "朝律",
+   "kind": "character",
+   "engines": [
+    "UTAU"
+   ],
+   "aliases": [
+    "黎音"
+   ],
+   "month": 8,
+   "day": 2,
+   "birthday": "8月2日"
+  },
+  {
+   "title": "天崎默",
+   "kind": "character",
+   "engines": [
+    "ACE Studio",
+    "DiffSinger",
+    "UTAU"
+   ],
+   "aliases": [],
+   "month": 8,
+   "day": 3,
+   "birthday": "8月3日"
+  },
+  {
+   "title": "潋妤",
+   "kind": "character",
+   "engines": [
+    "DeepVocal",
+    "UTAU",
+    "VocalSharp"
+   ],
+   "aliases": [
+    "鱼宝",
+    "鲢鱼",
+    "小肥鱼",
+    "乡音丽莎↑",
+    "炼狱",
+    "乌潋图妤"
+   ],
+   "month": 8,
+   "day": 3,
+   "birthday": "8月3日"
+  },
+  {
+   "title": "元筱",
+   "kind": "character",
+   "engines": [
+    "Sharpkey"
+   ],
+   "aliases": [
+    "元宵",
+    "元宝",
+    "红宝石"
+   ],
+   "month": 8,
+   "day": 4,
+   "birthday": "8月4日"
+  },
+  {
+   "title": "奥斯卡",
+   "kind": "character",
+   "engines": [
+    "ACE Studio",
+    "Synthesizer V",
+    "UTAU"
+   ],
+   "aliases": [
+    "奥斯卡 OSCAR"
+   ],
+   "month": 8,
+   "day": 4,
+   "birthday": "8月4日"
+  },
+  {
+   "title": "茶茵",
+   "kind": "character",
+   "engines": [
+    "DeepVocal",
+    "UTAU",
+    "VocalSharp"
+   ],
+   "aliases": [
+    "茵宝"
+   ],
+   "month": 8,
+   "day": 4,
+   "birthday": "8月4日"
+  },
+  {
+   "title": "荞安",
+   "kind": "character",
+   "engines": [
+    "ACE Studio",
+    "UTAU"
+   ],
+   "aliases": [
+    "荞安 JOAN"
+   ],
+   "month": 8,
+   "day": 4,
+   "birthday": "8月4日"
+  },
+  {
+   "title": "言舞",
+   "kind": "character",
+   "engines": [
+    "VOCALOID"
+   ],
+   "aliases": [],
+   "month": 8,
+   "day": 6,
+   "birthday": "8月6日"
+  },
+  {
+   "title": "江溺",
+   "kind": "character",
+   "engines": [
+    "UTAU"
+   ],
+   "aliases": [
+    "溺溺",
+    "小溺",
+    "不喝水时叫弱弱"
+   ],
+   "month": 8,
+   "day": 7,
+   "birthday": "8月7日"
+  },
+  {
+   "title": "章楚楚",
+   "kind": "character",
+   "engines": [
+    "VOCALOID"
+   ],
+   "aliases": [
+    "楚楚"
+   ],
+   "month": 8,
+   "day": 9,
+   "birthday": "8月9日"
+  },
+  {
+   "title": "狐狸座",
+   "kind": "character",
+   "engines": [
+    "X Studio"
+   ],
+   "aliases": [
+    "狐狸座 Vulpecula / Vul"
+   ],
+   "month": 8,
+   "day": 10,
+   "birthday": "8月10日"
+  },
+  {
+   "title": "五世百米",
+   "kind": "character",
+   "engines": [
+    "DeepVocal",
+    "UTAU",
+    "VocalSharp",
+    "Vogen",
+    "X Studio"
+   ],
+   "aliases": [
+    "百米",
+    "五世百米（Meter in the fifth world）"
+   ],
+   "month": 8,
+   "day": 12,
+   "birthday": "8月12日"
+  },
+  {
+   "title": "星尘",
+   "kind": "character",
+   "engines": [
+    "Synthesizer V",
+    "VOCALOID"
+   ],
+   "aliases": [
+    "尘宝",
+    "尘尘",
+    "杨桃精",
+    "无限尘"
+   ],
+   "month": 8,
+   "day": 12,
+   "birthday": "8月12日"
+  },
+  {
+   "title": "言明",
+   "kind": "character",
+   "engines": [
+    "VOCALOID"
+   ],
+   "aliases": [
+    "言明"
+   ],
+   "month": 8,
+   "day": 13,
+   "birthday": "8月13日"
+  },
+  {
+   "title": "嫣汐",
+   "kind": "character",
+   "engines": [
+    "AISingers",
+    "MUTA"
+   ],
+   "aliases": [
+    "汐酱",
+    "小汐",
+    "西瓜"
+   ],
+   "month": 8,
+   "day": 14,
+   "birthday": "8月14日"
+  },
+  {
+   "title": "心明",
+   "kind": "character",
+   "engines": [
+    "VOCALOID"
+   ],
+   "aliases": [
+    "小眼镜",
+    "眼镜仔"
+   ],
+   "month": 8,
+   "day": 14,
+   "birthday": "8月14日"
+  },
+  {
+   "title": "风鸣",
+   "kind": "character",
+   "engines": [
+    "DeepVocal",
+    "VocalSharp",
+    "Vogen"
+   ],
+   "aliases": [
+    "廖 风鸣（姓氏通常省去）"
+   ],
+   "month": 8,
+   "day": 14,
+   "birthday": "8月14日"
+  },
+  {
+   "title": "枫聆月Lyria",
+   "kind": "character",
+   "engines": [
+    "AISingers",
+    "DeepVocal",
+    "DiffSinger",
+    "UTAU",
+    "Vogen",
+    "X Studio"
+   ],
+   "aliases": [
+    "Lyria",
+    "小狐狸",
+    "贪吃狐"
+   ],
+   "month": 8,
+   "day": 15,
+   "birthday": "8月15日"
+  },
+  {
+   "title": "神彩韵",
+   "kind": "character",
+   "engines": [
+    "UTAU"
+   ],
+   "aliases": [
+    "小韵",
+    "韵韵",
+    "韵儿"
+   ],
+   "month": 8,
+   "day": 15,
+   "birthday": "8月15日"
+  },
+  {
+   "title": "爱莲娜·芙缇",
+   "kind": "character",
+   "engines": [
+    "Synthesizer V"
+   ],
+   "aliases": [
+    "ENG-F1",
+    "Eleanor Forte 爱莲娜·芙缇"
+   ],
+   "month": 8,
+   "day": 18,
+   "birthday": "8月18日"
+  },
+  {
+   "title": "言幽",
+   "kind": "character",
+   "engines": [
+    "VOCALOID"
+   ],
+   "aliases": [],
+   "month": 8,
+   "day": 19,
+   "birthday": "8月19日"
+  },
+  {
+   "title": "艾菲尔·诺斯",
+   "kind": "character",
+   "engines": [
+    "DeepVocal"
+   ],
+   "aliases": [],
+   "month": 8,
+   "day": 21,
+   "birthday": "8月21日"
+  },
+  {
+   "title": "Janly",
+   "kind": "character",
+   "engines": [
+    "DeepVocal",
+    "UTAU",
+    "VocalSharp"
+   ],
+   "aliases": [
+    "简历"
+   ],
+   "month": 8,
+   "day": 22,
+   "birthday": "8月22日"
+  },
+  {
+   "title": "诗明空",
+   "kind": "character",
+   "engines": [
+    "DeepVocal",
+    "UTAU"
+   ],
+   "aliases": [
+    "明空",
+    "小空",
+    "空子",
+    "空姐",
+    "空空道人",
+    "失明空",
+    "盲空"
+   ],
+   "month": 8,
+   "day": 25,
+   "birthday": "8月25日"
+  },
+  {
+   "title": "战音Lorra",
+   "kind": "character",
+   "engines": [
+    "VOCALOID"
+   ],
+   "aliases": [
+    "劳拉",
+    "奶奶"
+   ],
+   "month": 8,
+   "day": 26,
+   "birthday": "8月26日"
+  },
+  {
+   "title": "韶羽",
+   "kind": "character",
+   "engines": [
+    "DiffSinger",
+    "UTAU"
+   ],
+   "aliases": [
+    "烧鱼",
+    "钟老师",
+    "韶 羽"
+   ],
+   "month": 8,
+   "day": 27,
+   "birthday": "8月27日"
+  },
+  {
+   "title": "寺倾花",
+   "kind": "character",
+   "engines": [
+    "AISingers",
+    "X Studio",
+    "袅袅虚拟歌手"
+   ],
+   "aliases": [],
+   "month": 8,
+   "day": 28,
+   "birthday": "8月28日"
+  },
+  {
+   "title": "初音未来",
+   "kind": "character",
+   "engines": [
+    "VOCALOID"
+   ],
+   "aliases": [
+    "Miku",
+    "葱娘",
+    "初音",
+    "39"
+   ],
+   "month": 8,
+   "day": 31,
+   "birthday": "8月31日"
+  },
+  {
+   "title": "时久琉",
+   "kind": "character",
+   "engines": [
+    "UTAU",
+    "X Studio"
+   ],
+   "aliases": [
+    "1096",
+    "时久琉 ジクル"
+   ],
+   "month": 9,
+   "day": 5,
+   "birthday": "9月5日"
+  },
+  {
+   "title": "勇气(UTAU)",
+   "kind": "character",
+   "engines": [
+    "DeepVocal",
+    "DiffSinger",
+    "Sharpkey",
+    "UTAU",
+    "袅袅虚拟歌手"
+   ],
+   "aliases": [
+    "勇气",
+    "勇气姐",
+    "勇氣"
+   ],
+   "month": 9,
+   "day": 7,
+   "birthday": "9月7日"
+  },
+  {
+   "title": "渡音Niwa",
+   "kind": "character",
+   "engines": [
+    "DeepVocal",
+    "UTAU"
+   ],
+   "aliases": [
+    "泥瓦",
+    "李轩然",
+    "渡音ニワ"
+   ],
+   "month": 9,
+   "day": 12,
+   "birthday": "9月12日"
+  },
+  {
+   "title": "洛天二",
+   "kind": "character",
+   "engines": [
+    "VOCALOID"
+   ],
+   "aliases": [
+    "小哥（不是那个盗墓小哥）"
+   ],
+   "month": 9,
+   "day": 14,
+   "birthday": "9月14日"
+  },
+  {
+   "title": "林森",
+   "kind": "character",
+   "engines": [
+    "DeepVocal",
+    "UTAU"
+   ],
+   "aliases": [],
+   "month": 9,
+   "day": 15,
+   "birthday": "9月15日"
+  },
+  {
+   "title": "亓官墨",
+   "kind": "character",
+   "engines": [
+    "DeepVocal",
+    "DiffSinger",
+    "UTAU",
+    "VocalSharp"
+   ],
+   "aliases": [
+    "π姐",
+    "亓官姐姐",
+    "墨墨",
+    "亓官教主",
+    "亓官 墨"
+   ],
+   "month": 9,
+   "day": 16,
+   "birthday": "9月16日"
+  },
+  {
+   "title": "小冰",
+   "kind": "character",
+   "engines": [
+    "X Studio"
+   ],
+   "aliases": [],
+   "month": 9,
+   "day": 17,
+   "birthday": "9月17日"
+  },
+  {
+   "title": "君凝华",
+   "kind": "character",
+   "engines": [
+    "DiffSinger",
+    "UTAU",
+    "VocalSharp",
+    "Vogen",
+    "X Studio"
+   ],
+   "aliases": [
+    "阿凝",
+    "凝华",
+    "君您华",
+    "辞阙仙子",
+    "字：“辞阙”",
+    "君 凝华"
+   ],
+   "month": 9,
+   "day": 20,
+   "birthday": "9月20日"
+  },
+  {
+   "title": "执笔清妍",
+   "kind": "character",
+   "engines": [
+    "UTAU"
+   ],
+   "aliases": [
+    "执笔清妍/Mamori"
+   ],
+   "month": 9,
+   "day": 25,
+   "birthday": "9月25日"
+  },
+  {
+   "title": "旻喑Miin",
+   "kind": "character",
+   "engines": [
+    "UTAU"
+   ],
+   "aliases": [],
+   "month": 9,
+   "day": 30,
+   "birthday": "9月30日"
+  },
+  {
+   "title": "暮斯Mousse",
+   "kind": "character",
+   "engines": [
+    "DeepVocal",
+    "DiffSinger"
+   ],
+   "aliases": [
+    "Mousse",
+    "小蛋糕"
+   ],
+   "month": 9,
+   "day": 30,
+   "birthday": "9月30日"
+  },
+  {
+   "title": "乐正龙牙",
+   "kind": "character",
+   "engines": [
+    "ACE Studio",
+    "VOCALOID"
+   ],
+   "aliases": [
+    "牙哥",
+    "龙十万",
+    "乐正十万",
+    "乐正 龙牙"
+   ],
+   "month": 10,
+   "day": 2,
+   "birthday": "10月2日"
+  },
+  {
+   "title": "亦濛",
+   "kind": "character",
+   "engines": [
+    "DeepVocal",
+    "UTAU",
+    "袅袅虚拟歌手"
+   ],
+   "aliases": [],
+   "month": 10,
+   "day": 3,
+   "birthday": "10月3日"
+  },
+  {
+   "title": "瑞比娅",
+   "kind": "character",
+   "engines": [
+    "DeepVocal",
+    "Sharpkey",
+    "VocalSharp"
+   ],
+   "aliases": [
+    "Rabia",
+    "瑞比鸭",
+    "鸽子"
+   ],
+   "month": 10,
+   "day": 3,
+   "birthday": "10月3日"
+  },
+  {
+   "title": "乐正玄青",
+   "kind": "character",
+   "engines": [
+    "VOCALOID"
+   ],
+   "aliases": [
+    "乐正·玄青"
+   ],
+   "month": 10,
+   "day": 4,
+   "birthday": "10月4日"
+  },
+  {
+   "title": "翎易",
+   "kind": "character",
+   "engines": [
+    "DeepVocal"
+   ],
+   "aliases": [
+    "01"
+   ],
+   "month": 10,
+   "day": 6,
+   "birthday": "10月6日"
+  },
+  {
+   "title": "三色彩歌(虚拟歌手)",
+   "kind": "character",
+   "engines": [
+    "UTAU"
+   ],
+   "aliases": [
+    "三色あやか 三色彩歌 Sanshoku Ayaka"
+   ],
+   "month": 10,
+   "day": 7,
+   "birthday": "10月7日"
+  },
+  {
+   "title": "雅音宫羽",
+   "kind": "character",
+   "engines": [
+    "VOCALOID"
+   ],
+   "aliases": [
+    "雅音",
+    "小羽",
+    "笔仙儿"
+   ],
+   "month": 10,
+   "day": 8,
+   "birthday": "10月8日"
+  },
+  {
+   "title": "十月绪子",
+   "kind": "character",
+   "engines": [
+    "UTAU"
+   ],
+   "aliases": [
+    "胸子",
+    "十月绪子/Juugatsu Oko"
+   ],
+   "month": 10,
+   "day": 13,
+   "birthday": "10月13日"
+  },
+  {
+   "title": "曦和律",
+   "kind": "character",
+   "engines": [
+    "DeepVocal",
+    "UTAU",
+    "X Studio",
+    "袅袅虚拟歌手"
+   ],
+   "aliases": [
+    "曦和",
+    "小律",
+    "XiheLaw",
+    "曦和 律"
+   ],
+   "month": 10,
+   "day": 14,
+   "birthday": "10月14日"
+  },
+  {
+   "title": "未音彼邻",
+   "kind": "character",
+   "engines": [
+    "UTAU",
+    "VocalSharp",
+    "袅袅虚拟歌手"
+   ],
+   "aliases": [
+    "未音彼邻（花淋诺）"
+   ],
+   "month": 10,
+   "day": 15,
+   "birthday": "10月15日"
+  },
+  {
+   "title": "洛莲依",
+   "kind": "character",
+   "engines": [
+    "VOCALOID"
+   ],
+   "aliases": [],
+   "month": 10,
+   "day": 17,
+   "birthday": "10月17日"
+  },
+  {
+   "title": "宛沚",
+   "kind": "character",
+   "engines": [
+    "DiffSinger",
+    "VocalSharp",
+    "Vogen"
+   ],
+   "aliases": [
+    "丸子"
+   ],
+   "month": 10,
+   "day": 22,
+   "birthday": "10月22日"
+  },
+  {
+   "title": "桔璐",
+   "kind": "character",
+   "engines": [
+    "DiffSinger"
+   ],
+   "aliases": [],
+   "month": 10,
+   "day": 31,
+   "birthday": "10月31日"
+  },
+  {
+   "title": "椛溟",
+   "kind": "character",
+   "engines": [
+    "DeepVocal",
+    "UTAU"
+   ],
+   "aliases": [
+    "椛溟 Hanami、はなみ"
+   ],
+   "month": 10,
+   "day": 31,
+   "birthday": "10月31日"
+  },
+  {
+   "title": "玖辰",
+   "kind": "character",
+   "engines": [
+    "DeepVocal",
+    "DiffSinger",
+    "UTAU",
+    "X Studio"
+   ],
+   "aliases": [
+    "自律钟"
+   ],
+   "month": 11,
+   "day": 3,
+   "birthday": "11月3日"
+  },
+  {
+   "title": "铃霜",
+   "kind": "character",
+   "engines": [
+    "DeepVocal",
+    "UTAU"
+   ],
+   "aliases": [
+    "霜霜"
+   ],
+   "month": 11,
+   "day": 6,
+   "birthday": "11月6日"
+  },
+  {
+   "title": "三色零歌",
+   "kind": "character",
+   "engines": [
+    "UTAU"
+   ],
+   "aliases": [
+    "蕾卡",
+    "三色れいか 三色零歌 Sanshoku Reika"
+   ],
+   "month": 11,
+   "day": 7,
+   "birthday": "11月7日"
+  },
+  {
+   "title": "生聆",
+   "kind": "character",
+   "engines": [
+    "UTAU"
+   ],
+   "aliases": [
+    "聆聆",
+    "妹妹"
+   ],
+   "month": 11,
+   "day": 7,
+   "birthday": "11月7日"
+  },
+  {
+   "title": "嗒啦啦",
+   "kind": "character",
+   "engines": [
+    "ACE Studio"
+   ],
+   "aliases": [
+    "代号T",
+    "TRR",
+    "Tarara"
+   ],
+   "month": 11,
+   "day": 9,
+   "birthday": "11月9日"
+  },
+  {
+   "title": "夏语遥",
+   "kind": "character",
+   "engines": [
+    "ACE Studio",
+    "Synthesizer V",
+    "UTAU",
+    "VocalSharp"
+   ],
+   "aliases": [
+    "洗碗精",
+    "Bug遙",
+    "夏语遥 XIA YU YAO"
+   ],
+   "month": 11,
+   "day": 10,
+   "birthday": "11月10日"
+  },
+  {
+   "title": "埃已",
+   "kind": "character",
+   "engines": [
+    "VOCALOID"
+   ],
+   "aliases": [
+    "洛卷卷",
+    "卷卷"
+   ],
+   "month": 11,
+   "day": 12,
+   "birthday": "11月12日"
+  },
+  {
+   "title": "铃诺",
+   "kind": "character",
+   "engines": [
+    "DeepVocal",
+    "UTAU"
+   ],
+   "aliases": [
+    "诺诺"
+   ],
+   "month": 11,
+   "day": 15,
+   "birthday": "11月15日"
+  },
+  {
+   "title": "赤羽",
+   "kind": "character",
+   "engines": [
+    "Synthesizer V"
+   ],
+   "aliases": [
+    "404",
+    "赤草鸡",
+    "赤习习"
+   ],
+   "month": 11,
+   "day": 26,
+   "birthday": "11月26日"
+  },
+  {
+   "title": "铃幽",
+   "kind": "character",
+   "engines": [
+    "DeepVocal",
+    "UTAU"
+   ],
+   "aliases": [
+    "幽幽"
+   ],
+   "month": 11,
+   "day": 27,
+   "birthday": "11月27日"
+  },
+  {
+   "title": "奈悠",
+   "kind": "character",
+   "engines": [
+    "DeepVocal"
+   ],
+   "aliases": [],
+   "month": 11,
+   "day": 29,
+   "birthday": "11月29日"
+  },
+  {
+   "title": "言懿",
+   "kind": "character",
+   "engines": [
+    "VOCALOID"
+   ],
+   "aliases": [],
+   "month": 12,
+   "day": 1,
+   "birthday": "12月1日"
+  },
+  {
+   "title": "NurseRobot TypeT",
+   "kind": "character",
+   "engines": [
+    "UTAU",
+    "VOICEVOX"
+   ],
+   "aliases": [
+    "饕餮",
+    "小护士",
+    "ナースロボ＿タイプＴ"
+   ],
+   "month": 12,
+   "day": 3,
+   "birthday": "12月3日"
+  },
+  {
+   "title": "永夜Minus",
+   "kind": "character",
+   "engines": [
+    "Synthesizer V"
+   ],
+   "aliases": [
+    "减减",
+    "麦娜丝",
+    "夜之公主"
+   ],
+   "month": 12,
+   "day": 8,
+   "birthday": "12月8日"
+  },
+  {
+   "title": "徵羽摩柯",
+   "kind": "character",
+   "engines": [
+    "ACE Studio",
+    "VOCALOID"
+   ],
+   "aliases": [
+    "MOKE",
+    "小天神"
+   ],
+   "month": 12,
+   "day": 10,
+   "birthday": "12月10日"
+  },
+  {
+   "title": "秀岛伊织",
+   "kind": "character",
+   "engines": [
+    "UTAU"
+   ],
+   "aliases": [
+    "秀島伊織/Hideshima Iori"
+   ],
+   "month": 12,
+   "day": 10,
+   "birthday": "12月10日"
+  },
+  {
+   "title": "墨芮冬",
+   "kind": "character",
+   "engines": [
+    "VOCALOID"
+   ],
+   "aliases": [
+    "小冬",
+    "冬"
+   ],
+   "month": 12,
+   "day": 13,
+   "birthday": "12月13日"
+  },
+  {
+   "title": "翋呗ラスべく",
+   "kind": "character",
+   "engines": [
+    "UTAU"
+   ],
+   "aliases": [
+    "（lofter）",
+    "(Labei Rasubeku)"
+   ],
+   "month": 12,
+   "day": 13,
+   "birthday": "12月13日"
+  },
+  {
+   "title": "东方栀子",
+   "kind": "character",
+   "engines": [
+    "DiffSinger",
+    "UTAU",
+    "VocalSharp",
+    "袅袅虚拟歌手"
+   ],
+   "aliases": [
+    "辣妹子",
+    "栀子",
+    "梔子花",
+    "梔娘",
+    "东栀（冬至）",
+    "梔殿",
+    "梔皇"
+   ],
+   "month": 12,
+   "day": 27,
+   "birthday": "12月27日"
+  },
+  {
+   "title": "镜音铃·连",
+   "kind": "character",
+   "engines": [
+    "VOCALOID"
+   ],
+   "aliases": [
+    "铃",
+    "连",
+    "Rin",
+    "Len",
+    "双子"
+   ],
+   "month": 12,
+   "day": 27,
+   "birthday": "12月27日"
+  },
+  {
+   "title": "ACE Studio/歌手列表",
+   "kind": "character",
+   "engines": [
+    "ACE Studio"
+   ],
+   "aliases": [],
+   "month": null,
+   "day": null,
+   "birthday": null
+  },
+  {
+   "title": "AC娘",
+   "kind": "character",
+   "engines": [
+    "ACE Studio"
+   ],
+   "aliases": [
+    "土妞",
+    "阿婵等"
+   ],
+   "month": null,
+   "day": null,
+   "birthday": null
+  },
+  {
+   "title": "D-Lin",
+   "kind": "character",
+   "engines": [
+    "Synthesizer V"
+   ],
+   "aliases": [
+    "DL"
+   ],
+   "month": null,
+   "day": null,
+   "birthday": null
+  },
+  {
+   "title": "Kevin",
+   "kind": "character",
+   "engines": [
+    "Synthesizer V"
+   ],
+   "aliases": [
+    "凯文"
+   ],
+   "month": null,
+   "day": null,
+   "birthday": null
+  },
+  {
+   "title": "Liny",
+   "kind": "character",
+   "engines": [
+    "DeepVocal",
+    "UTAU"
+   ],
+   "aliases": [],
+   "month": null,
+   "day": null,
+   "birthday": null
+  },
+  {
+   "title": "MOKO",
+   "kind": "character",
+   "engines": [
+    "VOCALOID"
+   ],
+   "aliases": [],
+   "month": null,
+   "day": null,
+   "birthday": null
+  },
+  {
+   "title": "Mai",
+   "kind": "character",
+   "engines": [
+    "Synthesizer V"
+   ],
+   "aliases": [],
+   "month": null,
+   "day": null,
+   "birthday": null
+  },
+  {
+   "title": "Natalie",
+   "kind": "character",
+   "engines": [
+    "Synthesizer V"
+   ],
+   "aliases": [
+    "娜塔莉"
+   ],
+   "month": null,
+   "day": null,
+   "birthday": null
+  },
+  {
+   "title": "Ninezero",
+   "kind": "character",
+   "engines": [
+    "Synthesizer V"
+   ],
+   "aliases": [
+    "9z",
+    "90"
+   ],
+   "month": null,
+   "day": null,
+   "birthday": null
+  },
+  {
+   "title": "Nokoroid",
+   "kind": "character",
+   "engines": [
+    "UTAU"
+   ],
+   "aliases": [
+    "NokoroidNKR (Nokoroid_Nov)"
+   ],
+   "month": null,
+   "day": null,
+   "birthday": null
+  },
+  {
+   "title": "Ritchy",
+   "kind": "character",
+   "engines": [
+    "Synthesizer V"
+   ],
+   "aliases": [
+    "RI"
+   ],
+   "month": null,
+   "day": null,
+   "birthday": null
+  },
+  {
+   "title": "Ryo",
+   "kind": "character",
+   "engines": [
+    "Synthesizer V"
+   ],
+   "aliases": [],
+   "month": null,
+   "day": null,
+   "birthday": null
+  },
+  {
+   "title": "WAY",
+   "kind": "character",
+   "engines": [
+    "VOCALOID"
+   ],
+   "aliases": [],
+   "month": null,
+   "day": null,
+   "birthday": null
+  },
+  {
+   "title": "Weina",
+   "kind": "character",
+   "engines": [
+    "Synthesizer V"
+   ],
+   "aliases": [
+    "小维纳"
+   ],
+   "month": null,
+   "day": null,
+   "birthday": null
+  },
+  {
+   "title": "Yuma",
+   "kind": "character",
+   "engines": [
+    "Synthesizer V"
+   ],
+   "aliases": [],
+   "month": null,
+   "day": null,
+   "birthday": null
+  },
+  {
+   "title": "Zing",
+   "kind": "character",
+   "engines": [
+    "VOCALOID"
+   ],
+   "aliases": [],
+   "month": null,
+   "day": null,
+   "birthday": null
+  },
+  {
+   "title": "予笼予崖",
+   "kind": "character",
+   "engines": [
+    "VOCALOID"
+   ],
+   "aliases": [
+    "黑白牙",
+    "予笼、予崖"
+   ],
+   "month": null,
+   "day": null,
+   "birthday": null
+  },
+  {
+   "title": "从铮",
+   "kind": "character",
+   "engines": [
+    "Synthesizer V"
+   ],
+   "aliases": [
+    "Cong Zheng"
+   ],
+   "month": null,
+   "day": null,
+   "birthday": null
+  },
+  {
+   "title": "何畅",
+   "kind": "character",
+   "engines": [
+    "X Studio"
+   ],
+   "aliases": [],
+   "month": null,
+   "day": null,
+   "birthday": null
+  },
+  {
+   "title": "依惟",
+   "kind": "character",
+   "engines": [
+    "Synthesizer V"
+   ],
+   "aliases": [
+    "Yi Wei",
+    "YW"
+   ],
+   "month": null,
+   "day": null,
+   "birthday": null
+  },
+  {
+   "title": "叁琏",
+   "kind": "character",
+   "engines": [
+    "UTAU"
+   ],
+   "aliases": [],
+   "month": null,
+   "day": null,
+   "birthday": null
+  },
+  {
+   "title": "名取依白野",
+   "kind": "character",
+   "engines": [
+    "UTAU",
+    "VocalSharp"
+   ],
+   "aliases": [
+    "阿白",
+    "名取依 白野"
+   ],
+   "month": null,
+   "day": null,
+   "birthday": null
+  },
+  {
+   "title": "嘟嘟",
+   "kind": "character",
+   "engines": [
+    "ACE Studio"
+   ],
+   "aliases": [],
+   "month": null,
+   "day": null,
+   "birthday": null
+  },
+  {
+   "title": "天咲华吟",
+   "kind": "character",
+   "engines": [
+    "VOCALOID"
+   ],
+   "aliases": [
+    "天咲華吟"
+   ],
+   "month": null,
+   "day": null,
+   "birthday": null
+  },
+  {
+   "title": "奕夕",
+   "kind": "character",
+   "engines": [
+    "Synthesizer V"
+   ],
+   "aliases": [
+    "Yi Xi",
+    "YI",
+    "YX"
+   ],
+   "month": null,
+   "day": null,
+   "birthday": null
+  },
+  {
+   "title": "娜芙",
+   "kind": "character",
+   "engines": [
+    "UTAU",
+    "X Studio"
+   ],
+   "aliases": [],
+   "month": null,
+   "day": null,
+   "birthday": null
+  },
+  {
+   "title": "字典君",
+   "kind": "character",
+   "engines": [
+    "VOCALOID"
+   ],
+   "aliases": [],
+   "month": null,
+   "day": null,
+   "birthday": null
+  },
+  {
+   "title": "安可",
+   "kind": "character",
+   "engines": [
+    "ACE Studio",
+    "DeepVocal",
+    "UTAU",
+    "VocalSharp",
+    "X Studio"
+   ],
+   "aliases": [
+    "Anco"
+   ],
+   "month": null,
+   "day": null,
+   "birthday": null
+  },
+  {
+   "title": "小夜",
+   "kind": "character",
+   "engines": [
+    "ACE Studio",
+    "X Studio"
+   ],
+   "aliases": [],
+   "month": null,
+   "day": null,
+   "birthday": null
+  },
+  {
+   "title": "尘霜",
+   "kind": "character",
+   "engines": [
+    "X Studio"
+   ],
+   "aliases": [],
+   "month": null,
+   "day": null,
+   "birthday": null
+  },
+  {
+   "title": "岸晓",
+   "kind": "character",
+   "engines": [
+    "Synthesizer V"
+   ],
+   "aliases": [
+    "诗岸哥"
+   ],
+   "month": null,
+   "day": null,
+   "birthday": null
+  },
+  {
+   "title": "弥斗Naota",
+   "kind": "character",
+   "engines": [
+    "UTAU"
+   ],
+   "aliases": [
+    "弥斗ナオタ/弥斗ナオミ、弥斗直太/直美"
+   ],
+   "month": null,
+   "day": null,
+   "birthday": null
+  },
+  {
+   "title": "徵羽莫蒽",
+   "kind": "character",
+   "engines": [
+    "VOCALOID"
+   ],
+   "aliases": [
+    "Zhiyu Morn"
+   ],
+   "month": null,
+   "day": null,
+   "birthday": null
+  },
+  {
+   "title": "息弥",
+   "kind": "character",
+   "engines": [
+    "DiffSinger"
+   ],
+   "aliases": [
+    "蚊子鸟",
+    "西米",
+    "阿煩"
+   ],
+   "month": null,
+   "day": null,
+   "birthday": null
+  },
+  {
+   "title": "战音DORA",
+   "kind": "character",
+   "engines": [
+    "VOCALOID"
+   ],
+   "aliases": [],
+   "month": null,
+   "day": null,
+   "birthday": null
+  },
+  {
+   "title": "拉链天依",
+   "kind": "character",
+   "engines": [
+    "VOCALOID"
+   ],
+   "aliases": [
+    "zip（或者芮噗）"
+   ],
+   "month": null,
+   "day": null,
+   "birthday": null
+  },
+  {
+   "title": "朗川",
+   "kind": "character",
+   "engines": [
+    "Synthesizer V"
+   ],
+   "aliases": [
+    "Lang Chuan",
+    "LC"
+   ],
+   "month": null,
+   "day": null,
+   "birthday": null
+  },
+  {
+   "title": "未抒",
+   "kind": "character",
+   "engines": [
+    "Synthesizer V"
+   ],
+   "aliases": [
+    "WeiShu"
+   ],
+   "month": null,
+   "day": null,
+   "birthday": null
+  },
+  {
+   "title": "林籁",
+   "kind": "character",
+   "engines": [
+    "Synthesizer V"
+   ],
+   "aliases": [
+    "Lin Lai",
+    "林簌"
+   ],
+   "month": null,
+   "day": null,
+   "birthday": null
+  },
+  {
+   "title": "某医生",
+   "kind": "character",
+   "engines": [
+    "UTAU"
+   ],
+   "aliases": [
+    "某医生",
+    "我我"
+   ],
+   "month": null,
+   "day": null,
+   "birthday": null
+  },
+  {
+   "title": "楚瓷",
+   "kind": "character",
+   "engines": [
+    "ACE Studio",
+    "X Studio"
+   ],
+   "aliases": [],
+   "month": null,
+   "day": null,
+   "birthday": null
+  },
+  {
+   "title": "沉砺",
+   "kind": "character",
+   "engines": [
+    "Synthesizer V"
+   ],
+   "aliases": [
+    "Chen Li",
+    "CL"
+   ],
+   "month": null,
+   "day": null,
+   "birthday": null
+  },
+  {
+   "title": "沨漪",
+   "kind": "character",
+   "engines": [
+    "Synthesizer V"
+   ],
+   "aliases": [
+    "涟漪"
+   ],
+   "month": null,
+   "day": null,
+   "birthday": null
+  },
+  {
+   "title": "波音律",
+   "kind": "character",
+   "engines": [
+    "ACE Studio",
+    "DeepVocal",
+    "UTAU",
+    "VOICEVOX"
+   ],
+   "aliases": [
+    "波音",
+    "波音 (Namine Ritsu)"
+   ],
+   "month": null,
+   "day": null,
+   "birthday": null
+  },
+  {
+   "title": "浅色蓝",
+   "kind": "character",
+   "engines": [
+    "UTAU"
+   ],
+   "aliases": [
+    "ランちゃん",
+    "淺色 藍/浅色ラン/Lam Azairo"
+   ],
+   "month": null,
+   "day": null,
+   "birthday": null
+  },
+  {
+   "title": "浊令",
+   "kind": "character",
+   "engines": [
+    "VOCALOID"
+   ],
+   "aliases": [
+    "乐正纱纱"
+   ],
+   "month": null,
+   "day": null,
+   "birthday": null
+  },
+  {
+   "title": "温熙",
+   "kind": "character",
+   "engines": [
+    "DeepVocal"
+   ],
+   "aliases": [],
+   "month": null,
+   "day": null,
+   "birthday": null
+  },
+  {
+   "title": "澄宵",
+   "kind": "character",
+   "engines": [
+    "Synthesizer V"
+   ],
+   "aliases": [
+    "Cheng Xiao"
+   ],
+   "month": null,
+   "day": null,
+   "birthday": null
+  },
+  {
+   "title": "烛泠",
+   "kind": "character",
+   "engines": [
+    "DeepVocal",
+    "UTAU"
+   ],
+   "aliases": [
+    "Juliet"
+   ],
+   "month": null,
+   "day": null,
+   "birthday": null
+  },
+  {
+   "title": "煊宇",
+   "kind": "character",
+   "engines": [
+    "Synthesizer V"
+   ],
+   "aliases": [
+    "Xuan Yu"
+   ],
+   "month": null,
+   "day": null,
+   "birthday": null
+  },
+  {
+   "title": "牙音",
+   "kind": "character",
+   "engines": [
+    "VOCALOID"
+   ],
+   "aliases": [
+    "阴阳头"
+   ],
+   "month": null,
+   "day": null,
+   "birthday": null
+  },
+  {
+   "title": "牧心",
+   "kind": "character",
+   "engines": [
+    "Synthesizer V"
+   ],
+   "aliases": [
+    "心心"
+   ],
+   "month": null,
+   "day": null,
+   "birthday": null
+  },
+  {
+   "title": "琉璃Liliko",
+   "kind": "character",
+   "engines": [
+    "AISingers",
+    "MUTA"
+   ],
+   "aliases": [
+    "琉璃",
+    "琉半憨"
+   ],
+   "month": null,
+   "day": null,
+   "birthday": null
+  },
+  {
+   "title": "琪亚娜·卡斯兰娜",
+   "kind": "character",
+   "engines": [
+    "Sharpkey"
+   ],
+   "aliases": [
+    "琪亚娜"
+   ],
+   "month": null,
+   "day": null,
+   "birthday": null
+  },
+  {
+   "title": "瑛璨",
+   "kind": "character",
+   "engines": [
+    "VoiSona"
+   ],
+   "aliases": [
+    "Yingcan 瑛璨"
+   ],
+   "month": null,
+   "day": null,
+   "birthday": null
+  },
+  {
+   "title": "白黑Nari",
+   "kind": "character",
+   "engines": [
+    "UTAU"
+   ],
+   "aliases": [
+    "白黒ナリ（Shirokuro nari）"
+   ],
+   "month": null,
+   "day": null,
+   "birthday": null
+  },
+  {
+   "title": "眠千诗",
+   "kind": "character",
+   "engines": [
+    "DeepVocal",
+    "UTAU"
+   ],
+   "aliases": [
+    "眠眠",
+    "小诗"
+   ],
+   "month": null,
+   "day": null,
+   "birthday": null
+  },
+  {
+   "title": "知夏Natsu",
+   "kind": "character",
+   "engines": [
+    "ACE Studio",
+    "UTAU"
+   ],
+   "aliases": [
+    "知夏"
+   ],
+   "month": null,
+   "day": null,
+   "birthday": null
+  },
+  {
+   "title": "石棉(虚拟歌手)",
+   "kind": "character",
+   "engines": [
+    "ACE Studio",
+    "DeepVocal",
+    "DiffSinger",
+    "UTAU"
+   ],
+   "aliases": [
+    "石棉"
+   ],
+   "month": null,
+   "day": null,
+   "birthday": null
+  },
+  {
+   "title": "绫彩音",
+   "kind": "character",
+   "engines": [
+    "VOCALOID"
+   ],
+   "aliases": [
+    "彩音",
+    "绫彩音 Ling Caiyin"
+   ],
+   "month": null,
+   "day": null,
+   "birthday": null
+  },
+  {
+   "title": "翊",
+   "kind": "character",
+   "engines": [
+    "DeepVocal"
+   ],
+   "aliases": [
+    "阿翊",
+    "翊 EE"
+   ],
+   "month": null,
+   "day": null,
+   "birthday": null
+  },
+  {
+   "title": "翎婉",
+   "kind": "character",
+   "engines": [
+    "Synthesizer V"
+   ],
+   "aliases": [
+    "Ling Wan"
+   ],
+   "month": null,
+   "day": null,
+   "birthday": null
+  },
+  {
+   "title": "舞语",
+   "kind": "character",
+   "engines": [
+    "DiffSinger",
+    "X Studio"
+   ],
+   "aliases": [],
+   "month": null,
+   "day": null,
+   "birthday": null
+  },
+  {
+   "title": "艾尔法(歌姬)",
+   "kind": "character",
+   "engines": [
+    "X Studio"
+   ],
+   "aliases": [
+    "艾尔法 Alpha"
+   ],
+   "month": null,
+   "day": null,
+   "birthday": null
+  },
+  {
+   "title": "芝麻糊天依",
+   "kind": "character",
+   "engines": [
+    "VOCALOID"
+   ],
+   "aliases": [],
+   "month": null,
+   "day": null,
+   "birthday": null
+  },
+  {
+   "title": "茉忆",
+   "kind": "character",
+   "engines": [
+    "Synthesizer V"
+   ],
+   "aliases": [
+    "Mo Yi",
+    "ML"
+   ],
+   "month": null,
+   "day": null,
+   "birthday": null
+  },
+  {
+   "title": "蕴华",
+   "kind": "character",
+   "engines": [
+    "Synthesizer V"
+   ],
+   "aliases": [
+    "Yun Hua",
+    "YH"
+   ],
+   "month": null,
+   "day": null,
+   "birthday": null
+  },
+  {
+   "title": "薛楚良",
+   "kind": "character",
+   "engines": [
+    "UTAU"
+   ],
+   "aliases": [],
+   "month": null,
+   "day": null,
+   "birthday": null
+  },
+  {
+   "title": "蝶音",
+   "kind": "character",
+   "engines": [
+    "VOCALOID"
+   ],
+   "aliases": [
+    "梦の蝶",
+    "蝶音（chow)"
+   ],
+   "month": null,
+   "day": null,
+   "birthday": null
+  },
+  {
+   "title": "观雨",
+   "kind": "character",
+   "engines": [
+    "DeepVocal",
+    "Vogen",
+    "X Studio"
+   ],
+   "aliases": [
+    "Loli_DV",
+    "关羽"
+   ],
+   "month": null,
+   "day": null,
+   "birthday": null
+  },
+  {
+   "title": "豪叶",
+   "kind": "character",
+   "engines": [
+    "DiffSinger",
+    "X Studio"
+   ],
+   "aliases": [
+    "好耶"
+   ],
+   "month": null,
+   "day": null,
+   "birthday": null
+  },
+  {
+   "title": "贪食花",
+   "kind": "character",
+   "engines": [
+    "VOCALOID"
+   ],
+   "aliases": [],
+   "month": null,
+   "day": null,
+   "birthday": null
+  },
+  {
+   "title": "贺恩",
+   "kind": "character",
+   "engines": [
+    "VOCALOID"
+   ],
+   "aliases": [
+    "言挑挑",
+    "阿仍"
+   ],
+   "month": null,
+   "day": null,
+   "birthday": null
+  },
+  {
+   "title": "赵英子",
+   "kind": "character",
+   "engines": [
+    "UTAU"
+   ],
+   "aliases": [
+    "中国古代的天使",
+    "趙英子/Chou Eiko"
+   ],
+   "month": null,
+   "day": null,
+   "birthday": null
+  },
+  {
+   "title": "起氏双子",
+   "kind": "character",
+   "engines": [
+    "ACE Studio",
+    "DeepVocal",
+    "UTAU"
+   ],
+   "aliases": [],
+   "month": null,
+   "day": null,
+   "birthday": null
+  },
+  {
+   "title": "辉宇·星",
+   "kind": "character",
+   "engines": [
+    "DeepVocal",
+    "DiffSinger",
+    "X Studio"
+   ],
+   "aliases": [
+    "辉宇·星（X Studio）",
+    "輝宇ホシ（主人格日语名别称）",
+    "辉宇"
+   ],
+   "month": null,
+   "day": null,
+   "birthday": null
+  },
+  {
+   "title": "铱离子",
+   "kind": "character",
+   "engines": [
+    "UTAU"
+   ],
+   "aliases": [
+    "IR+",
+    "一粒子",
+    "小王八羔子"
+   ],
+   "month": null,
+   "day": null,
+   "birthday": null
+  },
+  {
+   "title": "银星(启梦计划)",
+   "kind": "character",
+   "engines": [
+    "DeepVocal"
+   ],
+   "aliases": [
+    "银星 Galaxy"
+   ],
+   "month": null,
+   "day": null,
+   "birthday": null
+  },
+  {
+   "title": "陌叙",
+   "kind": "character",
+   "engines": [
+    "Synthesizer V"
+   ],
+   "aliases": [
+    "Mo Xu",
+    "MX"
+   ],
+   "month": null,
+   "day": null,
+   "birthday": null
+  },
+  {
+   "title": "青溯",
+   "kind": "character",
+   "engines": [
+    "Synthesizer V"
+   ],
+   "aliases": [
+    "MAN-F3"
+   ],
+   "month": null,
+   "day": null,
+   "birthday": null
+  },
+  {
+   "title": "韵泉",
+   "kind": "character",
+   "engines": [
+    "Synthesizer V"
+   ],
+   "aliases": [
+    "Yun Quan"
+   ],
+   "month": null,
+   "day": null,
+   "birthday": null
+  },
+  {
+   "title": "飞梦姬",
+   "kind": "character",
+   "engines": [
+    "DeepVocal",
+    "UTAU"
+   ],
+   "aliases": [
+    "非猛基",
+    "飞梦"
+   ],
+   "month": null,
+   "day": null,
+   "birthday": null
+  },
+  {
+   "title": "黑昴宿",
+   "kind": "character",
+   "engines": [
+    "DeepVocal",
+    "NNSVS",
+    "TALQu",
+    "UTAU"
+   ],
+   "aliases": [],
+   "month": null,
+   "day": null,
+   "birthday": null
+  },
+  {
+   "title": "默辰",
+   "kind": "character",
+   "engines": [
+    "Synthesizer V"
+   ],
+   "aliases": [
+    "MAN-M2"
+   ],
+   "month": null,
+   "day": null,
+   "birthday": null
+  },
+  {
+   "title": "山新",
+   "kind": "related",
+   "engines": [],
+   "aliases": [],
+   "month": 1,
+   "day": 1,
+   "birthday": "1月1日"
+  },
+  {
+   "title": "清水夕日",
+   "kind": "related",
+   "engines": [],
+   "aliases": [],
+   "month": 4,
+   "day": 10,
+   "birthday": "4月10日"
+  },
+  {
+   "title": "停电前夜",
+   "kind": "related",
+   "engines": [],
+   "aliases": [],
+   "month": 5,
+   "day": 24,
+   "birthday": "5月24日"
+  },
+  {
+   "title": "纯白",
+   "kind": "related",
+   "engines": [],
+   "aliases": [],
+   "month": 5,
+   "day": 24,
+   "birthday": "5月24日"
+  },
+  {
+   "title": "空气凝Klean",
+   "kind": "related",
+   "engines": [],
+   "aliases": [],
+   "month": 6,
+   "day": 17,
+   "birthday": "6月17日"
+  },
+  {
+   "title": "维熙",
+   "kind": "related",
+   "engines": [],
+   "aliases": [],
+   "month": 9,
+   "day": 7,
+   "birthday": "9月7日"
+  },
+  {
+   "title": "Warma",
+   "kind": "related",
+   "engines": [],
+   "aliases": [],
+   "month": 10,
+   "day": 26,
+   "birthday": "10月26日"
+  }
+ ]
+}

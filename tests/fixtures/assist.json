@@ -1,0 +1,85 @@
+{
+ "generated_at": "2026-11-25T09:00:00+08:00",
+ "margin_percent": 20,
+ "levels": {
+  "殿堂": {
+   "threshold": 100000,
+   "lower": 80000,
+   "entries": [
+    {
+     "id": "av1",
+     "title": "测试曲A",
+     "view": 98765,
+     "url": "https://www.bilibili.com/video/av1",
+     "engine": ""
+    },
+    {
+     "id": "BV1xx411c7mD",
+     "title": "测试曲B",
+     "view": 81234,
+     "url": "",
+     "engine": "VOCALOID"
+    },
+    {
+     "id": "av3",
+     "title": "已经达成的曲",
+     "view": 150000,
+     "url": "https://www.bilibili.com/video/av3",
+     "engine": ""
+    }
+   ],
+   "candidates": [
+    {
+     "id": "av1",
+     "title": "测试曲A",
+     "view": 98765,
+     "engine": ""
+    },
+    {
+     "id": "BV1xx411c7mD",
+     "title": "测试曲B",
+     "view": 81234,
+     "engine": "VOCALOID"
+    },
+    {
+     "id": "av9",
+     "title": "距离还远的曲",
+     "view": 50000,
+     "engine": ""
+    },
+    {
+     "id": "av3",
+     "title": "已经达成的曲",
+     "view": 150000,
+     "engine": ""
+    }
+   ]
+  },
+  "传说": {
+   "threshold": 1000000,
+   "lower": 800000,
+   "entries": [
+    {
+     "id": "av4",
+     "title": "传说测试曲",
+     "view": 923456,
+     "url": "https://www.bilibili.com/video/av4",
+     "engine": "ACE Studio"
+    }
+   ]
+  },
+  "神话": {
+   "threshold": 10000000,
+   "lower": 8000000,
+   "entries": [
+    {
+     "id": "av5",
+     "title": "神话测试曲",
+     "view": 9123456,
+     "url": "https://www.bilibili.com/video/av5",
+     "engine": "Synthesizer V"
+    }
+   ]
+  }
+ }
+}

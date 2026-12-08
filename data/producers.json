@@ -1,0 +1,5080 @@
+{
+ "generated_at": "2026-11-25T14:02:52+08:00",
+ "source": {
+  "list_page": "List:创作者列表/P主",
+  "url": "https://vcpedia.cn/List:%E5%88%9B%E4%BD%9C%E8%80%85%E5%88%97%E8%A1%A8/P%E4%B8%BB",
+  "honors": "VCPedia 各引擎中文荣誉曲分类 + 歌曲信息框 UP主 字段"
+ },
+ "count": 237,
+ "producers": [
+  {
+   "name": "JUSF周存",
+   "article": "JUSF周存",
+   "intro": "咏吟轩所属知名P主，2011年初投稿。創作風格以古典流行、電子音樂為主，是第一位擁有百首殿堂曲的創作者。知名作品有生涯系列、愷撒系列、《代替我》等。",
+   "bilibili_id": "341368",
+   "wyy_id": "1066136",
+   "aliases": [],
+   "honors": {
+    "殿堂": 108,
+    "传说": 34
+   },
+   "songs": [
+    {
+     "title": "EXpres",
+     "level": "传说"
+    },
+    {
+     "title": "I.I.IDIOT",
+     "level": "传说"
+    },
+    {
+     "title": "I.I.IGROK",
+     "level": "传说"
+    },
+    {
+     "title": "KATA",
+     "level": "传说"
+    },
+    {
+     "title": "Meave",
+     "level": "传说"
+    },
+    {
+     "title": "九天九夜",
+     "level": "传说"
+    },
+    {
+     "title": "二十三",
+     "level": "传说"
+    },
+    {
+     "title": "代替我",
+     "level": "传说"
+    }
+   ],
+   "listed": true
+  },
+  {
+   "name": "ilem",
+   "article": "ilem",
+   "intro": "知名一体机P主，bilibili2018、2019百大UP主。2014年发布初投稿《一样》。《普通DISCO》《达拉崩吧》《勾指起誓》等作品在大众文化中颇为知名。",
+   "bilibili_id": "3379951",
+   "wyy_id": "",
+   "aliases": [],
+   "honors": {
+    "殿堂": 52,
+    "传说": 37,
+    "神话": 3
+   },
+   "songs": [
+    {
+     "title": "勾指起誓",
+     "level": "神话"
+    },
+    {
+     "title": "苍蝇",
+     "level": "神话"
+    },
+    {
+     "title": "达拉崩吧",
+     "level": "神话"
+    },
+    {
+     "title": "9Bang15便士",
+     "level": "传说"
+    },
+    {
+     "title": "〇",
+     "level": "传说"
+    },
+    {
+     "title": "一人行者",
+     "level": "传说"
+    },
+    {
+     "title": "上下上下",
+     "level": "传说"
+    },
+    {
+     "title": "上山岗",
+     "level": "传说"
+    }
+   ],
+   "listed": true
+  },
+  {
+   "name": "纯白",
+   "article": "纯白",
+   "intro": "知名曲作，2012年初投稿，有社团Sodatune。知名作品《白石溪》《中华少女系列》。",
+   "bilibili_id": "123372",
+   "wyy_id": "12057017",
+   "aliases": [],
+   "honors": {
+    "殿堂": 57,
+    "传说": 3
+   },
+   "songs": [
+    {
+     "title": "中华少女·终",
+     "level": "传说"
+    },
+    {
+     "title": "中华粘土娘",
+     "level": "传说"
+    },
+    {
+     "title": "千里邀月",
+     "level": "传说"
+    },
+    {
+     "title": "Artificial Emotions",
+     "level": "殿堂"
+    },
+    {
+     "title": "Best Wishes",
+     "level": "殿堂"
+    },
+    {
+     "title": "Great Voyage",
+     "level": "殿堂"
+    },
+    {
+     "title": "Political不正确",
+     "level": "殿堂"
+    },
+    {
+     "title": "与君愿",
+     "level": "殿堂"
+    }
+   ],
+   "listed": true
+  },
+  {
+   "name": "DELA",
+   "article": "DELA",
+   "intro": "曲师，2013年开始活动。与雨狸搭档，有妄想症Paranoia等知名系列曲。",
+   "bilibili_id": "358606",
+   "wyy_id": "1088061",
+   "aliases": [],
+   "honors": {
+    "殿堂": 32,
+    "传说": 12
+   },
+   "songs": [
+    {
+     "title": "一重加害",
+     "level": "传说"
+    },
+    {
+     "title": "七重痼病",
+     "level": "传说"
+    },
+    {
+     "title": "九重现实",
+     "level": "传说"
+    },
+    {
+     "title": "二重变革",
+     "level": "传说"
+    },
+    {
+     "title": "五重空洞",
+     "level": "传说"
+    },
+    {
+     "title": "八重回归",
+     "level": "传说"
+    },
+    {
+     "title": "六重不忠",
+     "level": "传说"
+    },
+    {
+     "title": "四重罪孽",
+     "level": "传说"
+    }
+   ],
+   "listed": true
+  },
+  {
+   "name": "litterzy",
+   "article": "litterzy",
+   "intro": "圈内知名P主，曲风复杂多变，是中文V家里第二位拥有超过五十万粉丝的P主。代表作品有《万古生香》。",
+   "bilibili_id": "43855",
+   "wyy_id": "",
+   "aliases": [],
+   "honors": {
+    "殿堂": 35,
+    "传说": 3,
+    "神话": 2
+   },
+   "songs": [
+    {
+     "title": "万古生香",
+     "level": "神话"
+    },
+    {
+     "title": "冠世一战",
+     "level": "神话"
+    },
+    {
+     "title": "洛天依你到底把我家钥匙放在哪里了",
+     "level": "传说"
+    },
+    {
+     "title": "主播有点忙",
+     "level": "殿堂"
+    },
+    {
+     "title": "书生",
+     "level": "殿堂"
+    },
+    {
+     "title": "你咋不上天",
+     "level": "殿堂"
+    },
+    {
+     "title": "假装清醒",
+     "level": "殿堂"
+    },
+    {
+     "title": "兔儿嗨",
+     "level": "殿堂"
+    }
+   ],
+   "listed": true
+  },
+  {
+   "name": "阿良良木健",
+   "article": "阿良良木健",
+   "intro": "人称校长。知名词曲作者，2012年发布虚拟歌手初投稿。作品《I LOVE U》《绝体绝命》《不老不死》脍炙人口。",
+   "bilibili_id": "112428",
+   "wyy_id": "964311",
+   "aliases": [],
+   "honors": {
+    "殿堂": 33,
+    "传说": 7
+   },
+   "songs": [
+    {
+     "title": "I LOVE U",
+     "level": "传说"
+    },
+    {
+     "title": "一点一点",
+     "level": "传说"
+    },
+    {
+     "title": "不老不死",
+     "level": "传说"
+    },
+    {
+     "title": "我约等于世界",
+     "level": "传说"
+    },
+    {
+     "title": "无理无智",
+     "level": "传说"
+    },
+    {
+     "title": "春风来",
+     "level": "传说"
+    },
+    {
+     "title": "绝体绝命",
+     "level": "传说"
+    },
+    {
+     "title": "36岁小学生初投稿原创摇滚暂别作",
+     "level": "殿堂"
+    }
+   ],
+   "listed": true
+  },
+  {
+   "name": "COP",
+   "article": "COP",
+   "intro": "人称条条。知名词曲作者，2012年发布初投稿《夏风》。作品《霜雪千年》《世末歌者系列》人尽皆知。",
+   "bilibili_id": "396194",
+   "wyy_id": "12002071",
+   "aliases": [],
+   "honors": {
+    "殿堂": 32,
+    "传说": 5
+   },
+   "songs": [
+    {
+     "title": "Code：TY712",
+     "level": "传说"
+    },
+    {
+     "title": "Hello&bye,days",
+     "level": "传说"
+    },
+    {
+     "title": "为了你唱下去",
+     "level": "传说"
+    },
+    {
+     "title": "凉雨",
+     "level": "传说"
+    },
+    {
+     "title": "灼之花",
+     "level": "传说"
+    },
+    {
+     "title": "10p.m.",
+     "level": "殿堂"
+    },
+    {
+     "title": "Bunny lullaby",
+     "level": "殿堂"
+    },
+    {
+     "title": "HOME",
+     "level": "殿堂"
+    }
+   ],
+   "listed": true
+  },
+  {
+   "name": "iKz_茶壶",
+   "article": "iKz",
+   "intro": "曲师，社团Signal-E创始人之一，2013年初投稿。代表作《反派死于话多》等。",
+   "bilibili_id": "25681",
+   "wyy_id": "12027515",
+   "aliases": [],
+   "honors": {
+    "殿堂": 31,
+    "传说": 3
+   },
+   "songs": [
+    {
+     "title": "反派死于话多",
+     "level": "传说"
+    },
+    {
+     "title": "呆呆一呆呆",
+     "level": "传说"
+    },
+    {
+     "title": "杠上开花",
+     "level": "传说"
+    },
+    {
+     "title": "不给糖就捣乱",
+     "level": "殿堂"
+    },
+    {
+     "title": "人鱼电台",
+     "level": "殿堂"
+    },
+    {
+     "title": "伪善∪悖论",
+     "level": "殿堂"
+    },
+    {
+     "title": "原味鸡的号哭",
+     "level": "殿堂"
+    },
+    {
+     "title": "双喜拍门",
+     "level": "殿堂"
+    }
+   ],
+   "listed": true
+  },
+  {
+   "name": "鬼面P",
+   "article": "鬼面P",
+   "intro": "无名社所属调校师，2015年初投稿。除高频率投稿翻唱曲外，还有大量原创曲调校作品，产量颇丰。",
+   "bilibili_id": "12355462",
+   "wyy_id": "12610529",
+   "aliases": [],
+   "honors": {
+    "殿堂": 28
+   },
+   "songs": [
+    {
+     "title": "99次我爱TA",
+     "level": "殿堂"
+    },
+    {
+     "title": "Newboy",
+     "level": "殿堂"
+    },
+    {
+     "title": "一舞英歌",
+     "level": "殿堂"
+    },
+    {
+     "title": "你要不要同我吹吹风",
+     "level": "殿堂"
+    },
+    {
+     "title": "免我蹉跎苦/鬼面P乐正绫版",
+     "level": "殿堂"
+    },
+    {
+     "title": "免我蹉跎苦/鬼面P洛天依版",
+     "level": "殿堂"
+    },
+    {
+     "title": "凄美地",
+     "level": "殿堂"
+    },
+    {
+     "title": "十万个春天",
+     "level": "殿堂"
+    }
+   ],
+   "listed": true
+  },
+  {
+   "name": "Licis",
+   "article": "Licis",
+   "intro": "一体机P主，出道于2016年。现为在职医生。头像中的鸟类为大麻鳽。代表作有《蝉鸣死去的夜晚》。",
+   "bilibili_id": "49409848",
+   "wyy_id": "",
+   "aliases": [],
+   "honors": {
+    "殿堂": 23
+   },
+   "songs": [
+    {
+     "title": "Everlasting",
+     "level": "殿堂"
+    },
+    {
+     "title": "FIRE",
+     "level": "殿堂"
+    },
+    {
+     "title": "乔戈里的自白信",
+     "level": "殿堂"
+    },
+    {
+     "title": "仿生人与机械鸟",
+     "level": "殿堂"
+    },
+    {
+     "title": "休止符",
+     "level": "殿堂"
+    },
+    {
+     "title": "告诉我你歌唱的理由吧",
+     "level": "殿堂"
+    },
+    {
+     "title": "学会接纳苦难吧",
+     "level": "殿堂"
+    },
+    {
+     "title": "宇宙天狗",
+     "level": "殿堂"
+    }
+   ],
+   "listed": true
+  },
+  {
+   "name": "动点P",
+   "article": "动点P",
+   "intro": "知名调校师，2015年初投稿。常向Vsinger官方供稿，知名调校作品《万分之一的光》《星愿StarWish》等。",
+   "bilibili_id": "12481783",
+   "wyy_id": "",
+   "aliases": [
+    "动次打次的动点p"
+   ],
+   "honors": {
+    "殿堂": 21,
+    "传说": 1
+   },
+   "songs": [
+    {
+     "title": "咱俩谁管谁叫爹",
+     "level": "传说"
+    },
+    {
+     "title": "Bloom",
+     "level": "殿堂"
+    },
+    {
+     "title": "Sea for you",
+     "level": "殿堂"
+    },
+    {
+     "title": "Susan说",
+     "level": "殿堂"
+    },
+    {
+     "title": "你所不知道的",
+     "level": "殿堂"
+    },
+    {
+     "title": "凌晨五点半",
+     "level": "殿堂"
+    },
+    {
+     "title": "初心依然",
+     "level": "殿堂"
+    },
+    {
+     "title": "卡路里",
+     "level": "殿堂"
+    }
+   ],
+   "listed": true
+  },
+  {
+   "name": "恩雅NYA（米库喵）",
+   "article": "米库喵",
+   "intro": "词曲作者，2009年开始活动。早期创作集中于初音未来相关，有社团初心社（2020年解散）。代表作《南亭阙》系列。曾因作品《终于把自己杀死了的我》陷入争议。",
+   "bilibili_id": "25666164",
+   "wyy_id": "12037036",
+   "aliases": [],
+   "honors": {
+    "殿堂": 20,
+    "传说": 2
+   },
+   "songs": [
+    {
+     "title": "COME BACK~重返巅峰~",
+     "level": "传说"
+    },
+    {
+     "title": "竹鼠煮熟术",
+     "level": "传说"
+    },
+    {
+     "title": "To B Continued",
+     "level": "殿堂"
+    },
+    {
+     "title": "万言歌",
+     "level": "殿堂"
+    },
+    {
+     "title": "伶人一曲骊歌柔",
+     "level": "殿堂"
+    },
+    {
+     "title": "依人如梦言如许",
+     "level": "殿堂"
+    },
+    {
+     "title": "依然和你在一起",
+     "level": "殿堂"
+    },
+    {
+     "title": "依言为定",
+     "level": "殿堂"
+    }
+   ],
+   "listed": true
+  },
+  {
+   "name": "Creuzer",
+   "article": "Creuzer",
+   "intro": "人称酷路泽，踏云社所属知名调校师，2014年初投稿。知名调校作品有《万古生香》等。也为上海禾念、忘川风华录等供稿。",
+   "bilibili_id": "3241451",
+   "wyy_id": "12080200",
+   "aliases": [],
+   "honors": {
+    "殿堂": 17,
+    "传说": 1
+   },
+   "songs": [
+    {
+     "title": "孩子气的战争/Creuzer版",
+     "level": "传说"
+    },
+    {
+     "title": "Blessing/中V12人版",
+     "level": "殿堂"
+    },
+    {
+     "title": "Fiction Blue/Creuzer版",
+     "level": "殿堂"
+    },
+    {
+     "title": "God Rest Ye Merry Gentlemen",
+     "level": "殿堂"
+    },
+    {
+     "title": "I Want My Tears Back",
+     "level": "殿堂"
+    },
+    {
+     "title": "PaIII SENSATION",
+     "level": "殿堂"
+    },
+    {
+     "title": "免我蹉跎苦/Creuzer版",
+     "level": "殿堂"
+    },
+    {
+     "title": "别找我麻烦",
+     "level": "殿堂"
+    }
+   ],
+   "listed": true
+  },
+  {
+   "name": "立入禁止",
+   "article": "立入禁止",
+   "intro": "词曲作者、调教师。出道于2022年，创作风格鲜明。代表作品有《人生速通法！》《YIZHU》《惊蛰正中央》等。",
+   "bilibili_id": "1895428890",
+   "wyy_id": "",
+   "aliases": [
+    "ここから立入禁止"
+   ],
+   "honors": {
+    "殿堂": 14,
+    "传说": 2
+   },
+   "songs": [
+    {
+     "title": "惊蛰正中央",
+     "level": "传说"
+    },
+    {
+     "title": "无",
+     "level": "传说"
+    },
+    {
+     "title": "TO BE CONTINUED",
+     "level": "殿堂"
+    },
+    {
+     "title": "YIZHU",
+     "level": "殿堂"
+    },
+    {
+     "title": "人生速通法！",
+     "level": "殿堂"
+    },
+    {
+     "title": "可是我",
+     "level": "殿堂"
+    },
+    {
+     "title": "地缚灵",
+     "level": "殿堂"
+    },
+    {
+     "title": "夜行迷子",
+     "level": "殿堂"
+    }
+   ],
+   "listed": true
+  },
+  {
+   "name": "HANA",
+   "article": "",
+   "intro": "填词作者、调校师，2024年初投稿。作品多为日文歌声合成曲的中文填词翻调。",
+   "bilibili_id": "73783743",
+   "wyy_id": "36623023",
+   "aliases": [
+    "没有花香的HANA"
+   ],
+   "honors": {
+    "殿堂": 10,
+    "传说": 5
+   },
+   "songs": [
+    {
+     "title": "Mimukauwa Nice Try/HANA版",
+     "level": "传说"
+    },
+    {
+     "title": "卖火柴的倒爷/HANA版",
+     "level": "传说"
+    },
+    {
+     "title": "学习时间到！/HANA版",
+     "level": "传说"
+    },
+    {
+     "title": "视奸/HANA版",
+     "level": "传说"
+    },
+    {
+     "title": "誓见/HANA版",
+     "level": "传说"
+    },
+    {
+     "title": "春日风暴/HANA版",
+     "level": "殿堂"
+    },
+    {
+     "title": "求婚/HANA版",
+     "level": "殿堂"
+    },
+    {
+     "title": "混沌布吉/HANA版",
+     "level": "殿堂"
+    }
+   ],
+   "listed": true
+  },
+  {
+   "name": "度娘你要闹哪样",
+   "article": "度娘你要闹哪样",
+   "intro": "填词作者，2017年初投稿。其翻唱填词作品借虚拟歌姬感怀历史。",
+   "bilibili_id": "15665591",
+   "wyy_id": "",
+   "aliases": [],
+   "honors": {
+    "殿堂": 12,
+    "传说": 3
+   },
+   "songs": [
+    {
+     "title": "幻想第四天灾",
+     "level": "传说"
+    },
+    {
+     "title": "我的悲伤是血做的",
+     "level": "传说"
+    },
+    {
+     "title": "群青(YOASOBI)/阿富汗版",
+     "level": "传说"
+    },
+    {
+     "title": "世界燃烧吧",
+     "level": "殿堂"
+    },
+    {
+     "title": "向罗马奔去",
+     "level": "殿堂"
+    },
+    {
+     "title": "奥斯曼DISCO",
+     "level": "殿堂"
+    },
+    {
+     "title": "杀死那个莫斯科人",
+     "level": "殿堂"
+    },
+    {
+     "title": "潮曦",
+     "level": "殿堂"
+    }
+   ],
+   "listed": true
+  },
+  {
+   "name": "Evalia",
+   "article": "Evalia",
+   "intro": "奶牛组所属曲作，唱见、舞见。2016年虚拟歌手初投稿。也有不少人声曲作。代表作《所以我伸出了手》等。与磁带君于2012年确定恋爱关系。",
+   "bilibili_id": "100302",
+   "wyy_id": "",
+   "aliases": [
+    "Evalia-爱娃"
+   ],
+   "honors": {
+    "殿堂": 14
+   },
+   "songs": [
+    {
+     "title": "Baphomet",
+     "level": "殿堂"
+    },
+    {
+     "title": "ROVE",
+     "level": "殿堂"
+    },
+    {
+     "title": "分裂症",
+     "level": "殿堂"
+    },
+    {
+     "title": "单行恶魔",
+     "level": "殿堂"
+    },
+    {
+     "title": "反派(Evalia)",
+     "level": "殿堂"
+    },
+    {
+     "title": "大梦仙缘",
+     "level": "殿堂"
+    },
+    {
+     "title": "我正下坠",
+     "level": "殿堂"
+    },
+    {
+     "title": "我的猫狂奔了一整夜",
+     "level": "殿堂"
+    }
+   ],
+   "listed": true
+  },
+  {
+   "name": "KBShinya",
+   "article": "KBShinya",
+   "intro": "古风唱见、曲作，bilibili2018、2019百大UP主；2016年开始在虚拟歌手领域活动。也使用塔库/禹歌的名义创作。参与忘川风华录系列作曲，知名作品《万象霜天》《木兰行》等。",
+   "bilibili_id": "423442",
+   "wyy_id": "",
+   "aliases": [],
+   "honors": {
+    "殿堂": 9,
+    "传说": 5
+   },
+   "songs": [
+    {
+     "title": "仙舟旧纪",
+     "level": "传说"
+    },
+    {
+     "title": "剑与雪",
+     "level": "传说"
+    },
+    {
+     "title": "弈",
+     "level": "传说"
+    },
+    {
+     "title": "故我逢真",
+     "level": "传说"
+    },
+    {
+     "title": "飞萤燃夜",
+     "level": "传说"
+    },
+    {
+     "title": "争命",
+     "level": "殿堂"
+    },
+    {
+     "title": "嘉平歌",
+     "level": "殿堂"
+    },
+    {
+     "title": "折足之谜",
+     "level": "殿堂"
+    }
+   ],
+   "listed": true
+  },
+  {
+   "name": "绛舞乱丸",
+   "article": "绛舞乱丸",
+   "intro": "词曲作者，电吉他手；2013年开始活动。社团Heroar成员。擅长金属风格，代表作有《从众效应系列》等。",
+   "bilibili_id": "188951",
+   "wyy_id": "12286669",
+   "aliases": [],
+   "honors": {
+    "殿堂": 13
+   },
+   "songs": [
+    {
+     "title": "不可能存在的女神",
+     "level": "殿堂"
+    },
+    {
+     "title": "九尾妖狐(绛舞乱丸)",
+     "level": "殿堂"
+    },
+    {
+     "title": "加特林",
+     "level": "殿堂"
+    },
+    {
+     "title": "向死而生(乐正绫)",
+     "level": "殿堂"
+    },
+    {
+     "title": "天朝从众效应",
+     "level": "殿堂"
+    },
+    {
+     "title": "如意算盘",
+     "level": "殿堂"
+    },
+    {
+     "title": "寿星街小结巴",
+     "level": "殿堂"
+    },
+    {
+     "title": "爱就是活见鬼",
+     "level": "殿堂"
+    }
+   ],
+   "listed": true
+  },
+  {
+   "name": "MOCKER44.",
+   "article": "MOCKER44.",
+   "intro": "原创音乐人，2025年开始在虚拟歌手领域活动。外号烧诗P，常与CTY2P、Risho合作。作品有《短恨歌》《欲泪海》等。",
+   "bilibili_id": "1402233397",
+   "wyy_id": "",
+   "aliases": [],
+   "honors": {
+    "殿堂": 10,
+    "传说": 2
+   },
+   "songs": [
+    {
+     "title": "残月",
+     "level": "传说"
+    },
+    {
+     "title": "短恨歌",
+     "level": "传说"
+    },
+    {
+     "title": "春死诀",
+     "level": "殿堂"
+    },
+    {
+     "title": "欲泪海",
+     "level": "殿堂"
+    },
+    {
+     "title": "花草野",
+     "level": "殿堂"
+    },
+    {
+     "title": "血路",
+     "level": "殿堂"
+    },
+    {
+     "title": "诗空茫",
+     "level": "殿堂"
+    },
+    {
+     "title": "逃离不开",
+     "level": "殿堂"
+    }
+   ],
+   "listed": true
+  },
+  {
+   "name": "命运结构_p",
+   "article": "",
+   "intro": "词曲作，2024年初投稿，曾用ID为天使重-{構}-。作品大多由诗岸演唱；另有账号在虚无中永存，主要用于投稿纯音乐作品。",
+   "bilibili_id": "481254001",
+   "wyy_id": "",
+   "aliases": [],
+   "honors": {
+    "殿堂": 11,
+    "传说": 1
+   },
+   "songs": [
+    {
+     "title": "夏日尽头的我们",
+     "level": "传说"
+    },
+    {
+     "title": "人类末日旅行",
+     "level": "殿堂"
+    },
+    {
+     "title": "倒霉蛋",
+     "level": "殿堂"
+    },
+    {
+     "title": "夜曲(诗岸)",
+     "level": "殿堂"
+    },
+    {
+     "title": "如花落般死去的你",
+     "level": "殿堂"
+    },
+    {
+     "title": "弄臣",
+     "level": "殿堂"
+    },
+    {
+     "title": "或许我",
+     "level": "殿堂"
+    },
+    {
+     "title": "旧日异事谈",
+     "level": "殿堂"
+    }
+   ],
+   "listed": true
+  },
+  {
+   "name": "奥莉安多",
+   "article": "奥莉安多",
+   "intro": "词、曲作。初投稿作品《请不要带我走。》在2025年一炮而红。",
+   "bilibili_id": "3546875932183198",
+   "wyy_id": "",
+   "aliases": [],
+   "honors": {
+    "殿堂": 10,
+    "传说": 1
+   },
+   "songs": [
+    {
+     "title": "没问Ti！",
+     "level": "传说"
+    },
+    {
+     "title": "人生和只身一人的旅程。",
+     "level": "殿堂"
+    },
+    {
+     "title": "人立方",
+     "level": "殿堂"
+    },
+    {
+     "title": "完？美？友！人！",
+     "level": "殿堂"
+    },
+    {
+     "title": "底色理论。",
+     "level": "殿堂"
+    },
+    {
+     "title": "我想知道你对于幸福的定义。",
+     "level": "殿堂"
+    },
+    {
+     "title": "我生于死去之日。",
+     "level": "殿堂"
+    },
+    {
+     "title": "我？爱？你？",
+     "level": "殿堂"
+    }
+   ],
+   "listed": true
+  },
+  {
+   "name": "海鲜面",
+   "article": "海鲜面",
+   "intro": "曲师，2013年初投稿，曾用ID康师傅の海鲜面。常与邪叫教主合作；多古风创作，知名作品有《万神纪》等。",
+   "bilibili_id": "935899",
+   "wyy_id": "",
+   "aliases": [],
+   "honors": {
+    "殿堂": 11
+   },
+   "songs": [
+    {
+     "title": "丧Day",
+     "level": "殿堂"
+    },
+    {
+     "title": "夜奔",
+     "level": "殿堂"
+    },
+    {
+     "title": "寄远书",
+     "level": "殿堂"
+    },
+    {
+     "title": "寻天山记",
+     "level": "殿堂"
+    },
+    {
+     "title": "廉价",
+     "level": "殿堂"
+    },
+    {
+     "title": "桥驿听雨落",
+     "level": "殿堂"
+    },
+    {
+     "title": "聂隐娘",
+     "level": "殿堂"
+    },
+    {
+     "title": "花田里犯了什么错",
+     "level": "殿堂"
+    }
+   ],
+   "listed": true
+  },
+  {
+   "name": "Ddickky",
+   "article": "Ddickky",
+   "intro": "词作，创作社团平行四界、歌姬企划五维介质创始人（据称已不再负责相关事宜）；2013年开始活动。人称李迪克。代表作《Seattle物语 II》。相关争议颇多。",
+   "bilibili_id": "882467",
+   "wyy_id": "",
+   "aliases": [],
+   "honors": {
+    "殿堂": 7,
+    "传说": 2
+   },
+   "songs": [
+    {
+     "title": "Seattle物语 II",
+     "level": "传说"
+    },
+    {
+     "title": "女孩你为何踮脚尖",
+     "level": "传说"
+    },
+    {
+     "title": "Seattle物语",
+     "level": "殿堂"
+    },
+    {
+     "title": "夏夕",
+     "level": "殿堂"
+    },
+    {
+     "title": "染殇",
+     "level": "殿堂"
+    },
+    {
+     "title": "梨花泽泽远山远",
+     "level": "殿堂"
+    },
+    {
+     "title": "每当有流星划过夜空",
+     "level": "殿堂"
+    }
+   ],
+   "listed": true
+  },
+  {
+   "name": "卦者灵风",
+   "article": "卦者灵风",
+   "intro": "无名社所属词曲作者，唱见。2016年初投稿；2020年前后歌曲转向本人演唱，但仍有虚拟歌手相关活动。擅长说唱类型创作，知名作品《阳光开朗大男孩》（本人演唱）、《中华少女·终》等。",
+   "bilibili_id": "2679304",
+   "wyy_id": "12498266",
+   "aliases": [
+    "卦者那啥子-{靈}-風"
+   ],
+   "honors": {
+    "殿堂": 9
+   },
+   "songs": [
+    {
+     "title": "你等于我",
+     "level": "殿堂"
+    },
+    {
+     "title": "呼救",
+     "level": "殿堂"
+    },
+    {
+     "title": "惊天磨刀团",
+     "level": "殿堂"
+    },
+    {
+     "title": "折桂",
+     "level": "殿堂"
+    },
+    {
+     "title": "斯芬克斯之谜",
+     "level": "殿堂"
+    },
+    {
+     "title": "杨玉环",
+     "level": "殿堂"
+    },
+    {
+     "title": "海",
+     "level": "殿堂"
+    },
+    {
+     "title": "说唱之王",
+     "level": "殿堂"
+    }
+   ],
+   "listed": true
+  },
+  {
+   "name": "沧弦落尘",
+   "article": "沧弦落尘",
+   "intro": "原创词作，主要创作人力VOCALOID填词。2020年以《饭圈小姐》开始在虚拟歌手领域活动。词作多关注现实。",
+   "bilibili_id": "4786825",
+   "wyy_id": "",
+   "aliases": [],
+   "honors": {
+    "殿堂": 7,
+    "传说": 2
+   },
+   "songs": [
+    {
+     "title": "是不是我本不该出生",
+     "level": "传说"
+    },
+    {
+     "title": "肮脏的神",
+     "level": "传说"
+    },
+    {
+     "title": "向左看齐？",
+     "level": "殿堂"
+    },
+    {
+     "title": "我亲爱的母亲",
+     "level": "殿堂"
+    },
+    {
+     "title": "我要控诉你谋杀",
+     "level": "殿堂"
+    },
+    {
+     "title": "无名之辈",
+     "level": "殿堂"
+    },
+    {
+     "title": "汹涌群羊",
+     "level": "殿堂"
+    }
+   ],
+   "listed": true
+  },
+  {
+   "name": "枫音Atsuko",
+   "article": "枫音Atsuko",
+   "intro": "曲师，2020年初投稿。常与林墨白合作。擅长电子舞曲风格。",
+   "bilibili_id": "8824322",
+   "wyy_id": "37124086",
+   "aliases": [],
+   "honors": {
+    "殿堂": 8
+   },
+   "songs": [
+    {
+     "title": "云底船",
+     "level": "殿堂"
+    },
+    {
+     "title": "人造心脏",
+     "level": "殿堂"
+    },
+    {
+     "title": "你的心愿",
+     "level": "殿堂"
+    },
+    {
+     "title": "向光(枫音Atsuko)",
+     "level": "殿堂"
+    },
+    {
+     "title": "夏日烟火倒影",
+     "level": "殿堂"
+    },
+    {
+     "title": "夏花(洛天依)",
+     "level": "殿堂"
+    },
+    {
+     "title": "海边城",
+     "level": "殿堂"
+    },
+    {
+     "title": "风来屿",
+     "level": "殿堂"
+    }
+   ],
+   "listed": true
+  },
+  {
+   "name": "被遗忘者的哀伤",
+   "article": "被遗忘者的哀伤",
+   "intro": "曲师，二胡手，2020年初投稿。代表作有《碎镜》《极星流浪夜》等。",
+   "bilibili_id": "12836485",
+   "wyy_id": "33390825",
+   "aliases": [],
+   "honors": {
+    "殿堂": 7,
+    "传说": 1
+   },
+   "songs": [
+    {
+     "title": "碎镜",
+     "level": "传说"
+    },
+    {
+     "title": "九光年宇宙",
+     "level": "殿堂"
+    },
+    {
+     "title": "她折断了她的笔",
+     "level": "殿堂"
+    },
+    {
+     "title": "故事的最开篇",
+     "level": "殿堂"
+    },
+    {
+     "title": "极星流浪夜",
+     "level": "殿堂"
+    },
+    {
+     "title": "红尘寄雪",
+     "level": "殿堂"
+    },
+    {
+     "title": "若我生来无梦",
+     "level": "殿堂"
+    }
+   ],
+   "listed": true
+  },
+  {
+   "name": "半只金蓝",
+   "article": "半只金蓝",
+   "intro": "策划、词曲作者、PV师，平面设计师，2019年初投稿。作品以电子和摇滚元素的流行音乐为主。社团种薯小铺创始人，策划了虚拟歌手夏浪派对等许多大型晚会。曾编辑过VCPedia的相关条目。",
+   "bilibili_id": "10282294",
+   "wyy_id": "37467113",
+   "aliases": [],
+   "honors": {
+    "殿堂": 7
+   },
+   "songs": [
+    {
+     "title": "夏花挽浪",
+     "level": "殿堂"
+    },
+    {
+     "title": "星花挽愿",
+     "level": "殿堂"
+    },
+    {
+     "title": "查询您的精神状态",
+     "level": "殿堂"
+    },
+    {
+     "title": "洛天依的小卖部",
+     "level": "殿堂"
+    },
+    {
+     "title": "洛天依的小风筝",
+     "level": "殿堂"
+    },
+    {
+     "title": "洛天依的消失(半只金蓝)",
+     "level": "殿堂"
+    },
+    {
+     "title": "灯花挽月",
+     "level": "殿堂"
+    }
+   ],
+   "listed": true
+  },
+  {
+   "name": "珞一不高兴",
+   "article": "",
+   "intro": "策划、词作。初投稿于2018年。常发表日语歌曲的中文重填词作品，亦有原创曲投稿。 B站原昵称为“珞一不高兴”，于2025年愚人节时将昵称修改为“珞一真高兴”作为彩蛋，不料原昵称遭到恶意抢注。此后将B站昵称改为“珞一总是不高兴”继续使用，但投稿署名仍沿用“珞一不高兴”。 代表作：《沉砂》、《存活千年》、《我也曾想过一了百了》。",
+   "bilibili_id": "5532083",
+   "wyy_id": "",
+   "aliases": [],
+   "honors": {
+    "殿堂": 7
+   },
+   "songs": [
+    {
+     "title": "万物与我同归于寂",
+     "level": "殿堂"
+    },
+    {
+     "title": "存活千年/珞一天依版",
+     "level": "殿堂"
+    },
+    {
+     "title": "想成为你的神明大人。/珞一不高兴版",
+     "level": "殿堂"
+    },
+    {
+     "title": "我是雨/珞一不高兴版",
+     "level": "殿堂"
+    },
+    {
+     "title": "曾经我也想过一了百了/洛天依版",
+     "level": "殿堂"
+    },
+    {
+     "title": "沉砂",
+     "level": "殿堂"
+    },
+    {
+     "title": "消极舞厅",
+     "level": "殿堂"
+    }
+   ],
+   "listed": true
+  },
+  {
+   "name": "的确如此如确的",
+   "article": "的确如此如确的",
+   "intro": "一体机式P主，2025年开始活跃。擅长情绪摇滚，代表作《弥留之际》。",
+   "bilibili_id": "628417991",
+   "wyy_id": "97756971",
+   "aliases": [],
+   "honors": {
+    "殿堂": 6,
+    "传说": 1
+   },
+   "songs": [
+    {
+     "title": "弥留之际",
+     "level": "传说"
+    },
+    {
+     "title": "其实从来没做到什么的我",
+     "level": "殿堂"
+    },
+    {
+     "title": "空之下",
+     "level": "殿堂"
+    },
+    {
+     "title": "脉络",
+     "level": "殿堂"
+    },
+    {
+     "title": "请问？",
+     "level": "殿堂"
+    },
+    {
+     "title": "黑夜梦想家",
+     "level": "殿堂"
+    }
+   ],
+   "listed": true
+  },
+  {
+   "name": "花之祭P",
+   "article": "花之祭P",
+   "intro": "咏吟轩所属曲师，2012年初投稿。擅长凯尔特、民族调、爵士等风格。代表作《三千世界鸦杀尽》等。",
+   "bilibili_id": "16758",
+   "wyy_id": "",
+   "aliases": [],
+   "honors": {
+    "殿堂": 7
+   },
+   "songs": [
+    {
+     "title": "三千世界鸦杀尽",
+     "level": "殿堂"
+    },
+    {
+     "title": "星屑碎片",
+     "level": "殿堂"
+    },
+    {
+     "title": "百鬼绘卷",
+     "level": "殿堂"
+    },
+    {
+     "title": "真空蜉蝣",
+     "level": "殿堂"
+    },
+    {
+     "title": "绮夜短歌",
+     "level": "殿堂"
+    },
+    {
+     "title": "花与风的赞美诗",
+     "level": "殿堂"
+    },
+    {
+     "title": "血腥玛丽",
+     "level": "殿堂"
+    }
+   ],
+   "listed": true
+  },
+  {
+   "name": "花水r",
+   "article": "",
+   "intro": "有一体机能力的P主，2024年初投稿。代表作有《南京夜无电波讯号》等。",
+   "bilibili_id": "3537108226541988",
+   "wyy_id": "",
+   "aliases": [],
+   "honors": {
+    "殿堂": 7
+   },
+   "songs": [
+    {
+     "title": "在世界毁灭前相拥",
+     "level": "殿堂"
+    },
+    {
+     "title": "年少的我好像没有被谁记住",
+     "level": "殿堂"
+    },
+    {
+     "title": "微尘(花水r)",
+     "level": "殿堂"
+    },
+    {
+     "title": "未契不生不死不净不灭",
+     "level": "殿堂"
+    },
+    {
+     "title": "迷迭香(花水r)",
+     "level": "殿堂"
+    },
+    {
+     "title": "那么夏天的葬礼一定很热吧",
+     "level": "殿堂"
+    },
+    {
+     "title": "鸢尾花",
+     "level": "殿堂"
+    }
+   ],
+   "listed": true
+  },
+  {
+   "name": "Calia_林焰",
+   "article": "",
+   "intro": "词曲作，2025年初投稿。作品引来了许多新人关注，代表作《空心人札记》。",
+   "bilibili_id": "3546804614335126",
+   "wyy_id": "98856697",
+   "aliases": [],
+   "honors": {
+    "殿堂": 5,
+    "传说": 1
+   },
+   "songs": [
+    {
+     "title": "空心人札记",
+     "level": "传说"
+    },
+    {
+     "title": "一生一次的冒险。",
+     "level": "殿堂"
+    },
+    {
+     "title": "你所说的永恒",
+     "level": "殿堂"
+    },
+    {
+     "title": "再见了，我以恨意为燃料的人生...",
+     "level": "殿堂"
+    },
+    {
+     "title": "群星下的游荡者",
+     "level": "殿堂"
+    }
+   ],
+   "listed": true
+  },
+  {
+   "name": "暗猫の祝福",
+   "article": "暗猫",
+   "intro": "MAD、手书作者，原创曲师，bilibili2023百大UP主。2019年虚拟歌手初投稿，相关代表作有《遥远的相遇》《迟暮》等。",
+   "bilibili_id": "888465",
+   "wyy_id": "",
+   "aliases": [],
+   "honors": {
+    "殿堂": 6
+   },
+   "songs": [
+    {
+     "title": "一直在一起",
+     "level": "殿堂"
+    },
+    {
+     "title": "人间诗",
+     "level": "殿堂"
+    },
+    {
+     "title": "喧嚷",
+     "level": "殿堂"
+    },
+    {
+     "title": "未开口的喜欢",
+     "level": "殿堂"
+    },
+    {
+     "title": "迟暮",
+     "level": "殿堂"
+    },
+    {
+     "title": "遥远的相遇",
+     "level": "殿堂"
+    }
+   ],
+   "listed": true
+  },
+  {
+   "name": "沉年旧诗",
+   "article": "",
+   "intro": "一体机P主，2022年初投稿。代表作《DBD》《偷外卖之歌》《开天》等。",
+   "bilibili_id": "362732015",
+   "wyy_id": "",
+   "aliases": [],
+   "honors": {
+    "殿堂": 5,
+    "传说": 1
+   },
+   "songs": [
+    {
+     "title": "偷外卖之歌",
+     "level": "传说"
+    },
+    {
+     "title": "DBD",
+     "level": "殿堂"
+    },
+    {
+     "title": "好贵之歌",
+     "level": "殿堂"
+    },
+    {
+     "title": "开天",
+     "level": "殿堂"
+    },
+    {
+     "title": "礼崩乐坏",
+     "level": "殿堂"
+    }
+   ],
+   "listed": true
+  },
+  {
+   "name": "烂兔子P",
+   "article": "烂兔子P",
+   "intro": "曲作者，自2012年起开始虚拟歌手创作。以其轻巧的风格、对童年的追忆和令人上瘾的节拍出名。同时是一名鬼畜作者，参与了《无限循环2025》。热爱8bit曲风，创作有一天一炮系列。",
+   "bilibili_id": "78859",
+   "wyy_id": "",
+   "aliases": [],
+   "honors": {
+    "殿堂": 6
+   },
+   "songs": [
+    {
+     "title": "一天一炮的绘画教室",
+     "level": "殿堂"
+    },
+    {
+     "title": "一天一炮的银河小剧场",
+     "level": "殿堂"
+    },
+    {
+     "title": "四大名妓",
+     "level": "殿堂"
+    },
+    {
+     "title": "妄想不到的恋曲",
+     "level": "殿堂"
+    },
+    {
+     "title": "妄想恋曲",
+     "level": "殿堂"
+    },
+    {
+     "title": "蔷薇革命",
+     "level": "殿堂"
+    }
+   ],
+   "listed": true
+  },
+  {
+   "name": "H.K.君",
+   "article": "H.K.君",
+   "intro": "原创音乐人，2009年开始活动。有社团Heroar（H.K.菌团）。虚拟歌手代表作《千年食谱颂》（洛天依V3试听曲）等。",
+   "bilibili_id": "18232",
+   "wyy_id": "",
+   "aliases": [],
+   "honors": {
+    "殿堂": 4,
+    "传说": 1
+   },
+   "songs": [
+    {
+     "title": "千年食谱颂",
+     "level": "传说"
+    },
+    {
+     "title": "二分之一如梦",
+     "level": "殿堂"
+    },
+    {
+     "title": "武娘(H.K.君)",
+     "level": "殿堂"
+    },
+    {
+     "title": "百年好合诗",
+     "level": "殿堂"
+    }
+   ],
+   "listed": true
+  },
+  {
+   "name": "KyuRu☆",
+   "article": "KyuRu",
+   "intro": "Signal-E、Skyline Sound所属曲师，虚拟歌手领域活跃于2016-2021年；代表作有《眉间不点砂》《初雪》等。另有不少音游曲创作。",
+   "bilibili_id": "39015517",
+   "wyy_id": "",
+   "aliases": [
+    "Kyuru有个五角星"
+   ],
+   "honors": {
+    "殿堂": 5
+   },
+   "songs": [
+    {
+     "title": "初雪",
+     "level": "殿堂"
+    },
+    {
+     "title": "眉间不点砂",
+     "level": "殿堂"
+    },
+    {
+     "title": "镜面游戏",
+     "level": "殿堂"
+    }
+   ],
+   "listed": true
+  },
+  {
+   "name": "初繁言",
+   "article": "初繁言",
+   "intro": "踏云社所属词作，2017年开始活跃。作品凝练动人，富有诗意；知名作品有《老街北》等。",
+   "bilibili_id": "1856472",
+   "wyy_id": "",
+   "aliases": [],
+   "honors": {
+    "殿堂": 4,
+    "传说": 1
+   },
+   "songs": [
+    {
+     "title": "达拉崩吧·史诗版",
+     "level": "传说"
+    },
+    {
+     "title": "你总要有些",
+     "level": "殿堂"
+    },
+    {
+     "title": "如你见我",
+     "level": "殿堂"
+    },
+    {
+     "title": "风经过",
+     "level": "殿堂"
+    }
+   ],
+   "listed": true
+  },
+  {
+   "name": "安陵影钦",
+   "article": "安陵影钦",
+   "intro": "词作，2015年初投稿，擅长古风作品。有系列作品《诸子百家》。",
+   "bilibili_id": "2681871",
+   "wyy_id": "",
+   "aliases": [],
+   "honors": {
+    "殿堂": 5
+   },
+   "songs": [
+    {
+     "title": "儒风诉骨",
+     "level": "殿堂"
+    },
+    {
+     "title": "暴雨梨花",
+     "level": "殿堂"
+    },
+    {
+     "title": "法令青史",
+     "level": "殿堂"
+    },
+    {
+     "title": "瑜弈天下",
+     "level": "殿堂"
+    },
+    {
+     "title": "纵横此间",
+     "level": "殿堂"
+    }
+   ],
+   "listed": true
+  },
+  {
+   "name": "昆吾",
+   "article": "",
+   "intro": "策划、调校师，2023年初投稿。策划作品有《不堪人间》《北望去》等。",
+   "bilibili_id": "696339789",
+   "wyy_id": "",
+   "aliases": [
+    "KangSeung-rok"
+   ],
+   "honors": {
+    "殿堂": 4,
+    "传说": 1
+   },
+   "songs": [
+    {
+     "title": "不堪人间",
+     "level": "传说"
+    },
+    {
+     "title": "元和未够",
+     "level": "殿堂"
+    },
+    {
+     "title": "北望去",
+     "level": "殿堂"
+    },
+    {
+     "title": "天宝知否",
+     "level": "殿堂"
+    }
+   ],
+   "listed": true
+  },
+  {
+   "name": "白夜",
+   "article": "白夜_P",
+   "intro": "曲师，2019年初投稿，目前主要创作管弦风格。",
+   "bilibili_id": "440893960",
+   "wyy_id": "",
+   "aliases": [
+    "白夜ビャクヤ"
+   ],
+   "honors": {
+    "殿堂": 5
+   },
+   "songs": [
+    {
+     "title": "万物终亡",
+     "level": "殿堂"
+    },
+    {
+     "title": "乌托邦",
+     "level": "殿堂"
+    },
+    {
+     "title": "凌晨1:28",
+     "level": "殿堂"
+    },
+    {
+     "title": "天国指引",
+     "level": "殿堂"
+    },
+    {
+     "title": "成人礼",
+     "level": "殿堂"
+    }
+   ],
+   "listed": true
+  },
+  {
+   "name": "顾令",
+   "article": "Dec顾令",
+   "intro": "调校师，2015年初投稿。擅长非AI引擎（如VOCALOID、UTAU、Synthesizer V Std.等）的高拟真调校，风格细腻自如。调校代表作《流年如歌》《我将沐火而唱》，为东方栀子创作了不少原创与翻唱曲。",
+   "bilibili_id": "5316546",
+   "wyy_id": "",
+   "aliases": [],
+   "honors": {
+    "殿堂": 5
+   },
+   "songs": [
+    {
+     "title": "九张机",
+     "level": "殿堂"
+    },
+    {
+     "title": "坠落星空",
+     "level": "殿堂"
+    },
+    {
+     "title": "诀爱",
+     "level": "殿堂"
+    },
+    {
+     "title": "闲云志",
+     "level": "殿堂"
+    },
+    {
+     "title": "霍元甲",
+     "level": "殿堂"
+    }
+   ],
+   "listed": true
+  },
+  {
+   "name": "GhostFinal",
+   "article": "GhostFinal",
+   "intro": "咏吟轩所属曲师，言和V3声库制作人；工作室Vanguard Sound成员，为《少女前线》《战双帕弥什》等游戏制作音乐。人称西凉。2012年初投稿，虚拟歌手代表作《心音盒》。",
+   "bilibili_id": "472346",
+   "wyy_id": "",
+   "aliases": [],
+   "honors": {
+    "殿堂": 4
+   },
+   "songs": [
+    {
+     "title": "BiliBili Boom",
+     "level": "殿堂"
+    },
+    {
+     "title": "优越感少年",
+     "level": "殿堂"
+    },
+    {
+     "title": "纸飞机(GhostFinal)",
+     "level": "殿堂"
+    },
+    {
+     "title": "魔法少女的代价",
+     "level": "殿堂"
+    }
+   ],
+   "listed": true
+  },
+  {
+   "name": "Grid格子",
+   "article": "Grid格子",
+   "intro": "曲师，2017年初投稿，代表作《非玩家角色》等。常与画师一树羊羊合作。",
+   "bilibili_id": "13059937",
+   "wyy_id": "13793512",
+   "aliases": [],
+   "honors": {
+    "殿堂": 4
+   },
+   "songs": [
+    {
+     "title": "夜游春",
+     "level": "殿堂"
+    },
+    {
+     "title": "独属你的花朵",
+     "level": "殿堂"
+    },
+    {
+     "title": "第三次失眠",
+     "level": "殿堂"
+    },
+    {
+     "title": "非玩家角色",
+     "level": "殿堂"
+    }
+   ],
+   "listed": true
+  },
+  {
+   "name": "Padi（倔强的苦力怕）",
+   "article": "倔强的苦力怕",
+   "intro": "词曲作者，2016年开始活动。创作集中于ilem相关二创，代表作《-{乾中和}-》《纸片人》等。",
+   "bilibili_id": "13827037",
+   "wyy_id": "",
+   "aliases": [],
+   "honors": {
+    "殿堂": 4
+   },
+   "songs": [
+    {
+     "title": "乾中和",
+     "level": "殿堂"
+    },
+    {
+     "title": "漪涟依旧",
+     "level": "殿堂"
+    },
+    {
+     "title": "纸片人",
+     "level": "殿堂"
+    },
+    {
+     "title": "行济千世",
+     "level": "殿堂"
+    }
+   ],
+   "listed": true
+  },
+  {
+   "name": "皓月",
+   "article": "皓月",
+   "intro": "鬼畜视频作者，词曲作者；主要活跃于2011-2013年（虚拟歌手领域）。知名作品有《66CCFF》《依存症》（均为词作）等。",
+   "bilibili_id": "127623",
+   "wyy_id": "",
+   "aliases": [
+    "皓月_moonqshine"
+   ],
+   "honors": {
+    "殿堂": 4
+   },
+   "songs": [
+    {
+     "title": "一二中文部",
+     "level": "殿堂"
+    },
+    {
+     "title": "圣者遗物",
+     "level": "殿堂"
+    },
+    {
+     "title": "如何在两分钟学会日语五十音？",
+     "level": "殿堂"
+    },
+    {
+     "title": "血红满月之夜",
+     "level": "殿堂"
+    }
+   ],
+   "listed": true
+  },
+  {
+   "name": "纪远",
+   "article": "纪远",
+   "intro": "词作、策划，2016年初投稿。创作偏向乐正绫、乐正龙牙相关，代表作有《酒心吻》《Break Out》等。",
+   "bilibili_id": "2415595",
+   "wyy_id": "12700206",
+   "aliases": [
+    "是纪远不是之元"
+   ],
+   "honors": {
+    "殿堂": 4
+   },
+   "songs": [
+    {
+     "title": "乐章外的奇旅",
+     "level": "殿堂"
+    },
+    {
+     "title": "可惜冬季太长",
+     "level": "殿堂"
+    },
+    {
+     "title": "最佳赏味期",
+     "level": "殿堂"
+    },
+    {
+     "title": "要",
+     "level": "殿堂"
+    }
+   ],
+   "listed": true
+  },
+  {
+   "name": "花间有鹿来",
+   "article": "花间有鹿来",
+   "intro": "踏云社所属策划、词作等，2017年初投稿。与北山薇共同策划有2023南北组夏日歌会。",
+   "bilibili_id": "4037580",
+   "wyy_id": "",
+   "aliases": [],
+   "honors": {
+    "殿堂": 4
+   },
+   "songs": [
+    {
+     "title": "企慕情境",
+     "level": "殿堂"
+    },
+    {
+     "title": "来日绮窗",
+     "level": "殿堂"
+    },
+    {
+     "title": "银烛秋光",
+     "level": "殿堂"
+    },
+    {
+     "title": "隙光海",
+     "level": "殿堂"
+    }
+   ],
+   "listed": true
+  },
+  {
+   "name": "豆腐P",
+   "article": "豆腐P",
+   "intro": "词曲作者，活跃于2013-2022年。代表作《我将沐火而唱》。",
+   "bilibili_id": "404701",
+   "wyy_id": "",
+   "aliases": [],
+   "honors": {
+    "殿堂": 4
+   },
+   "songs": [
+    {
+     "title": "最后是你",
+     "level": "殿堂"
+    },
+    {
+     "title": "爱Know",
+     "level": "殿堂"
+    },
+    {
+     "title": "红色舞鞋",
+     "level": "殿堂"
+    },
+    {
+     "title": "罗曼蒂克之死",
+     "level": "殿堂"
+    }
+   ],
+   "listed": true
+  },
+  {
+   "name": "长安",
+   "article": "",
+   "intro": "词曲作者，coser；2025年初投稿。作品有《在我还是小孩的时候》《理想挽歌》等。",
+   "bilibili_id": "3493079073950627",
+   "wyy_id": "",
+   "aliases": [
+    "长长长安pwp"
+   ],
+   "honors": {
+    "殿堂": 3,
+    "传说": 1
+   },
+   "songs": [
+    {
+     "title": "理想挽歌",
+     "level": "传说"
+    },
+    {
+     "title": "在我还是小孩的时候",
+     "level": "殿堂"
+    },
+    {
+     "title": "宇宙一隅的我",
+     "level": "殿堂"
+    }
+   ],
+   "listed": true
+  },
+  {
+   "name": "46P",
+   "article": "46",
+   "intro": "词曲作、电吉他手，执业律师；2017年初投稿。作品多用五维介质歌姬。代表作《她追逐着月光的尽头》。",
+   "bilibili_id": "1705011",
+   "wyy_id": "12442049",
+   "aliases": [
+    "我是石榴皮-46_P"
+   ],
+   "honors": {
+    "殿堂": 3
+   },
+   "songs": [
+    {
+     "title": "Culaccino",
+     "level": "殿堂"
+    },
+    {
+     "title": "塌陷于38℃的蓝",
+     "level": "殿堂"
+    },
+    {
+     "title": "她追逐着月光的尽头",
+     "level": "殿堂"
+    }
+   ],
+   "listed": true
+  },
+  {
+   "name": "BK小鹿",
+   "article": "",
+   "intro": "日语词作、调校师、混音师，活跃于2017-2019年。后于2023年一度恢复活动。代表作（一花依世界日语版）。",
+   "bilibili_id": "194451201",
+   "wyy_id": "",
+   "aliases": [],
+   "honors": {
+    "殿堂": 2,
+    "传说": 1
+   },
+   "songs": [
+    {
+     "title": "一花依世界",
+     "level": "传说"
+    },
+    {
+     "title": "双星轨迹",
+     "level": "殿堂"
+    }
+   ],
+   "listed": true
+  },
+  {
+   "name": "Boxstar",
+   "article": "Boxstar",
+   "intro": "歌声合成引擎开发者，调校师。Sharpkey、DeepVocal均由其开发。2015年初投稿。",
+   "bilibili_id": "7644915",
+   "wyy_id": "",
+   "aliases": [],
+   "honors": {
+    "殿堂": 3
+   },
+   "songs": [
+    {
+     "title": "木偶与蝶",
+     "level": "殿堂"
+    },
+    {
+     "title": "极乐净土(Sharpkey)",
+     "level": "殿堂"
+    },
+    {
+     "title": "野子",
+     "level": "殿堂"
+    }
+   ],
+   "listed": true
+  },
+  {
+   "name": "DeRos刘师宇",
+   "article": "",
+   "intro": "原创音乐人，2017年初投稿。虚拟歌手代表作有《内卷人生》《焦虑症原罪》等。",
+   "bilibili_id": "22410181",
+   "wyy_id": "",
+   "aliases": [],
+   "honors": {
+    "殿堂": 3
+   },
+   "songs": [
+    {
+     "title": "不完美人设",
+     "level": "殿堂"
+    },
+    {
+     "title": "内卷人生",
+     "level": "殿堂"
+    },
+    {
+     "title": "焦虑症原罪",
+     "level": "殿堂"
+    }
+   ],
+   "listed": true
+  },
+  {
+   "name": "Kevinz",
+   "article": "Kevinz",
+   "intro": "踏云社所属词作、曲师，2016年开始活动。人称krz。词风瑰丽深刻，代表作《到深空更深处去》《戴镣铐的舞者与他的原野》等；曲风温柔、娓娓道来，代表作《Himawari》《β受体阻滞剂与星辰》（均为词曲作）等。建立有歌词站kevinz.cn，并有不少词作者入驻。",
+   "bilibili_id": "3334365",
+   "wyy_id": "12227377",
+   "aliases": [
+    "-Kevinz-"
+   ],
+   "honors": {
+    "殿堂": 3
+   },
+   "songs": [
+    {
+     "title": "Himawari",
+     "level": "殿堂"
+    },
+    {
+     "title": "TH讠NK",
+     "level": "殿堂"
+    },
+    {
+     "title": "若梦境来袭",
+     "level": "殿堂"
+    }
+   ],
+   "listed": true
+  },
+  {
+   "name": "LS",
+   "article": "LS",
+   "intro": "曲作，出道于2016年。更新频率较低，但作品质量与人气普遍较佳。代表作《黑凤梨》《一花依世界》。",
+   "bilibili_id": "1887958",
+   "wyy_id": "",
+   "aliases": [],
+   "honors": {
+    "殿堂": 2,
+    "传说": 1
+   },
+   "songs": [
+    {
+     "title": "一花依世界",
+     "level": "传说"
+    },
+    {
+     "title": "Infinity Dark matter",
+     "level": "殿堂"
+    }
+   ],
+   "listed": true
+  },
+  {
+   "name": "乱心",
+   "article": "乱心",
+   "intro": "词曲作者。出道于2017年，现已较少活跃。代表作有《我在雨中旋转》《听到我》等。",
+   "bilibili_id": "35639532",
+   "wyy_id": "",
+   "aliases": [],
+   "honors": {
+    "殿堂": 3
+   },
+   "songs": [
+    {
+     "title": "别害怕了",
+     "level": "殿堂"
+    },
+    {
+     "title": "听到我",
+     "level": "殿堂"
+    },
+    {
+     "title": "我在雨中旋转",
+     "level": "殿堂"
+    }
+   ],
+   "listed": true
+  },
+  {
+   "name": "听雨",
+   "article": "窗外有条金鱼在听雨",
+   "intro": "策划、词作，2021年初投稿。代表作《姆斯塔之谕》系列。",
+   "bilibili_id": "283029809",
+   "wyy_id": "",
+   "aliases": [
+    "窗外有条金鱼在听雨"
+   ],
+   "honors": {
+    "殿堂": 3
+   },
+   "songs": [
+    {
+     "title": "碎梦(听雨)",
+     "level": "殿堂"
+    },
+    {
+     "title": "谪星",
+     "level": "殿堂"
+    }
+   ],
+   "listed": true
+  },
+  {
+   "name": "沉林川",
+   "article": "沉林川",
+   "intro": "曲作，2017年初投稿，曾用ID贤狼Husky。流星空间站企划成员。",
+   "bilibili_id": "631912286",
+   "wyy_id": "",
+   "aliases": [],
+   "honors": {
+    "殿堂": 3
+   },
+   "songs": [
+    {
+     "title": "云转盐雨转歌",
+     "level": "殿堂"
+    },
+    {
+     "title": "去时枝",
+     "level": "殿堂"
+    },
+    {
+     "title": "流星坠落的夜晚",
+     "level": "殿堂"
+    }
+   ],
+   "listed": true
+  },
+  {
+   "name": "浣团",
+   "article": "浣团",
+   "intro": "策划、词曲作者，2025年初投稿。作品有《世末!!步伐!!不停息!!!》等。",
+   "bilibili_id": "2045703927",
+   "wyy_id": "",
+   "aliases": [],
+   "honors": {
+    "殿堂": 3
+   },
+   "songs": [
+    {
+     "title": "Believe",
+     "level": "殿堂"
+    },
+    {
+     "title": "世末!!步伐!!不停息!!!",
+     "level": "殿堂"
+    },
+    {
+     "title": "你是谁？",
+     "level": "殿堂"
+    }
+   ],
+   "listed": true
+  },
+  {
+   "name": "花儿不哭",
+   "article": "花儿不哭",
+   "intro": "调校师，软件开发者，2014年初投稿。社团Sodatune成员。参与了妄想症Paranoia、忘川风华录等知名系列的歌声调校。开发有AI语音克隆（变声器）软件GPT-SoVITs、RVC等。",
+   "bilibili_id": "5760446",
+   "wyy_id": "",
+   "aliases": [],
+   "honors": {
+    "殿堂": 2,
+    "传说": 1
+   },
+   "songs": [
+    {
+     "title": "再一杯！",
+     "level": "传说"
+    },
+    {
+     "title": "神代梦华谭(乐正绫)",
+     "level": "殿堂"
+    }
+   ],
+   "listed": true
+  },
+  {
+   "name": "苏栗无",
+   "article": "",
+   "intro": "踏云社、赫辛社（赫尔辛根默斯肯社）所属词作，也有PV作品；2020年虚拟歌手初投稿。有许多科幻风格词作，相关代表作有《8号外星人存在论证》《移山三千年倒计时》等。除虚拟歌手词作外，还有许多电竞、影视同人词作。",
+   "bilibili_id": "11038022",
+   "wyy_id": "13449708",
+   "aliases": [
+    "奶阿栗"
+   ],
+   "honors": {
+    "殿堂": 3
+   },
+   "songs": [
+    {
+     "title": "人类遗孤摇篮曲",
+     "level": "殿堂"
+    },
+    {
+     "title": "少女十年江湖观后感",
+     "level": "殿堂"
+    },
+    {
+     "title": "移山三千年倒计时",
+     "level": "殿堂"
+    }
+   ],
+   "listed": true
+  },
+  {
+   "name": "负二价-",
+   "article": "",
+   "intro": "视听一体机P主，画师，2018年初投稿。运营有虚拟歌手。音乐与PV风格独特，代表作《小阳春》《我还没有想好歌名》。",
+   "bilibili_id": "241285562",
+   "wyy_id": "32470938",
+   "aliases": [],
+   "honors": {
+    "殿堂": 3
+   },
+   "songs": [
+    {
+     "title": "Sun Bath",
+     "level": "殿堂"
+    },
+    {
+     "title": "小阳春",
+     "level": "殿堂"
+    },
+    {
+     "title": "我还没有想好歌名",
+     "level": "殿堂"
+    }
+   ],
+   "listed": true
+  },
+  {
+   "name": "阿萨Aza",
+   "article": "",
+   "intro": "VirtuaReal旗下歌势虚拟主播，词、曲作，bilibili2022百大UP主。虚拟歌手代表作有《说书先生》《罗汉拳》等。作为嘉宾参与了2024-{洛天依「歌行宇宙」无限共鸣·全息演唱会}-。",
+   "bilibili_id": "480680646",
+   "wyy_id": "47702826",
+   "aliases": [],
+   "honors": {
+    "殿堂": 3
+   },
+   "songs": [
+    {
+     "title": "早高峰",
+     "level": "殿堂"
+    },
+    {
+     "title": "独告白",
+     "level": "殿堂"
+    },
+    {
+     "title": "藏进地平线",
+     "level": "殿堂"
+    }
+   ],
+   "listed": true
+  },
+  {
+   "name": "Cokoon",
+   "article": "Cokoon",
+   "intro": "早期一体机P主，活跃于2012年。",
+   "bilibili_id": "429361",
+   "wyy_id": "",
+   "aliases": [],
+   "honors": {
+    "殿堂": 2
+   },
+   "songs": [
+    {
+     "title": "Binary Life",
+     "level": "殿堂"
+    },
+    {
+     "title": "天空的味道",
+     "level": "殿堂"
+    }
+   ],
+   "listed": true
+  },
+  {
+   "name": "COUTA",
+   "article": "",
+   "intro": "一体机P主，2020年虚拟歌手初投稿。个人风格突出。",
+   "bilibili_id": "931516",
+   "wyy_id": "12002071",
+   "aliases": [],
+   "honors": {
+    "殿堂": 2
+   },
+   "songs": [
+    {
+     "title": "Toy box",
+     "level": "殿堂"
+    },
+    {
+     "title": "恍惚",
+     "level": "殿堂"
+    }
+   ],
+   "listed": true
+  },
+  {
+   "name": "Dizzy.TC3",
+   "article": "",
+   "intro": "词曲作，2018年开始活动。曾用ID有zytc3、zbh00。代表作《请你留下》。",
+   "bilibili_id": "74429723",
+   "wyy_id": "",
+   "aliases": [
+    "Dizzy_TC3"
+   ],
+   "honors": {
+    "殿堂": 2
+   },
+   "songs": [
+    {
+     "title": "下雨，然后被困在奶茶店",
+     "level": "殿堂"
+    },
+    {
+     "title": "请你留下",
+     "level": "殿堂"
+    }
+   ],
+   "listed": true
+  },
+  {
+   "name": "gfcjyb",
+   "article": "gfcjyb",
+   "intro": "早期翻调作者，活跃于2013-2017年。",
+   "bilibili_id": "589078",
+   "wyy_id": "",
+   "aliases": [],
+   "honors": {
+    "殿堂": 2
+   },
+   "songs": [
+    {
+     "title": "元素周期表之歌(gfcjyb)",
+     "level": "殿堂"
+    },
+    {
+     "title": "自挂东南枝",
+     "level": "殿堂"
+    }
+   ],
+   "listed": true
+  },
+  {
+   "name": "lanber",
+   "article": "lanber",
+   "intro": "词作。虚拟歌手相关投稿以P社游戏相关翻填为主。活跃于2018-2023年。现已退坑。",
+   "bilibili_id": "578299",
+   "wyy_id": "",
+   "aliases": [],
+   "honors": {
+    "殿堂": 1,
+    "传说": 1
+   },
+   "songs": [
+    {
+     "title": "幻想凯撒男孩",
+     "level": "传说"
+    }
+   ],
+   "listed": true
+  },
+  {
+   "name": "lemon夹子",
+   "article": "lemon夹子",
+   "intro": "曲作、策划、绘师，较早活跃于中文歌声合成领域，与雨狸关系较好。是歌姬莲华的声音提供者。曾先后以拉法、格蕾缇娅的名义作为虚拟UP主出道。现已退圈并注销账号。",
+   "bilibili_id": "",
+   "wyy_id": "",
+   "aliases": [],
+   "honors": {
+    "殿堂": 2
+   },
+   "songs": [
+    {
+     "title": "假面舞会",
+     "level": "殿堂"
+    },
+    {
+     "title": "放生十万个地球",
+     "level": "殿堂"
+    }
+   ],
+   "listed": true
+  },
+  {
+   "name": "Luna safari",
+   "article": "Luna",
+   "intro": "词曲作家，是最早参与VOCALOID CHINA的P主。洛天依第一首官方试听曲《心印》的作者。点亮了竖琴技能点，B站简介为“爱弹竖琴的修仙词曲作家”。",
+   "bilibili_id": "10007772",
+   "wyy_id": "",
+   "aliases": [],
+   "honors": {
+    "殿堂": 2
+   },
+   "songs": [
+    {
+     "title": "不识月",
+     "level": "殿堂"
+    }
+   ],
+   "listed": true
+  },
+  {
+   "name": "S Serge",
+   "article": "黑方Serge",
+   "intro": "调校师、PV师，2013年开始活动。曾用ID黑方Serge。代表作《点妆谣》《如意书》等。",
+   "bilibili_id": "448500",
+   "wyy_id": "",
+   "aliases": [
+    "斯哲Serge"
+   ],
+   "honors": {
+    "殿堂": 2
+   },
+   "songs": [
+    {
+     "title": "极乐净土(V家)",
+     "level": "殿堂"
+    },
+    {
+     "title": "洗澡歌",
+     "level": "殿堂"
+    }
+   ],
+   "listed": true
+  },
+  {
+   "name": "TOPKINGCREAM",
+   "article": "",
+   "intro": "词曲作，2022年初投稿，代表作《四海五洲》《文艺b抑郁的理由》。",
+   "bilibili_id": "3493081292737020",
+   "wyy_id": "50610972",
+   "aliases": [
+    "TOPKINGCREAM"
+   ],
+   "honors": {
+    "殿堂": 2
+   },
+   "songs": [
+    {
+     "title": "四海五洲",
+     "level": "殿堂"
+    },
+    {
+     "title": "文艺b抑郁的理由",
+     "level": "殿堂"
+    }
+   ],
+   "listed": true
+  },
+  {
+   "name": "久眯",
+   "article": "九ミ",
+   "intro": "词曲作者，2021年初投稿。曾用ID九ミ。前身可能为方攵P。经常自行删除发布的作品和动态。",
+   "bilibili_id": "1094618739",
+   "wyy_id": "",
+   "aliases": [
+    "久眯_"
+   ],
+   "honors": {
+    "殿堂": 2
+   },
+   "songs": [
+    {
+     "title": "三和狂热综合症",
+     "level": "殿堂"
+    },
+    {
+     "title": "太平天",
+     "level": "殿堂"
+    }
+   ],
+   "listed": true
+  },
+  {
+   "name": "哆啦慢",
+   "article": "",
+   "intro": "一体机P主，2025年初投稿。作品引来了许多新人关注，也有一些争议。",
+   "bilibili_id": "3493257147321138",
+   "wyy_id": "94510353",
+   "aliases": [],
+   "honors": {
+    "殿堂": 2
+   },
+   "songs": [
+    {
+     "title": "可是妈妈",
+     "level": "殿堂"
+    },
+    {
+     "title": "我在潮起潮落间守望日落",
+     "level": "殿堂"
+    }
+   ],
+   "listed": true
+  },
+  {
+   "name": "哈士奇P",
+   "article": "",
+   "intro": "踏云社所属调校师，2013年初投稿。在歌行·天依游学记等许多Vsinger官方企划中担任调校，也有不少民间曲调校作品。",
+   "bilibili_id": "529083",
+   "wyy_id": "",
+   "aliases": [],
+   "honors": {
+    "殿堂": 2
+   },
+   "songs": [
+    {
+     "title": "姐就是女王",
+     "level": "殿堂"
+    },
+    {
+     "title": "我要做你女朋友",
+     "level": "殿堂"
+    }
+   ],
+   "listed": true
+  },
+  {
+   "name": "圣·埃",
+   "article": "",
+   "intro": "填词作者，2021年初投稿。曾用ID司天紫成。作品集中在中国传统文学向的翻唱填词作品。",
+   "bilibili_id": "2364311",
+   "wyy_id": "",
+   "aliases": [
+    "Saint_Ey"
+   ],
+   "honors": {
+    "殿堂": 2
+   },
+   "songs": [
+    {
+     "title": "像圣僧一样呐",
+     "level": "殿堂"
+    },
+    {
+     "title": "向梁山奔去",
+     "level": "殿堂"
+    }
+   ],
+   "listed": true
+  },
+  {
+   "name": "敌门",
+   "article": "敌门",
+   "intro": "词曲作者，也有其他职能作品。2010年开始活动。2021年后活动逐渐减少。创作了许多初音未来中文曲，代表作《Pick Me Up》。",
+   "bilibili_id": "422221",
+   "wyy_id": "1085030",
+   "aliases": [],
+   "honors": {
+    "殿堂": 2
+   },
+   "songs": [
+    {
+     "title": "Pick Me Up",
+     "level": "殿堂"
+    },
+    {
+     "title": "穷逼绝地潜规则翻身纪念册",
+     "level": "殿堂"
+    }
+   ],
+   "listed": true
+  },
+  {
+   "name": "景辉",
+   "article": "",
+   "intro": "策划、词作，活跃于2017-2021年。代表作《不买立省百分百》。",
+   "bilibili_id": "439248",
+   "wyy_id": "",
+   "aliases": [
+    "景辉_Irony"
+   ],
+   "honors": {
+    "殿堂": 1,
+    "传说": 1
+   },
+   "songs": [
+    {
+     "title": "不买立省百分百",
+     "level": "传说"
+    }
+   ],
+   "listed": true
+  },
+  {
+   "name": "柯立可",
+   "article": "",
+   "intro": "词曲作者。2022年因初投稿《我多想说再见啊》走红。",
+   "bilibili_id": "238662476",
+   "wyy_id": "",
+   "aliases": [],
+   "honors": {
+    "殿堂": 1,
+    "传说": 1
+   },
+   "songs": [
+    {
+     "title": "我多想说再见啊",
+     "level": "传说"
+    }
+   ],
+   "listed": true
+  },
+  {
+   "name": "残杨如血",
+   "article": "",
+   "intro": "VC-GENS罗盘社所属策划、曲师。2016年初投稿，创作侧重于乐正绫相关内容。",
+   "bilibili_id": "496530",
+   "wyy_id": "",
+   "aliases": [],
+   "honors": {
+    "殿堂": 2
+   },
+   "songs": [
+    {
+     "title": "Alhambra",
+     "level": "殿堂"
+    },
+    {
+     "title": "藏蓝",
+     "level": "殿堂"
+    }
+   ],
+   "listed": true
+  },
+  {
+   "name": "泠鸢yousa",
+   "article": "泠鸢yousa",
+   "intro": "多元化歌手、虚拟UP主、词、曲作。自2008年起活跃于网络，2013年涉足虚拟歌手音乐制作。其作词风格多样，曾与多位知名P主合作，创作了多首在圈内较为知名的佳作。并与Wing翼多次合作，参与了多张VOCALOID专辑的制作。",
+   "bilibili_id": "282994",
+   "wyy_id": "",
+   "aliases": [],
+   "honors": {
+    "殿堂": 2
+   },
+   "songs": [
+    {
+     "title": "悠哉日常~悠哉~悠哉~",
+     "level": "殿堂"
+    },
+    {
+     "title": "蛇年呀么要大吉",
+     "level": "殿堂"
+    }
+   ],
+   "listed": true
+  },
+  {
+   "name": "流绪",
+   "article": "流绪",
+   "intro": "调教师、PV师，自2016年起活跃于中文虚拟歌手领域。其调教作品质量不俗的同时也有着强大的PV制作水平。其PV代表作为全景PV《我在雨中旋转》。",
+   "bilibili_id": "8226658",
+   "wyy_id": "",
+   "aliases": [],
+   "honors": {
+    "殿堂": 2
+   },
+   "songs": [
+    {
+     "title": "小半",
+     "level": "殿堂"
+    },
+    {
+     "title": "燃尽人间色",
+     "level": "殿堂"
+    }
+   ],
+   "listed": true
+  },
+  {
+   "name": "海格P",
+   "article": "海格P",
+   "intro": "踏云社所属词曲作者，2015年初投稿；曾于2019-2023年间暂停活动。有许多言和相关作品产出，代表作《暖春将至》等。",
+   "bilibili_id": "3264161",
+   "wyy_id": "12490567",
+   "aliases": [],
+   "honors": {
+    "殿堂": 2
+   },
+   "songs": [
+    {
+     "title": "我早已不敢",
+     "level": "殿堂"
+    },
+    {
+     "title": "陌生人",
+     "level": "殿堂"
+    }
+   ],
+   "listed": true
+  },
+  {
+   "name": "潮汐逃逸",
+   "article": "",
+   "intro": "又称RAYの丼。一体机P主，2022年初投稿。擅长情绪摇滚风格。",
+   "bilibili_id": "631912286",
+   "wyy_id": "34381748",
+   "aliases": [],
+   "honors": {
+    "殿堂": 2
+   },
+   "songs": [
+    {
+     "title": "春天没有落花。",
+     "level": "殿堂"
+    },
+    {
+     "title": "雨泣",
+     "level": "殿堂"
+    }
+   ],
+   "listed": true
+  },
+  {
+   "name": "秋沼AkiNuma-P",
+   "article": "",
+   "intro": "又称AkiNuma-P与秋沼P，一体机P主，2025年初投稿。产出均为摇滚作品。",
+   "bilibili_id": "3546755475966065",
+   "wyy_id": "",
+   "aliases": [
+    "秋沼AkiNuma-P"
+   ],
+   "honors": {
+    "殿堂": 2
+   },
+   "songs": [
+    {
+     "title": "情书(秋沼)",
+     "level": "殿堂"
+    },
+    {
+     "title": "让我们做朋友好吗？",
+     "level": "殿堂"
+    }
+   ],
+   "listed": true
+  },
+  {
+   "name": "茶茶P",
+   "article": "",
+   "intro": "词曲作，2015年开始活动。之后不久即转向人声原创曲制作。代表作有薛之谦《变废为宝》、张杰《跃进人海拥抱你》、周深《听我说》等。",
+   "bilibili_id": "137816",
+   "wyy_id": "",
+   "aliases": [
+    "Nayya茶茶"
+   ],
+   "honors": {
+    "殿堂": 2
+   },
+   "songs": [
+    {
+     "title": "初见",
+     "level": "殿堂"
+    },
+    {
+     "title": "情人节最讨厌了",
+     "level": "殿堂"
+    }
+   ],
+   "listed": true
+  },
+  {
+   "name": "菊花猹",
+   "article": "",
+   "intro": "策划、插画师，2017年初投稿。策划代表作有《8号外星人存在论证》（专辑《ALIEN》）等。",
+   "bilibili_id": "11491502",
+   "wyy_id": "",
+   "aliases": [
+    "菊菊菊菊菊花猹"
+   ],
+   "honors": {
+    "殿堂": 2
+   },
+   "songs": [
+    {
+     "title": "8号外星人存在论证",
+     "level": "殿堂"
+    },
+    {
+     "title": "小洛在漫长的唯一季节唱着你死时的歌",
+     "level": "殿堂"
+    }
+   ],
+   "listed": true
+  },
+  {
+   "name": "董糖",
+   "article": "董糖",
+   "intro": "视听一体机P主，手书作者；活跃于2020-2022年。",
+   "bilibili_id": "486591452",
+   "wyy_id": "46874519",
+   "aliases": [],
+   "honors": {
+    "殿堂": 2
+   },
+   "songs": [
+    {
+     "title": "失语症(董糖)",
+     "level": "殿堂"
+    },
+    {
+     "title": "演算机",
+     "level": "殿堂"
+    }
+   ],
+   "listed": true
+  },
+  {
+   "name": "阿原Adam",
+   "article": "阿原Adam",
+   "intro": "曲师，主要活跃于2015-2021年。有系列作品《红颜志》《如是我闻》。",
+   "bilibili_id": "658667",
+   "wyy_id": "",
+   "aliases": [],
+   "honors": {
+    "殿堂": 2
+   },
+   "songs": [
+    {
+     "title": "如意书",
+     "level": "殿堂"
+    },
+    {
+     "title": "点妆谣",
+     "level": "殿堂"
+    }
+   ],
+   "listed": true
+  },
+  {
+   "name": "阿碇司令",
+   "article": "",
+   "intro": "调校师，主要活跃于2015-2021年，之后也偶有投稿。有不少翻调作品。",
+   "bilibili_id": "66210",
+   "wyy_id": "",
+   "aliases": [],
+   "honors": {
+    "殿堂": 2
+   },
+   "songs": [
+    {
+     "title": "南山南",
+     "level": "殿堂"
+    },
+    {
+     "title": "故梦",
+     "level": "殿堂"
+    }
+   ],
+   "listed": true
+  },
+  {
+   "name": "雒清辞明",
+   "article": "",
+   "intro": "词作者、调教师、绘师。出道于2022年。是ilem的忠实粉丝。代表作有《淋完这场雨就忘记你吧》《哈雷彗星》。",
+   "bilibili_id": "171936126",
+   "wyy_id": "",
+   "aliases": [],
+   "honors": {
+    "殿堂": 2
+   },
+   "songs": [
+    {
+     "title": "听雨",
+     "level": "殿堂"
+    },
+    {
+     "title": "哈雷彗星",
+     "level": "殿堂"
+    }
+   ],
+   "listed": true
+  },
+  {
+   "name": "鸽稀拉（公兔）",
+   "article": "鸽稀拉",
+   "intro": "幻月音乐团所属词曲作者，2013年初投稿，2015-2018年间曾暂停活动。与画师Tico、唱见kaora都有不少合作。",
+   "bilibili_id": "2374053",
+   "wyy_id": "12442816",
+   "aliases": [],
+   "honors": {
+    "殿堂": 2
+   },
+   "songs": [
+    {
+     "title": "回信",
+     "level": "殿堂"
+    },
+    {
+     "title": "选择",
+     "level": "殿堂"
+    }
+   ],
+   "listed": true
+  },
+  {
+   "name": "Ace丨Zero",
+   "article": "Ace丨Zero",
+   "intro": "调校师，2015年初投稿，活跃于2016-2021年间。作品大多由乐正兄妹（乐正绫、乐正龙牙）演唱。",
+   "bilibili_id": "10879273",
+   "wyy_id": "",
+   "aliases": [],
+   "honors": {
+    "殿堂": 1
+   },
+   "songs": [
+    {
+     "title": "发如雪",
+     "level": "殿堂"
+    }
+   ],
+   "listed": true
+  },
+  {
+   "name": "Adam_K",
+   "article": "Adam_K",
+   "intro": "踏云社所属曲师，2016年初投稿。作曲风格多变，代表作有《喧嚷》《你总要有些》等。",
+   "bilibili_id": "1327031",
+   "wyy_id": "",
+   "aliases": [],
+   "honors": {
+    "殿堂": 1
+   },
+   "songs": [
+    {
+     "title": "苦昼短",
+     "level": "殿堂"
+    }
+   ],
+   "listed": true
+  },
+  {
+   "name": "antacids",
+   "article": "",
+   "intro": "视听一体机P主，活跃于2023-2026年。作品多由诗岸演唱，代表作《优绩主义败者》。目前本人投稿的作品已全部设为自见。",
+   "bilibili_id": "203066",
+   "wyy_id": "",
+   "aliases": [],
+   "honors": {
+    "殿堂": 1
+   },
+   "songs": [
+    {
+     "title": "优绩主义败者",
+     "level": "殿堂"
+    }
+   ],
+   "listed": true
+  },
+  {
+   "name": "CARDINAL星海",
+   "article": "CARDINAL星海",
+   "intro": "策划，2018年开始活动。原创音乐团队音喵工场创始人之一。除虚拟歌手相关内容外，也有不少虚拟UP主原创曲、游戏同人人声曲等产出。",
+   "bilibili_id": "295287586",
+   "wyy_id": "",
+   "aliases": [],
+   "honors": {
+    "殿堂": 1
+   },
+   "songs": [
+    {
+     "title": "浮生如意",
+     "level": "殿堂"
+    }
+   ],
+   "listed": true
+  },
+  {
+   "name": "Chord分解和弦P",
+   "article": "",
+   "intro": "词曲作，曾用ID灼音Choir；2025年初投稿《二进制蝶变》。作品有很强的疾走感。",
+   "bilibili_id": "1212348931",
+   "wyy_id": "51370446",
+   "aliases": [],
+   "honors": {
+    "殿堂": 1
+   },
+   "songs": [
+    {
+     "title": "超超超计算机世纪",
+     "level": "殿堂"
+    }
+   ],
+   "listed": true
+  },
+  {
+   "name": "Cr_纯然",
+   "article": "",
+   "intro": "词曲作者，2017年初投稿。作品集中于南北组相关内容，风格明快。",
+   "bilibili_id": "17520596",
+   "wyy_id": "34555840",
+   "aliases": [],
+   "honors": {
+    "殿堂": 1
+   },
+   "songs": [
+    {
+     "title": "最忧解",
+     "level": "殿堂"
+    }
+   ],
+   "listed": true
+  },
+  {
+   "name": "Digger",
+   "article": "",
+   "intro": "调校师，活跃于2014-2020年。曾参与妄想症系列的多首歌曲调教，现已退坑。",
+   "bilibili_id": "2336608",
+   "wyy_id": "",
+   "aliases": [],
+   "honors": {
+    "殿堂": 1
+   },
+   "songs": [
+    {
+     "title": "腐草为萤",
+     "level": "殿堂"
+    }
+   ],
+   "listed": true
+  },
+  {
+   "name": "FFF君",
+   "article": "",
+   "intro": "调校师，不晚于2015年开始活动。调校代表作有《老街北》《你是瞬间》《人间定律》等。",
+   "bilibili_id": "7062983",
+   "wyy_id": "13148296",
+   "aliases": [
+    "某FFF的V家粉"
+   ],
+   "honors": {
+    "殿堂": 1
+   },
+   "songs": [
+    {
+     "title": "虚无勇者",
+     "level": "殿堂"
+    }
+   ],
+   "listed": true
+  },
+  {
+   "name": "Haru.jpg",
+   "article": "Haru.jpg",
+   "intro": "调校师、画师，声库制作人；2011年初投稿。2018-2020年以Napstina身份参与五维介质声库制作与歌曲调校。运营三色彩歌、三色零歌等虚拟歌手；创立并运营UTAU中华组wiki。",
+   "bilibili_id": "181085",
+   "wyy_id": "",
+   "aliases": [],
+   "honors": {
+    "殿堂": 1
+   },
+   "songs": [
+    {
+     "title": "新春狂想",
+     "level": "殿堂"
+    }
+   ],
+   "listed": true
+  },
+  {
+   "name": "HUSAark鲨",
+   "article": "",
+   "intro": "词曲作者、画师，2022年初投稿。2024-2025年间多以画师身份出现，2025年后开始创作曲目。曾多次参与COP生日庆典的制作。",
+   "bilibili_id": "458122878",
+   "wyy_id": "35425281",
+   "aliases": [],
+   "honors": {
+    "殿堂": 1
+   },
+   "songs": [
+    {
+     "title": "铁道唱歌•京广高铁篇",
+     "level": "殿堂"
+    }
+   ],
+   "listed": true
+  },
+  {
+   "name": "Karane",
+   "article": "",
+   "intro": "词曲作者，活跃于2013-2023年。擅长管弦乐作曲。代表作《枯干的画笔》《非人憧憬》等。",
+   "bilibili_id": "667945",
+   "wyy_id": "",
+   "aliases": [
+    "KaraneX"
+   ],
+   "honors": {
+    "殿堂": 1
+   },
+   "songs": [
+    {
+     "title": "非人憧憬",
+     "level": "殿堂"
+    }
+   ],
+   "listed": true
+  },
+  {
+   "name": "Kolaa",
+   "article": "",
+   "intro": "曲师，音乐社团、网站dizzylab创始成员；不迟于2017年开始活动。虚拟歌手代表作《深渊浪漫主义》《摄糖Therapy》等；另有不少东方同人音乐、音游曲创作。",
+   "bilibili_id": "4020444",
+   "wyy_id": "",
+   "aliases": [
+    "Kolaa_可乐子"
+   ],
+   "honors": {
+    "殿堂": 1
+   },
+   "songs": [
+    {
+     "title": "深渊浪漫主义",
+     "level": "殿堂"
+    }
+   ],
+   "listed": true
+  },
+  {
+   "name": "lizzz",
+   "article": "",
+   "intro": "曲作、调教，出道于2017年，曲风灵活多变，曾与果汁凉菜、COP等多名知名P主合作。亦有原创漫画连载中。代表作《向北》《潜规则游戏》。",
+   "bilibili_id": "32695457",
+   "wyy_id": "",
+   "aliases": [
+    "栗洲中专"
+   ],
+   "honors": {
+    "殿堂": 1
+   },
+   "songs": [
+    {
+     "title": "潜规则游戏",
+     "level": "殿堂"
+    }
+   ],
+   "listed": true
+  },
+  {
+   "name": "LKs",
+   "article": "",
+   "intro": "一体机P主，虚拟歌手相关投稿主要集中在2016-2017年。另于2022年发布过一期洛天依十周年杂谈。目前已转型为“什锦区”UP主。虚拟歌手代表作有《The Sapphire》。",
+   "bilibili_id": "125526",
+   "wyy_id": "",
+   "aliases": [],
+   "honors": {
+    "殿堂": 1
+   },
+   "songs": [
+    {
+     "title": "REcontinue",
+     "level": "殿堂"
+    }
+   ],
+   "listed": true
+  },
+  {
+   "name": "mayauzz",
+   "article": "",
+   "intro": "原创音乐人，2025年开始在虚拟歌手领域活动。相关作品有《False Plane！》《今夜，唯有月》等。",
+   "bilibili_id": "3546951809239510",
+   "wyy_id": "52801605",
+   "aliases": [],
+   "honors": {
+    "殿堂": 1
+   },
+   "songs": [
+    {
+     "title": "黑羊效应",
+     "level": "殿堂"
+    }
+   ],
+   "listed": true
+  },
+  {
+   "name": "不安琪",
+   "article": "不安琪",
+   "intro": "漫画师、插画师，词曲作者。2020年虚拟歌手初投稿。虚拟歌手系列曲“无规则project”均为本人连载漫画《无规则世界》的衍生曲目。",
+   "bilibili_id": "9797712",
+   "wyy_id": "34256892",
+   "aliases": [
+    "小不同学"
+   ],
+   "honors": {
+    "殿堂": 1
+   },
+   "songs": [
+    {
+     "title": "白月光",
+     "level": "殿堂"
+    }
+   ],
+   "listed": true
+  },
+  {
+   "name": "不鱼",
+   "article": "不鱼",
+   "intro": "画师，词曲作者。2018年初投稿，曾用ID电鱼。流星空间站企划、秘宝旅人企划成员。",
+   "bilibili_id": "7146922",
+   "wyy_id": "34025841",
+   "aliases": [],
+   "honors": {
+    "殿堂": 1
+   },
+   "songs": [
+    {
+     "title": "我放走了那天的流星",
+     "level": "殿堂"
+    }
+   ],
+   "listed": true
+  },
+  {
+   "name": "北山薇",
+   "article": "北山薇",
+   "intro": "踏云社所属词作，2020年初投稿。南北组厨。与花间有鹿来共同策划有2023南北组夏日歌会。",
+   "bilibili_id": "33014488",
+   "wyy_id": "34602412",
+   "aliases": [],
+   "honors": {
+    "殿堂": 1
+   },
+   "songs": [
+    {
+     "title": "朝死暮生",
+     "level": "殿堂"
+    }
+   ],
+   "listed": true
+  },
+  {
+   "name": "大♂古",
+   "article": "大古",
+   "intro": "奶牛组所属作词人、策划。曾用ID古飏名/古扬名。2010年开始原创古风歌词创作。2012年参与洛天依试听曲《风萤月》作词，开始活跃于虚拟歌手领域。",
+   "bilibili_id": "80689",
+   "wyy_id": "12184645",
+   "aliases": [],
+   "honors": {
+    "殿堂": 1
+   },
+   "songs": [
+    {
+     "title": "花头台",
+     "level": "殿堂"
+    }
+   ],
+   "listed": true
+  },
+  {
+   "name": "娅娅酱",
+   "article": "",
+   "intro": "词曲作者，B站ID“戳爆娅娅”。2024年开始在虚拟歌手领域活动。曲风大多轻松愉快，与鬼面P有多个合作作品。毕业于四川音乐学院，现任江苏广播电视总台录音工程师、音乐制作人。喜爱洛丽塔。代表作《你要不要同我吹吹风》、《精卫填海》。",
+   "bilibili_id": "1523652",
+   "wyy_id": "12538284",
+   "aliases": [],
+   "honors": {
+    "殿堂": 1
+   },
+   "songs": [
+    {
+     "title": "万物可爱",
+     "level": "殿堂"
+    }
+   ],
+   "listed": true
+  },
+  {
+   "name": "孤寂code",
+   "article": "",
+   "intro": "静夜社所属曲师、混音师，2013年初投稿，2019年后活动逐渐频繁。也有一些唱见原创曲。",
+   "bilibili_id": "2375383",
+   "wyy_id": "",
+   "aliases": [],
+   "honors": {
+    "殿堂": 1
+   },
+   "songs": [
+    {
+     "title": "冻梦",
+     "level": "殿堂"
+    }
+   ],
+   "listed": true
+  },
+  {
+   "name": "布吉bu急",
+   "article": "",
+   "intro": "曲师，2022年初投稿。",
+   "bilibili_id": "10032900",
+   "wyy_id": "54547449",
+   "aliases": [],
+   "honors": {
+    "殿堂": 1
+   },
+   "songs": [
+    {
+     "title": "梦(布吉bu急)",
+     "level": "殿堂"
+    }
+   ],
+   "listed": true
+  },
+  {
+   "name": "晨鹊",
+   "article": "",
+   "intro": "幻月音乐团所属一体机P主，2014年开始在虚拟歌手领域活动，2015年之后活动频率逐渐降低。",
+   "bilibili_id": "313274",
+   "wyy_id": "",
+   "aliases": [],
+   "honors": {
+    "殿堂": 1
+   },
+   "songs": [
+    {
+     "title": "雨满武陵春",
+     "level": "殿堂"
+    }
+   ],
+   "listed": true
+  },
+  {
+   "name": "河冰·浮生",
+   "article": "",
+   "intro": "踏云社所属词作、视觉设计。作品富有新诗诗意，其中许多以当代科研对象为意象。代表作《江南赤潮》等。",
+   "bilibili_id": "11735521",
+   "wyy_id": "",
+   "aliases": [
+    "河冰·浮生"
+   ],
+   "honors": {
+    "殿堂": 1
+   },
+   "songs": [
+    {
+     "title": "江南赤潮",
+     "level": "殿堂"
+    }
+   ],
+   "listed": true
+  },
+  {
+   "name": "泓",
+   "article": "",
+   "intro": "曲师，职业游戏配乐作者。2013年初投稿，参与过平行四界早期专辑创作，也有心华、东方栀子等歌姬演唱的作品。",
+   "bilibili_id": "534811",
+   "wyy_id": "",
+   "aliases": [
+    "泓mizuhiro"
+   ],
+   "honors": {
+    "殿堂": 1
+   },
+   "songs": [
+    {
+     "title": "一千绫一夜",
+     "level": "殿堂"
+    }
+   ],
+   "listed": true
+  },
+  {
+   "name": "泷arisa",
+   "article": "",
+   "intro": "调教师.主要投稿为外文虚拟歌手调教以及跨语种调教。B站早期用户，其UID为“402”。初投稿为跨语种翻唱的月西江。",
+   "bilibili_id": "402",
+   "wyy_id": "",
+   "aliases": [],
+   "honors": {
+    "殿堂": 1
+   },
+   "songs": [
+    {
+     "title": "盛唐夜唱",
+     "level": "殿堂"
+    }
+   ],
+   "listed": true
+  },
+  {
+   "name": "浮青雀-",
+   "article": "",
+   "intro": "策划、词曲作者，2020年初投稿。代表作《毕竟我是一条鱼》等。",
+   "bilibili_id": "372255140",
+   "wyy_id": "",
+   "aliases": [],
+   "honors": {
+    "殿堂": 1
+   },
+   "songs": [
+    {
+     "title": "多愁善感的神",
+     "level": "殿堂"
+    }
+   ],
+   "listed": true
+  },
+  {
+   "name": "海蓝色",
+   "article": "",
+   "intro": "踏云社所属曲师，2023年初投稿。创作歌曲多由星尘演唱，风格温柔细腻。",
+   "bilibili_id": "3493084138572675",
+   "wyy_id": "56074309",
+   "aliases": [
+    "海蓝色SapphireSea"
+   ],
+   "honors": {
+    "殿堂": 1
+   },
+   "songs": [
+    {
+     "title": "纸星瓶",
+     "level": "殿堂"
+    }
+   ],
+   "listed": true
+  },
+  {
+   "name": "玖蝶（血焰玖蝶）",
+   "article": "玖蝶",
+   "intro": "调校师，2017年初投稿。调校代表作有《金鳞甲》《碎镜》等。运营有虚拟歌手潋妤。",
+   "bilibili_id": "1751300",
+   "wyy_id": "",
+   "aliases": [],
+   "honors": {
+    "殿堂": 1
+   },
+   "songs": [
+    {
+     "title": "枕边童话",
+     "level": "殿堂"
+    }
+   ],
+   "listed": true
+  },
+  {
+   "name": "理科生天依酱",
+   "article": "理科生天依酱",
+   "intro": "调教师，自2014年起开始进行虚拟歌手作品的调教。头像为其自行绘制，从一个方面解释了ID的意义：理科天依（Like Tianyi）。",
+   "bilibili_id": "4662061",
+   "wyy_id": "",
+   "aliases": [],
+   "honors": {
+    "殿堂": 1
+   },
+   "songs": [
+    {
+     "title": "逃课税",
+     "level": "殿堂"
+    }
+   ],
+   "listed": true
+  },
+  {
+   "name": "磁带君",
+   "article": "",
+   "intro": "奶牛组所属曲师，2014年初投稿。平行四界虚拟歌姬音乐制作课程主讲。也有不少唱见曲作品。与Evalia于2012年确定恋爱关系。",
+   "bilibili_id": "32672",
+   "wyy_id": "",
+   "aliases": [],
+   "honors": {
+    "殿堂": 1
+   },
+   "songs": [
+    {
+     "title": "雪夜千阳",
+     "level": "殿堂"
+    }
+   ],
+   "listed": true
+  },
+  {
+   "name": "空气凝Klean",
+   "article": "空气凝Klean",
+   "intro": "曲师，活跃于2015-2023年。曲风轻快，代表作《懒人》《纪念》等。",
+   "bilibili_id": "",
+   "wyy_id": "",
+   "aliases": [],
+   "honors": {
+    "殿堂": 1
+   },
+   "songs": [
+    {
+     "title": "孙尚香",
+     "level": "殿堂"
+    }
+   ],
+   "listed": true
+  },
+  {
+   "name": "绝爵子p",
+   "article": "绝爵子p",
+   "intro": "词曲作者，2020年初投稿。代表作有《哈雷彗星》《心说》等。",
+   "bilibili_id": "413808022",
+   "wyy_id": "",
+   "aliases": [
+    "Solace-绝爵子p"
+   ],
+   "honors": {
+    "殿堂": 1
+   },
+   "songs": [
+    {
+     "title": "心说",
+     "level": "殿堂"
+    }
+   ],
+   "listed": true
+  },
+  {
+   "name": "花月夜",
+   "article": "",
+   "intro": "有一体机能力的P主，2019年初投稿。所用署名有夜、Seele等。代表作有《追逐月光》、《海浪中那些可爱的身影都消失了》等。",
+   "bilibili_id": "24949635",
+   "wyy_id": "",
+   "aliases": [],
+   "honors": {
+    "殿堂": 1
+   },
+   "songs": [
+    {
+     "title": "追逐月光",
+     "level": "殿堂"
+    }
+   ],
+   "listed": true
+  },
+  {
+   "name": "蝉",
+   "article": "",
+   "intro": "花茗社所属曲师、混音师，2018年初投稿。",
+   "bilibili_id": "2932528",
+   "wyy_id": "",
+   "aliases": [
+    "蝉c"
+   ],
+   "honors": {
+    "殿堂": 1
+   },
+   "songs": [
+    {
+     "title": "信仰",
+     "level": "殿堂"
+    }
+   ],
+   "listed": true
+  },
+  {
+   "name": "阿妍Ayan",
+   "article": "阿妍Ayan",
+   "intro": "一体机P主，主要活跃于2015-2021年。",
+   "bilibili_id": "2539720",
+   "wyy_id": "",
+   "aliases": [],
+   "honors": {
+    "殿堂": 1
+   },
+   "songs": [
+    {
+     "title": "小孩(阿妍Ayan)",
+     "level": "殿堂"
+    }
+   ],
+   "listed": true
+  },
+  {
+   "name": "阿铝",
+   "article": "",
+   "intro": "词曲作者，画师，手书作者。2020年初投稿。常为自己的音乐作品创作PV。",
+   "bilibili_id": "4784568",
+   "wyy_id": "",
+   "aliases": [
+    "Aluminum_阿铝"
+   ],
+   "honors": {
+    "殿堂": 1
+   },
+   "songs": [
+    {
+     "title": "伊卡洛斯奔向月亮",
+     "level": "殿堂"
+    }
+   ],
+   "listed": true
+  },
+  {
+   "name": "陆柒柒",
+   "article": "",
+   "intro": "策划、词作，又名菜菜猫，初投稿于2018年，本命角色是乐正绫。 代表作：《剖心》",
+   "bilibili_id": "27227006",
+   "wyy_id": "",
+   "aliases": [],
+   "honors": {
+    "殿堂": 1
+   },
+   "songs": [
+    {
+     "title": "对症下药",
+     "level": "殿堂"
+    }
+   ],
+   "listed": true
+  },
+  {
+   "name": "饭后AfterDinner",
+   "article": "饭后AfterDinner",
+   "intro": "曲师、词作，2017年初投稿。代表作《世末!!步伐!!不停息!!!》。",
+   "bilibili_id": "168234484",
+   "wyy_id": "",
+   "aliases": [],
+   "honors": {
+    "殿堂": 1
+   },
+   "songs": [
+    {
+     "title": "Metro寄生",
+     "level": "殿堂"
+    }
+   ],
+   "listed": true
+  },
+  {
+   "name": "饭団子P",
+   "article": "",
+   "intro": "填词作者、调校师，2012年初投稿。2020年前后转向游戏二创填词、虚拟UP主翻唱等内容创作。",
+   "bilibili_id": "253495",
+   "wyy_id": "",
+   "aliases": [],
+   "honors": {
+    "殿堂": 1
+   },
+   "songs": [
+    {
+     "title": "病名为爱/沈病娇版",
+     "level": "殿堂"
+    }
+   ],
+   "listed": true
+  },
+  {
+   "name": "黑猫非猫",
+   "article": "黑猫非猫",
+   "intro": "早期翻调作者，活跃于2013-2018年。",
+   "bilibili_id": "636311",
+   "wyy_id": "",
+   "aliases": [],
+   "honors": {
+    "殿堂": 1
+   },
+   "songs": [
+    {
+     "title": "简单爱RAP",
+     "level": "殿堂"
+    }
+   ],
+   "listed": true
+  },
+  {
+   "name": "-{夥}-星P",
+   "article": "",
+   "intro": "词作、调校，活跃于2014-2023年。作品主要由心华演唱。",
+   "bilibili_id": "2913495",
+   "wyy_id": "",
+   "aliases": [
+    "普通白菜_"
+   ],
+   "honors": {},
+   "songs": [],
+   "listed": true
+  },
+  {
+   "name": "-{燈林}-",
+   "article": "",
+   "intro": "曲师，2021年开始活动（旧账号已注销）。创作多为星海组（星尘、海伊）相关。",
+   "bilibili_id": "493764977",
+   "wyy_id": "",
+   "aliases": [],
+   "honors": {},
+   "songs": [],
+   "listed": true
+  },
+  {
+   "name": "-{空想推論}-",
+   "article": "",
+   "intro": "也叫Mulin；一体机P主，2024年初投稿。作品均由诗岸演唱，代表作《雨色哀想》等。",
+   "bilibili_id": "275983069",
+   "wyy_id": "",
+   "aliases": [],
+   "honors": {},
+   "songs": [],
+   "listed": true
+  },
+  {
+   "name": "-{風守miNado}-",
+   "article": "风守miNado",
+   "intro": "曲师，活跃于2014-2019年。",
+   "bilibili_id": "700875",
+   "wyy_id": "",
+   "aliases": [],
+   "honors": {},
+   "songs": [],
+   "listed": true
+  },
+  {
+   "name": "-{黒白P}-",
+   "article": "黑白P",
+   "intro": "词曲作者，活跃于2015-2017年。多励志向作品。",
+   "bilibili_id": "3250055",
+   "wyy_id": "",
+   "aliases": [
+    "黑白君"
+   ],
+   "honors": {},
+   "songs": [],
+   "listed": true
+  },
+  {
+   "name": "0",
+   "article": "",
+   "intro": "词作，音乐工作室Vanguard Sound成员。2012年曾为洛天依官方专辑《Dance Dance Dance》作词。",
+   "bilibili_id": "",
+   "wyy_id": "",
+   "aliases": [],
+   "honors": {},
+   "songs": [],
+   "listed": true
+  },
+  {
+   "name": "1-Zero",
+   "article": "",
+   "intro": "曲师，2016年初投稿。更新频率很低（缘分更新），但持续有作品产出。常与Kevinz合作，擅长流行电音。",
+   "bilibili_id": "1378734",
+   "wyy_id": "1060127",
+   "aliases": [
+    "依零1-Zero"
+   ],
+   "honors": {},
+   "songs": [],
+   "listed": true
+  },
+  {
+   "name": "1mol梨花茶",
+   "article": "1mol梨花茶",
+   "intro": "词曲作，PV师，2020年初投稿。曾用ID梨花茶Nashiha、1mol桔梗花。创作兼顾五维介质与Vsinger等歌姬。运营自制虚拟歌手风鸣。",
+   "bilibili_id": "353784518",
+   "wyy_id": "49398176",
+   "aliases": [],
+   "honors": {},
+   "songs": [],
+   "listed": true
+  },
+  {
+   "name": "9ma_P",
+   "article": "",
+   "intro": "词曲作，2021年初投稿，作品风格独特。曾运营歌声合成独立音乐发行社团EchoBottle回音瓶。",
+   "bilibili_id": "1011163079",
+   "wyy_id": "",
+   "aliases": [],
+   "honors": {},
+   "songs": [],
+   "listed": true
+  },
+  {
+   "name": "A-39",
+   "article": "A-39",
+   "intro": "国人曲师，2018年初投稿。作品几乎全部为初音未来日语原创曲。在Pigeon Games（音乐游戏《Phigros》的开发方）任音乐总监。",
+   "bilibili_id": "223114367",
+   "wyy_id": "12063047",
+   "aliases": [],
+   "honors": {},
+   "songs": [],
+   "listed": true
+  },
+  {
+   "name": "ACK",
+   "article": "",
+   "intro": "一体机P主，2015年初投稿。作品多用钢琴，以至于歌曲伴奏在网易云被作为纯音乐大量推送。",
+   "bilibili_id": "3975121",
+   "wyy_id": "12272691",
+   "aliases": [
+    "ACK★"
+   ],
+   "honors": {},
+   "songs": [],
+   "listed": true
+  },
+  {
+   "name": "Adaa",
+   "article": "",
+   "intro": "曲师、画师，活跃于2015-2020年。",
+   "bilibili_id": "1832676",
+   "wyy_id": "",
+   "aliases": [
+    "Adaa君"
+   ],
+   "honors": {},
+   "songs": [],
+   "listed": true
+  },
+  {
+   "name": "AfterLight余晖",
+   "article": "AfterLight余晖",
+   "intro": "一体机P主，2019年初投稿。作品以流行电子风格为主。",
+   "bilibili_id": "328565663",
+   "wyy_id": "",
+   "aliases": [],
+   "honors": {},
+   "songs": [],
+   "listed": true
+  },
+  {
+   "name": "AiSS",
+   "article": "",
+   "intro": "原创曲师，2019年虚拟歌手初投稿。创作集中于音游相关。",
+   "bilibili_id": "8351435",
+   "wyy_id": "",
+   "aliases": [
+    "_AiSS"
+   ],
+   "honors": {},
+   "songs": [],
+   "listed": true
+  },
+  {
+   "name": "ANK",
+   "article": "",
+   "intro": "曲师，虚拟歌手初投稿不晚于2016年，曾用ID兄贵大乱斗。擅长CityPop风格，另有不少人声曲作品，与唱见熊子有组合砂糖协会。人声曲《Merry Go Rom!!!》曾在哔哩哔哩2024拜年纪演出。",
+   "bilibili_id": "311888",
+   "wyy_id": "1087660",
+   "aliases": [
+    "PLASTICANK"
+   ],
+   "honors": {},
+   "songs": [],
+   "listed": true
+  },
+  {
+   "name": "AnnyJuly",
+   "article": "AnnyJuly",
+   "intro": "无名社所属曲师，2015年4月初投稿，运营自制虚拟歌手名取依白野。VCPedia的AnnyJuly等条目内容为其本人所写。",
+   "bilibili_id": "333835",
+   "wyy_id": "29029316",
+   "aliases": [],
+   "honors": {},
+   "songs": [],
+   "listed": true
+  },
+  {
+   "name": "APT飞果",
+   "article": "",
+   "intro": "踏云社所属曲师，2018年初投稿。擅长管弦乐作曲，曲风宏大。",
+   "bilibili_id": "290812221",
+   "wyy_id": "13296282",
+   "aliases": [],
+   "honors": {},
+   "songs": [],
+   "listed": true
+  },
+  {
+   "name": "Aya-亚夜-",
+   "article": "",
+   "intro": "词、曲作，吉他手，贝斯手；全职UI设计师。也有一些PV作品。有自己的工作室S.F.A. Studio。擅长金属风格，虚拟歌手初投稿不晚于2018年，相关创作集中于五维介质歌姬。代表作有《灯火》《星星的孩子》等。",
+   "bilibili_id": "2577707",
+   "wyy_id": "1159070",
+   "aliases": [
+    "Aya-啊呀呀"
+   ],
+   "honors": {},
+   "songs": [],
+   "listed": true
+  },
+  {
+   "name": "A叔",
+   "article": "A叔",
+   "intro": "咏吟轩所属曲师，活跃于2012-2015年。",
+   "bilibili_id": "347773",
+   "wyy_id": "",
+   "aliases": [],
+   "honors": {},
+   "songs": [],
+   "listed": true
+  },
+  {
+   "name": "BigSi7E",
+   "article": "",
+   "intro": "曲师，活跃于2016-2017年。曾参与神明赋格企划。",
+   "bilibili_id": "39627707",
+   "wyy_id": "",
+   "aliases": [],
+   "honors": {},
+   "songs": [],
+   "listed": true
+  },
+  {
+   "name": "Blood.K（-{血鉀}-）",
+   "article": "",
+   "intro": "绛栖轩所属曲师、混音师，2024年初投稿。",
+   "bilibili_id": "3546619962198169",
+   "wyy_id": "57539578",
+   "aliases": [],
+   "honors": {},
+   "songs": [],
+   "listed": true
+  },
+  {
+   "name": "BoyuanP",
+   "article": "",
+   "intro": "一体机Producer，街声StreetVoice所属艺人，于2018年初投稿。擅长电音风格，编曲代表作《日心陨落》《地心漂流》。",
+   "bilibili_id": "23634400",
+   "wyy_id": "12563279",
+   "aliases": [],
+   "honors": {},
+   "songs": [],
+   "listed": true
+  },
+  {
+   "name": "Cecilia",
+   "article": "",
+   "intro": "词曲作者、策划，2024年初投稿。有社团明日再写。同时也进行东方Project同人创作。",
+   "bilibili_id": "3546597807884564",
+   "wyy_id": "",
+   "aliases": [],
+   "honors": {},
+   "songs": [],
+   "listed": true
+  },
+  {
+   "name": "Chasel懿辰",
+   "article": "",
+   "intro": "踏云社所属调校师、混音师。2016年初投稿。",
+   "bilibili_id": "10545143",
+   "wyy_id": "",
+   "aliases": [],
+   "honors": {},
+   "songs": [],
+   "listed": true
+  },
+  {
+   "name": "cnsouka",
+   "article": "",
+   "intro": "曲师。音乐社团、网站dizzylab创始人之一，音乐工作室Vanguard Sound成员。2012年曾为洛天依官方专辑《Dance Dance Dance》供曲。",
+   "bilibili_id": "48475",
+   "wyy_id": "12312268",
+   "aliases": [],
+   "honors": {},
+   "songs": [],
+   "listed": true
+  },
+  {
+   "name": "ColdWarmKite（cwk）",
+   "article": "",
+   "intro": "词曲作，2024年开始在网易云音乐活动。常因为没有PV而不在bilibili投稿。",
+   "bilibili_id": "226920322",
+   "wyy_id": "62317401",
+   "aliases": [
+    "冷暖色纸鸢丶"
+   ],
+   "honors": {},
+   "songs": [],
+   "listed": true
+  },
+  {
+   "name": "DBRT",
+   "article": "DBRT",
+   "intro": "音喵工场所属原创曲师，2019年初投稿。除虚拟歌手相关内容外，也有不少人声曲产出。",
+   "bilibili_id": "22410181",
+   "wyy_id": "",
+   "aliases": [],
+   "honors": {},
+   "songs": [],
+   "listed": true
+  },
+  {
+   "name": "DOS_MUSIC",
+   "article": "",
+   "intro": "曲师，2014年初投稿。曾用ID为DOS:Error#。创作了许多初音未来中文曲。代表作有《夏日延长战》。",
+   "bilibili_id": "2066994",
+   "wyy_id": "",
+   "aliases": [],
+   "honors": {},
+   "songs": [],
+   "listed": true
+  },
+  {
+   "name": "ediq",
+   "article": "",
+   "intro": "古风音乐制作人、唱见，2020年开始有少许虚拟歌手相关投稿。",
+   "bilibili_id": "16472347",
+   "wyy_id": "",
+   "aliases": [],
+   "honors": {},
+   "songs": [],
+   "listed": true
+  },
+  {
+   "name": "FNS（FallingNeverStop）",
+   "article": "",
+   "intro": "词曲作者，2021年初投稿，曾用ID37。投稿多为一图流PV。曾将自己的早年作品大量删除。",
+   "bilibili_id": "1347873333",
+   "wyy_id": "97736668",
+   "aliases": [
+    "FNS__"
+   ],
+   "honors": {},
+   "songs": [],
+   "listed": true
+  },
+  {
+   "name": "G.K",
+   "article": "G.K",
+   "intro": "曲师、录音师，洛天依V3声库制作人；工作室Vanguard Sound音频总监。代表作《梦想的此时此刻》（洛天依V3试听曲）、《Monologue》（专辑《Lost In Tianyi》收录曲）等。",
+   "bilibili_id": "",
+   "wyy_id": "",
+   "aliases": [],
+   "honors": {},
+   "songs": [],
+   "listed": true
+  },
+  {
+   "name": "hakoP",
+   "article": "",
+   "intro": "一体机P主，2021年初投稿。创作歌曲均使用日语。",
+   "bilibili_id": "2131912517",
+   "wyy_id": "",
+   "aliases": [
+    "torihako"
+   ],
+   "honors": {},
+   "songs": [],
+   "listed": true
+  },
+  {
+   "name": "iine_p",
+   "article": "",
+   "intro": "一体机P主，乐队灯诱LampLure主唱。2020年初投稿。作品大多由五维介质歌姬演唱。",
+   "bilibili_id": "8239442",
+   "wyy_id": "47060060",
+   "aliases": [],
+   "honors": {},
+   "songs": [],
+   "listed": true
+  },
+  {
+   "name": "inoki",
+   "article": "",
+   "intro": "曲师，活跃于2021-2024年。目前旧账号已注销。",
+   "bilibili_id": "2034344730",
+   "wyy_id": "35876596",
+   "aliases": [],
+   "honors": {},
+   "songs": [],
+   "listed": true
+  },
+  {
+   "name": "JINX什仲",
+   "article": "JINX什仲",
+   "intro": "策划、词作，活跃于2017-2023年。曾用ID十重孤独。",
+   "bilibili_id": "84349075",
+   "wyy_id": "",
+   "aliases": [
+    "JINX金克丝_什仲"
+   ],
+   "honors": {},
+   "songs": [],
+   "listed": true
+  },
+  {
+   "name": "JohnyP",
+   "article": "",
+   "intro": "词曲作者，于2024年末开始活跃于虚拟歌手领域。代表作为《落日闲走》。",
+   "bilibili_id": "505347078",
+   "wyy_id": "",
+   "aliases": [
+    "囧尼P"
+   ],
+   "honors": {},
+   "songs": [],
+   "listed": true
+  },
+  {
+   "name": "Karasu乌鸦P",
+   "article": "",
+   "intro": "词曲作者，2020年初投稿。作品以摇滚风格为主。",
+   "bilibili_id": "10270064",
+   "wyy_id": "",
+   "aliases": [],
+   "honors": {},
+   "songs": [],
+   "listed": true
+  },
+  {
+   "name": "KEYwi_P",
+   "article": "",
+   "intro": "调校师、词曲作者，也叫醉乐鸟，2016年初投稿。代表作《万千花蕊慈母悲哀》（调校，晓椿00版）等。",
+   "bilibili_id": "43751271",
+   "wyy_id": "34369144",
+   "aliases": [],
+   "honors": {},
+   "songs": [],
+   "listed": true
+  },
+  {
+   "name": "Kide",
+   "article": "",
+   "intro": "曲师，2015年初投稿。主要为五维介质企划创作曲目，知名作品《星愿StarWish》《404 Not Found》等。",
+   "bilibili_id": "34634",
+   "wyy_id": "12610981",
+   "aliases": [
+    "Kide_Lam"
+   ],
+   "honors": {},
+   "songs": [],
+   "listed": true
+  },
+  {
+   "name": "KoiNs",
+   "article": "KoiNs",
+   "intro": "词曲作者，2013年初投稿（2018年开始稳定活动）。作品多为摇滚乐，代表作有《你肯定在嘲笑我吧》《艺术品》等。",
+   "bilibili_id": "281975",
+   "wyy_id": "",
+   "aliases": [
+    "KoiNs_孔世峰"
+   ],
+   "honors": {},
+   "songs": [],
+   "listed": true
+  },
+  {
+   "name": "L'this",
+   "article": "",
+   "intro": "一体机P主，投稿集中在2011-2012年。早期投稿以跨语种调教为主。现已不再更新。",
+   "bilibili_id": "221276",
+   "wyy_id": "",
+   "aliases": [],
+   "honors": {},
+   "songs": [],
+   "listed": true
+  },
+  {
+   "name": "LJC",
+   "article": "",
+   "intro": "一体机P主，活跃于2014-2016年。自2016年投稿后不再活跃。",
+   "bilibili_id": "162625",
+   "wyy_id": "",
+   "aliases": [
+    "LJC°FVNR"
+   ],
+   "honors": {},
+   "songs": [],
+   "listed": true
+  },
+  {
+   "name": "Mrs_Han",
+   "article": "",
+   "intro": "曲师，2017年初投稿，也叫幻觉；曾用ID为Hanssler。擅长管弦、流行作编曲。",
+   "bilibili_id": "57264507",
+   "wyy_id": "",
+   "aliases": [
+    "Mrs_Han_"
+   ],
+   "honors": {},
+   "songs": [],
+   "listed": true
+  },
+  {
+   "name": "Sakura_Rain雨樱",
+   "article": "",
+   "intro": "词曲作者，2024年初投稿。作品以诗岸演唱的摇滚音乐为主，有专辑《昨日雨》。",
+   "bilibili_id": "357119640",
+   "wyy_id": "2103712792",
+   "aliases": [
+    "Sakura_Rain雨樱"
+   ],
+   "honors": {},
+   "songs": [],
+   "listed": true
+  },
+  {
+   "name": "一只沉鱼p",
+   "article": "",
+   "intro": "词曲作者，2024年初投稿。擅长流行摇滚，代表作《理想乡的葬礼》。",
+   "bilibili_id": "358062251",
+   "wyy_id": "98388136",
+   "aliases": [],
+   "honors": {},
+   "songs": [],
+   "listed": true
+  },
+  {
+   "name": "不地川",
+   "article": "",
+   "intro": "炽金术音乐社主催；视听一体机P主，作品曲绘多为本人所作。2015年初投稿。",
+   "bilibili_id": "1670255",
+   "wyy_id": "",
+   "aliases": [],
+   "honors": {},
+   "songs": [],
+   "listed": true
+  },
+  {
+   "name": "东埋（MEGA/Mega）",
+   "article": "",
+   "intro": "词曲作者，2018年初投稿。代表作《可是我还没有来得及死去》。",
+   "bilibili_id": "4975275",
+   "wyy_id": "12395271",
+   "aliases": [
+    "MEGA氏"
+   ],
+   "honors": {},
+   "songs": [],
+   "listed": true
+  },
+  {
+   "name": "举烛",
+   "article": "",
+   "intro": "无名社、Xylose木糖醇所属词作，不晚于2016年开始活动；曾用ID明昼。代表作《积雪》《寒露》等。也有游戏相关同人曲创作。",
+   "bilibili_id": "20697169",
+   "wyy_id": "",
+   "aliases": [],
+   "honors": {},
+   "songs": [],
+   "listed": true
+  },
+  {
+   "name": "依V为耶",
+   "article": "",
+   "intro": "策划，2022年初投稿。音乐社团“冬尘月艺术司”社长，代表作有《跨越星海的合奏》、《致向日葵》、《单车旅行》。除歌曲策划外，还投稿了许多中文虚拟歌手领域相关的科普视频。",
+   "bilibili_id": "385667262",
+   "wyy_id": "",
+   "aliases": [],
+   "honors": {},
+   "songs": [],
+   "listed": true
+  },
+  {
+   "name": "信弦",
+   "article": "",
+   "intro": "词曲作者，2020年初投稿。回音城成员。常参与心华、徵羽摩柯等歌姬的歌曲创作。又名江信草、凌羽等。代表作有《我所拥有的》《我见山河》等。",
+   "bilibili_id": "74122268",
+   "wyy_id": "",
+   "aliases": [],
+   "honors": {},
+   "songs": [],
+   "listed": true
+  },
+  {
+   "name": "傍屿",
+   "article": "",
+   "intro": "词作，2018年初投稿。策划了不少心华相关内容，但作品不限于此。",
+   "bilibili_id": "174384877",
+   "wyy_id": "",
+   "aliases": [],
+   "honors": {},
+   "songs": [],
+   "listed": true
+  },
+  {
+   "name": "八月不太热",
+   "article": "",
+   "intro": "曲师，活跃于2015-2022年。也使用ID祝何August。",
+   "bilibili_id": "18407720",
+   "wyy_id": "",
+   "aliases": [],
+   "honors": {},
+   "songs": [],
+   "listed": true
+  },
+  {
+   "name": "冰山_hyozan",
+   "article": "",
+   "intro": "混音师、调校师。2014年初投稿。",
+   "bilibili_id": "367321",
+   "wyy_id": "12184567",
+   "aliases": [],
+   "honors": {},
+   "songs": [],
+   "listed": true
+  },
+  {
+   "name": "冷冻子（crystfall）",
+   "article": "",
+   "intro": "PV师、策划，2017年初投稿。与純白、阿铃养鲸鱼等人均有不少合作。",
+   "bilibili_id": "11257019",
+   "wyy_id": "",
+   "aliases": [],
+   "honors": {},
+   "songs": [],
+   "listed": true
+  },
+  {
+   "name": "凌忍",
+   "article": "",
+   "intro": "一体机P主，词曲作、绘画、PV均有涉猎。出道于2020年，时年仅17岁。先后就读于中国美术学院、中国音乐学院。自18岁起每年都会为自己创作一首生日贺曲。目前正在连载的系列曲有霓城系列、异类重生系列。代表作有《制作一杯星星吧》《灰雾森林》等。",
+   "bilibili_id": "21134844",
+   "wyy_id": "",
+   "aliases": [],
+   "honors": {},
+   "songs": [],
+   "listed": true
+  },
+  {
+   "name": "叉",
+   "article": "",
+   "intro": "曲作、混音师，2019年首作《傲慢与偏见》投稿。常出现在冷冻子策划的曲目中。",
+   "bilibili_id": "1614953345",
+   "wyy_id": "",
+   "aliases": [],
+   "honors": {},
+   "songs": [],
+   "listed": true
+  },
+  {
+   "name": "合目",
+   "article": "",
+   "intro": "一体机P主，2022年初投稿。作品多由诗岸演唱，风格独特。",
+   "bilibili_id": "697610290",
+   "wyy_id": "",
+   "aliases": [],
+   "honors": {},
+   "songs": [],
+   "listed": true
+  },
+  {
+   "name": "哈密瓜",
+   "article": "",
+   "intro": "幻月音乐团所属曲师、贝斯手，也有PV与混音作品；2017年初投稿。",
+   "bilibili_id": "40520058",
+   "wyy_id": "12092436",
+   "aliases": [
+    "哇哈哈哈哈密瓜"
+   ],
+   "honors": {},
+   "songs": [],
+   "listed": true
+  },
+  {
+   "name": "复响",
+   "article": "",
+   "intro": "奶牛组所属曲师，2012年初投稿。曾用ID有erazedfx（Erazed-FX）、FX等。代表作《带我逃跑》《糖果》等，风格强烈。",
+   "bilibili_id": "46473",
+   "wyy_id": "",
+   "aliases": [],
+   "honors": {},
+   "songs": [],
+   "listed": true
+  },
+  {
+   "name": "大九_LN",
+   "article": "大九",
+   "intro": "奶牛组所属词作、策划。2012年开始活动，产量颇丰。秘宝旅人企划成员。除虚拟歌手词作外，还有许多动漫、游戏相关作品。代表作《黑暗森林》（《我的三体》第二季主题曲）、《焦糖星》。",
+   "bilibili_id": "287755",
+   "wyy_id": "",
+   "aliases": [],
+   "honors": {},
+   "songs": [],
+   "listed": true
+  },
+  {
+   "name": "孤舟遗梦",
+   "article": "孤舟遗梦",
+   "intro": "曲师、调校、PV师，2018年初投稿。与鱼大仙不是咸鱼有不少合作。",
+   "bilibili_id": "1273525",
+   "wyy_id": "97248894",
+   "aliases": [],
+   "honors": {},
+   "songs": [],
+   "listed": true
+  },
+  {
+   "name": "安知芋",
+   "article": "",
+   "intro": "知名策划，2022年初投稿。产出均为洛天依相关内容。",
+   "bilibili_id": "1348941699",
+   "wyy_id": "",
+   "aliases": [],
+   "honors": {},
+   "songs": [],
+   "listed": true
+  },
+  {
+   "name": "宏宇",
+   "article": "",
+   "intro": "原创音乐人，2017年开始在虚拟歌手领域活动。旧账号已删除。",
+   "bilibili_id": "1423492346",
+   "wyy_id": "",
+   "aliases": [
+    "GMN宏宇"
+   ],
+   "honors": {},
+   "songs": [],
+   "listed": true
+  },
+  {
+   "name": "寒天集萤",
+   "article": "寒天集萤",
+   "intro": "语调教师，2021年初投稿。作品均为手书、小剧场、相声等形式。",
+   "bilibili_id": "454363984",
+   "wyy_id": "",
+   "aliases": [],
+   "honors": {},
+   "songs": [],
+   "listed": true
+  },
+  {
+   "name": "崩坏",
+   "article": "崩坏",
+   "intro": "踏云社所属曲师，2015年开始活动。与雨狸合作，参与了妄想症Paranoia等知名系列的音乐制作。",
+   "bilibili_id": "499231",
+   "wyy_id": "",
+   "aliases": [
+    "崩坏Sovietsy"
+   ],
+   "honors": {},
+   "songs": [],
+   "listed": true
+  },
+  {
+   "name": "怀归",
+   "article": "",
+   "intro": "曲师、混音师，2022年初投稿。银杏叶工作室成员。",
+   "bilibili_id": "397095972",
+   "wyy_id": "",
+   "aliases": [],
+   "honors": {},
+   "songs": [],
+   "listed": true
+  },
+  {
+   "name": "断庭（白洛Hoshino）",
+   "article": "",
+   "intro": "调校师、PV师、混音师、策划，2019年初投稿。调校作品大多使用UTAU引擎。代表作有《蝉鸣死去的夜晚》（调校）、《星尘中的旅人》（策划）等。",
+   "bilibili_id": "286231966",
+   "wyy_id": "",
+   "aliases": [
+    "Jagtzotm1026"
+   ],
+   "honors": {},
+   "songs": [],
+   "listed": true
+  },
+  {
+   "name": "星寒",
+   "article": "",
+   "intro": "中V档案馆企划总策划、VCPedia优质编辑者，于2026年首次发布歌声合成作品。",
+   "bilibili_id": "600004959",
+   "wyy_id": "",
+   "aliases": [],
+   "honors": {},
+   "songs": [],
+   "listed": true
+  },
+  {
+   "name": "春光p",
+   "article": "",
+   "intro": "词曲作，曾用ID-{現実分裂}-。2025年初投稿。作品多日系摇滚风格。",
+   "bilibili_id": "651798004",
+   "wyy_id": "",
+   "aliases": [],
+   "honors": {},
+   "songs": [],
+   "listed": true
+  },
+  {
+   "name": "林墨白",
+   "article": "林墨白",
+   "intro": "词作，男，出道于2020年4月。作词风格细腻，因此也经常被误认为是女性。代表作有《海边城》《夏花》等。",
+   "bilibili_id": "85350705",
+   "wyy_id": "",
+   "aliases": [],
+   "honors": {},
+   "songs": [],
+   "listed": true
+  },
+  {
+   "name": "果汁凉菜",
+   "article": "果汁凉菜",
+   "intro": "词作，2014年初投稿。社团Sodatune成员。作词风格多变，知名作品《白石溪》《夏虫》等。",
+   "bilibili_id": "1629850",
+   "wyy_id": "",
+   "aliases": [],
+   "honors": {},
+   "songs": [],
+   "listed": true
+  },
+  {
+   "name": "枫雪",
+   "article": "",
+   "intro": "词曲作者，2024年初投稿。作品多为流行摇滚风格。",
+   "bilibili_id": "526165035",
+   "wyy_id": "95705226",
+   "aliases": [
+    "枫雪黎明"
+   ],
+   "honors": {},
+   "songs": [],
+   "listed": true
+  },
+  {
+   "name": "樗儿",
+   "article": "樗儿",
+   "intro": "人力VOCALOID作者，调校师。曾用ID。2012年初投稿，创作集中于UTAU领域。2020年后活跃频率降低。曾制作过多首UTAU式人力战音lorra作品，是勇气的声源提供者与制作人。",
+   "bilibili_id": "442520",
+   "wyy_id": "",
+   "aliases": [],
+   "honors": {},
+   "songs": [],
+   "listed": true
+  },
+  {
+   "name": "洛小包P",
+   "article": "",
+   "intro": "调校。初投稿于2024年，主要产出洛天依多声库合唱名曲的“天依合唱团”翻调作品。 代表作：《权御天下》（洛天依V3+V4+V5+ACE+XS版本）、《世末积雨云》（洛天依V3+V4+V5+ACE+XS版本）。",
+   "bilibili_id": "1692056841",
+   "wyy_id": "",
+   "aliases": [],
+   "honors": {},
+   "songs": [],
+   "listed": true
+  },
+  {
+   "name": "洛水",
+   "article": "",
+   "intro": "策划、词作。是社团雏凤清音的拉起人，2023年发布初投稿《光的彼方》。后续也参加了《初心∞》《梦境少女》和成都路展等专辑活动的策划。",
+   "bilibili_id": "52309165",
+   "wyy_id": "",
+   "aliases": [],
+   "honors": {},
+   "songs": [],
+   "listed": true
+  },
+  {
+   "name": "海仔儿",
+   "article": "海仔儿",
+   "intro": "调校师，2008年开始活动。作品几乎全部为初音未来相关。是Synthesizer V最早的试用视频发布者之一。",
+   "bilibili_id": "650266",
+   "wyy_id": "32972664",
+   "aliases": [],
+   "honors": {},
+   "songs": [],
+   "listed": true
+  },
+  {
+   "name": "深蓝",
+   "article": "",
+   "intro": "词曲作，2019年初投稿。",
+   "bilibili_id": "66711381",
+   "wyy_id": "",
+   "aliases": [
+    "大可不露-深蓝"
+   ],
+   "honors": {},
+   "songs": [],
+   "listed": true
+  },
+  {
+   "name": "濒死预言",
+   "article": "",
+   "intro": "炽金术音乐社所属词作，不晚于2018年开始活动。",
+   "bilibili_id": "13671823",
+   "wyy_id": "",
+   "aliases": [
+    "英明神武不服拒辩"
+   ],
+   "honors": {},
+   "songs": [],
+   "listed": true
+  },
+  {
+   "name": "灰儿白",
+   "article": "灰儿白",
+   "intro": "无名社所属调校师，2022年初投稿。也进行喜羊羊与灰太狼相关同人创作。",
+   "bilibili_id": "324980868",
+   "wyy_id": "",
+   "aliases": [],
+   "honors": {},
+   "songs": [],
+   "listed": true
+  },
+  {
+   "name": "灰澈",
+   "article": "",
+   "intro": "纯音乐作者，知名作品有《星茶会》等。有《镜的绮想》《一刻》（署名灰浊）等虚拟歌手相关创作。",
+   "bilibili_id": "12709920",
+   "wyy_id": "12520634",
+   "aliases": [],
+   "honors": {},
+   "songs": [],
+   "listed": true
+  },
+  {
+   "name": "爆音常安",
+   "article": "",
+   "intro": "曲师，2022年初投稿。擅长流行电子风格。",
+   "bilibili_id": "499277580",
+   "wyy_id": "47253206",
+   "aliases": [],
+   "honors": {},
+   "songs": [],
+   "listed": true
+  },
+  {
+   "name": "狼姬",
+   "article": "",
+   "intro": "作曲家、配乐师，又名Wolfnight、Wolfnight狼姬、Wolfnight狼夜，曾是咏吟轩所属曲师，目前属于音乐组合【闭路电视】。现存最早的由其投稿的曲目是《胡思乱想肥皂泡》，投稿于2019年，但可确定其初投稿时间在2012年。",
+   "bilibili_id": "516094",
+   "wyy_id": "",
+   "aliases": [],
+   "honors": {},
+   "songs": [],
+   "listed": true
+  },
+  {
+   "name": "甲板边缘",
+   "article": "",
+   "intro": "词曲作者，2022年初投稿。擅长日式摇滚风格，代表作《福尔马林之海》。",
+   "bilibili_id": "7045677",
+   "wyy_id": "",
+   "aliases": [],
+   "honors": {},
+   "songs": [],
+   "listed": true
+  },
+  {
+   "name": "白光Raphaelwalty",
+   "article": "白光Raphaelwalty",
+   "intro": "NEBULOSA凩星社所属调校师，2015年初投稿。运营虚拟歌手宙暮。VCPedia的相关条目内容为其本人所写。",
+   "bilibili_id": "22975119",
+   "wyy_id": "",
+   "aliases": [],
+   "honors": {},
+   "songs": [],
+   "listed": true
+  },
+  {
+   "name": "白海豹",
+   "article": "",
+   "intro": "策划、调校，2022年开始活动。策划有专辑《繁星于雨云之上》。",
+   "bilibili_id": "52575440",
+   "wyy_id": "",
+   "aliases": [
+    "会咬人的白海豹"
+   ],
+   "honors": {},
+   "songs": [],
+   "listed": true
+  },
+  {
+   "name": "白漪风铃",
+   "article": "",
+   "intro": "Xylose木糖醇所属调校师，2016年初投稿。代表作有《小孩的歌》《花粉症》等。",
+   "bilibili_id": "773253",
+   "wyy_id": "",
+   "aliases": [],
+   "honors": {},
+   "songs": [],
+   "listed": true
+  },
+  {
+   "name": "皮卡丘p",
+   "article": "",
+   "intro": "词曲作者，活跃于2014-2019年。",
+   "bilibili_id": "2206669",
+   "wyy_id": "",
+   "aliases": [
+    "PikachuP"
+   ],
+   "honors": {},
+   "songs": [],
+   "listed": true
+  },
+  {
+   "name": "瞿子千",
+   "article": "",
+   "intro": "音乐人、曲作。2024年起与Vsinger开始合作的音乐制作人，圈内代表作为《蝴蝶》。",
+   "bilibili_id": "344647304",
+   "wyy_id": "1151026",
+   "aliases": [],
+   "honors": {},
+   "songs": [],
+   "listed": true
+  },
+  {
+   "name": "简单的一个φ",
+   "article": "",
+   "intro": "一体机P主，2017年初投稿。",
+   "bilibili_id": "6831408",
+   "wyy_id": "",
+   "aliases": [
+    "简单的一个PHI"
+   ],
+   "honors": {},
+   "songs": [],
+   "listed": true
+  },
+  {
+   "name": "绯雾Fitwar",
+   "article": "",
+   "intro": "曲师、调校，2022年初投稿。作品大多由诗岸演唱。",
+   "bilibili_id": "2021631527",
+   "wyy_id": "",
+   "aliases": [],
+   "honors": {},
+   "songs": [],
+   "listed": true
+  },
+  {
+   "name": "苍梧_abilrue",
+   "article": "",
+   "intro": "调校师，也有策划、词作、曲绘作品。2020年初投稿。调校作品有《白石溪（2025版）》《极星流浪夜》等。",
+   "bilibili_id": "4933186",
+   "wyy_id": "",
+   "aliases": [],
+   "honors": {},
+   "songs": [],
+   "listed": true
+  },
+  {
+   "name": "苔石",
+   "article": "",
+   "intro": "a.k.a 小提琴暴君，曲师，小提琴手，中国音乐社团“神游_NEUROMANCER”副主催，2023年开始音乐活动。代表作《墓》。",
+   "bilibili_id": "160262204",
+   "wyy_id": "",
+   "aliases": [
+    "苔石_"
+   ],
+   "honors": {},
+   "songs": [],
+   "listed": true
+  },
+  {
+   "name": "菖蒲",
+   "article": "",
+   "intro": "一体机P主，2024年初投稿。擅长独立摇滚。",
+   "bilibili_id": "480264",
+   "wyy_id": "",
+   "aliases": [
+    "菖蒲Ayame_"
+   ],
+   "honors": {},
+   "songs": [],
+   "listed": true
+  },
+  {
+   "name": "葵花fa",
+   "article": "",
+   "intro": "调校师，2018年初投稿。有不少翻调作品。",
+   "bilibili_id": "7656665",
+   "wyy_id": "",
+   "aliases": [],
+   "honors": {},
+   "songs": [],
+   "listed": true
+  },
+  {
+   "name": "跨海星尘",
+   "article": "",
+   "intro": "踏云社所属调校师、混音师，2020年初投稿。代表作《郁孤水》《学会接纳苦难吧》等。",
+   "bilibili_id": "275022363",
+   "wyy_id": "",
+   "aliases": [],
+   "honors": {},
+   "songs": [],
+   "listed": true
+  },
+  {
+   "name": "辞Jinse",
+   "article": "",
+   "intro": "策划、词作、曲作，2021年初投稿。有“MBTI印象曲”系列企划。",
+   "bilibili_id": "382505004",
+   "wyy_id": "33217027",
+   "aliases": [],
+   "honors": {},
+   "songs": [],
+   "listed": true
+  },
+  {
+   "name": "钢铁信徒",
+   "article": "钢铁信徒",
+   "intro": "词曲作者，活跃于2014-2018年；2022年曾短暂恢复活动。目前投稿视频已被本人全部删除。",
+   "bilibili_id": "2443063",
+   "wyy_id": "",
+   "aliases": [],
+   "honors": {},
+   "songs": [],
+   "listed": true
+  },
+  {
+   "name": "阿生P",
+   "article": "",
+   "intro": "词作，2022年开始活动。",
+   "bilibili_id": "482091893",
+   "wyy_id": "",
+   "aliases": [
+    "阿生一事无成"
+   ],
+   "honors": {},
+   "songs": [],
+   "listed": true
+  },
+  {
+   "name": "鹿野潭之",
+   "article": "",
+   "intro": "作编一体机，2024年初投稿。作品多为诗岸演唱的抒情长曲。",
+   "bilibili_id": "1940216083",
+   "wyy_id": "",
+   "aliases": [],
+   "honors": {},
+   "songs": [],
+   "listed": true
+  },
+  {
+   "name": "麦当叔劳劳",
+   "article": "",
+   "intro": "奶牛组所属词曲作者，2012年初投稿。一些作品被《平行四界Quadimension I》等早期专辑收录。",
+   "bilibili_id": "396967",
+   "wyy_id": "",
+   "aliases": [],
+   "honors": {},
+   "songs": [],
+   "listed": true
+  },
+  {
+   "name": "齐亦橙P",
+   "article": "",
+   "intro": "有时也称齐亦橙，主要作为策划活动着，在洛天依相关收集站及多年的洛站公交车生贺曲中工作，亦曾作为词作和MMD制作参与到洛天依作品中。 参与策划的重要作品有《你和我的篇章》《正传颂的未来》等，同时参与过洛天依十周年同人生日会「Vanaheim_∞_Infinity」等同人活动的策划工作。",
+   "bilibili_id": "12661425",
+   "wyy_id": "",
+   "aliases": [],
+   "honors": {},
+   "songs": [],
+   "listed": true
+  }
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "batchcomplete": true,
+ "query": {
+  "pages": [
+   {
+    "pageid": 48220,
+    "ns": 14,
+    "title": "Category:洛天依歌曲",
+    "categoryinfo": {
+     "size": 4356,
+     "pages": 4356,
+     "files": 0,
+     "subcats": 0,
+     "hidden": false
+    }
+   },
+   {
+    "pageid": 50715,
+    "ns": 14,
+    "title": "Category:VOCALOID中文殿堂曲",
+    "categoryinfo": {
+     "size": 1970,
+     "pages": 1970,
+     "files": 0,
+     "subcats": 0,
+     "hidden": false
+    }
+   },
+   {
+    "pageid": 53870,
+    "ns": 14,
+    "title": "Category:VOCALOID中文传说曲",
+    "categoryinfo": {
+     "size": 233,
+     "pages": 233,
+     "files": 0,
+     "subcats": 0,
+     "hidden": false
+    }
+   },
+   {
+    "pageid": 53871,
+    "ns": 14,
+    "title": "Category:VOCALOID中文神话曲",
+    "categoryinfo": {
+     "size": 9,
+     "pages": 9,
+     "files": 0,
+     "subcats": 0,
+     "hidden": false
+    }
+   },
+   {
+    "pageid": 53873,
+    "ns": 14,
+    "title": "Category:Synthesizer V中文神话曲",
+    "categoryinfo": {
+     "size": 4,
+     "pages": 4,
+     "files": 0,
+     "subcats": 0,
+     "hidden": false
+    }
+   },
+   {
+    "pageid": 57332,
+    "ns": 14,
+    "title": "Category:ACE中文殿堂曲",
+    "categoryinfo": {
+     "size": 668,
+     "pages": 668,
+     "files": 0,
+     "subcats": 0,
+     "hidden": false
+    }
+   }
+  ]
+ }
+}

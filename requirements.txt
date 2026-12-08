@@ -1,0 +1,3 @@
+# AstrBot 已内置 aiohttp 与 Pillow；若运行环境缺失则该依赖会被自动安装
+aiohttp>=3.11.18
+pillow>=9.0

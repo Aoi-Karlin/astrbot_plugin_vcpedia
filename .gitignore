@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.venv/
+venv/
+*.log
+# AstrBot 运行时数据（测试时由 tests/conftest.py 隔离到临时目录，此处兜底）
+data/cmd_config.json
+data/t2i_templates/
+data/temp/
+
+.claude/

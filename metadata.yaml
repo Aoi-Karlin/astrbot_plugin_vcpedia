@@ -1,0 +1,8 @@
+name: astrbot_plugin_vcpedia
+display_name: "VCPedia 中V百科"
+desc: 为中文V家主题机器人提供歌曲资料卡、虚拟歌手资料、P主资料、今日寿星、殿堂/神话曲、自动更新的助攻榜、中V周刊图片与 VCPedia 搜索功能。
+version: v0.5.0
+author: Azured
+
+
+

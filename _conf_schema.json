@@ -1,0 +1,164 @@
+{
+    "api_url": {
+        "type": "string",
+        "description": "VCPedia MediaWiki API 地址",
+        "hint": "默认 https://vcpedia.cn/api.php，一般无需修改",
+        "default": "https://vcpedia.cn/api.php"
+    },
+    "site_url": {
+        "type": "string",
+        "description": "VCPedia 站点首页地址（用于拼接分类页链接）",
+        "hint": "默认 https://vcpedia.cn，一般无需修改",
+        "default": "https://vcpedia.cn"
+    },
+    "request_timeout": {
+        "type": "int",
+        "description": "请求 VCPedia API 的超时时间（秒）",
+        "hint": "网络较慢时可适当调大",
+        "default": 10
+    },
+    "user_agent": {
+        "type": "string",
+        "description": "请求 VCPedia API 时使用的 User-Agent",
+        "hint": "建议包含联系方式，遵循 MediaWiki API 使用礼仪",
+        "default": "AstrBotVCPediaTools/0.1 (https://vcpedia.cn; contact: example@example.com)"
+    },
+    "cache_ttl": {
+        "type": "int",
+        "description": "查询结果的内存缓存时间（秒）",
+        "hint": "缓存可减少对 VCPedia 的请求，默认 600 秒",
+        "default": 600
+    },
+    "max_summary_length": {
+        "type": "int",
+        "description": "资料卡中简介的最大字符数",
+        "hint": "避免一次输出过长内容刷屏",
+        "default": 220
+    },
+    "search_limit": {
+        "type": "int",
+        "description": "搜索结果返回条数",
+        "hint": "默认 5 条",
+        "default": 5
+    },
+    "today_sample_size": {
+        "type": "int",
+        "description": "「今日」指令展示的今日投稿曲数量",
+        "hint": "当天投稿曲目较多时只随机展示这么多首，默认 5",
+        "default": 5
+    },
+    "bilibili_stats": {
+        "type": "bool",
+        "description": "是否查询歌曲在 bilibili 的实时播放量",
+        "hint": "开启后资料卡会显示实时播放/点赞数；服务器访问不了 bilibili 时会自动降级",
+        "default": true
+    },
+    "bilibili_timeout": {
+        "type": "int",
+        "description": "请求 bilibili 接口的超时时间（秒）",
+        "hint": "失败不影响歌曲资料卡主体信息",
+        "default": 5
+    },
+    "assist_refresh_views": {
+        "type": "bool",
+        "description": "助攻榜是否实时刷新播放量",
+        "hint": "开启后用 VCPedia 的 B 站数据收集器刷新榜单条目的播放量；失败时自动回退到本地快照",
+        "default": true
+    },
+    "assist_top_n": {
+        "type": "int",
+        "description": "助攻榜每条指令展示的条数",
+        "hint": "默认 10 条，太多会刷屏",
+        "default": 10
+    },
+    "assist_refresh_count": {
+        "type": "int",
+        "description": "助攻榜一次刷新的候选条数",
+        "hint": "从快照中取前 N 条去刷新播放量，默认 40；数值越大越完整但请求越慢",
+        "default": 40
+    },
+    "assist_refresh_interval": {
+        "type": "int",
+        "description": "助攻榜播放量缓存时间（秒）",
+        "hint": "默认 300 秒内重复查询不再请求收集器",
+        "default": 300
+    },
+    "assist_auto_refresh": {
+        "type": "bool",
+        "description": "是否在后台自动维护助攻榜（准实时）",
+        "hint": "开启后插件会自动刷新近门槛候选的播放量，并定期重建候选池，不需要手动跑脚本",
+        "default": true
+    },
+    "assist_bg_interval_minutes": {
+        "type": "int",
+        "description": "后台刷新间隔（分钟）",
+        "hint": "每隔多少分钟刷新一批近门槛候选的播放量，默认 30",
+        "default": 30
+    },
+    "assist_hot_refresh_count": {
+        "type": "int",
+        "description": "每次后台刷新多少个候选",
+        "hint": "默认 200；越大越接近实时，但收集器请求也越多",
+        "default": 200
+    },
+    "assist_rebuild_hours": {
+        "type": "int",
+        "description": "自动重建候选池的间隔（小时）",
+        "hint": "默认 24 小时；重建会重新从 VCPedia 整理候选，约需十几分钟（后台进行，不影响指令）",
+        "default": 24
+    },
+    "assist_rebuild_workers": {
+        "type": "int",
+        "description": "重建候选池时收集器的并发批次数",
+        "hint": "默认 3；网络较差时可调小",
+        "default": 3
+    },
+    "assist_bg_start_delay": {
+        "type": "int",
+        "description": "插件加载后多久开始后台维护（秒）",
+        "hint": "默认 60 秒，避免和 AstrBot 启动争抢资源",
+        "default": 60
+    },
+    "assist_collector_url": {
+        "type": "string",
+        "description": "VCPedia B 站数据收集器地址",
+        "hint": "默认是 VCPedia 页面 {{BilibiliCount}} 使用的后端，一般无需修改",
+        "default": "https://moegirlpedia.annangela.cn/bilibiliCollector/video"
+    },
+    "assist_collector_timeout": {
+        "type": "int",
+        "description": "请求 B 站数据收集器的超时时间（秒）",
+        "hint": "超时后助攻榜回退到本地快照数据",
+        "default": 10
+    },
+    "weekly_base_url": {
+        "type": "string",
+        "description": "中V周刊数据源地址（eVocalRank）",
+        "hint": "默认 https://www.evocalrank.com，一般无需修改",
+        "default": "https://www.evocalrank.com"
+    },
+    "weekly_top_n": {
+        "type": "int",
+        "description": "周刊图片展示的曲目数量",
+        "hint": "默认 20 首（1~30）；数字越大图片越高",
+        "default": 20
+    },
+    "weekly_with_covers": {
+        "type": "bool",
+        "description": "周刊图片是否带歌曲封面缩略图",
+        "hint": "开启后需要下载封面（有缓存，失败自动跳过）",
+        "default": true
+    },
+    "weekly_cache_ttl": {
+        "type": "int",
+        "description": "周刊数据缓存时间（秒）",
+        "hint": "默认 600 秒；周刊每周更新一次，缓存久一点也没关系",
+        "default": 600
+    },
+    "weekly_timeout": {
+        "type": "int",
+        "description": "请求周刊数据/封面的超时时间（秒）",
+        "hint": "网络较慢时可适当调大",
+        "default": 15
+    }
+}
